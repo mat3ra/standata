@@ -21,9 +21,7 @@ const EXPECTED_COLLECTION_NAMES = [
     "gbrv_us_pbe",
     "gbrv_us_pbesol",
     "gbrv_us_pz",
-    "vasp_paw_pbe_5.2",
     "vasp_paw_pbe_5.4",
-    "vasp_paw_pz_5.2",
     "vasp_paw_pz_5.4",
 ];
 
