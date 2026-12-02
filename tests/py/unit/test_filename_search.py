@@ -9,19 +9,29 @@ WORKFLOW_FORMATION_ENERGY = "espresso/formation_energy.json"
 WORKFLOW_DEFECT_FORMATION_ENERGY = "espresso/defect_formation_energy.json"
 MATERIAL_OXYGEN = "O2-[Oxygen]-MCLC_[C2%2Fm]_3D_[Bulk]-[mp-12957].json"
 MATERIAL_SILICA = "SiO2-[Quartz]-HEX_[P3_121]_3D_[Bulk]-[mp-7000].json"
+MATERIAL_GERMANIUM = "Ge-[Germanium]-FCC_[Fd-3m]_3D_[Bulk]-[mp-32].json"
+MATERIAL_SILICON_GERMANIUM = "SiGe-[Silicon-Germanium]-FCC_[F-43m]_3D_[Bulk]-[mp-1219182].json"
+MATERIAL_TIN = "Sn-[Tin]-FCC_[Fd-3m]_3D_[Bulk]-[mp-117].json"
+MATERIAL_TITANIUM_NITRIDE = "TiN-[Titanium_Nitride]-FCC_[Fm-3m]_3D_[Bulk]-[mp-492].json"
+MATERIAL_HAFNIUM = "Hf-[Hafnium]-HEX_[P6_3%2Fmmc]_3D_[Bulk]-[mp-103].json"
+MATERIAL_HAFNIUM_DIOXIDE_ORTHORHOMBIC = "HfO2-[Hafnium_IV_Oxide]-ORC_[Pnma]_3D_[Bulk]-[mp-741].json"
+MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC = "HfO2-[Hafnium_IV_Oxide]-MCL_[P2_1%2Fc]_3D_[Bulk]-[mp-352].json"
 
 QUERY_BAND_GAP = "band_gap"
 QUERY_OXYGEN = "O2"
 QUERY_BAD_GAP = "bad_gap"
+QUERY_TITANIUM_NITRIDE = "TiN"
+QUERY_TIN = "Tin"
 
 FORMATION_ENERGY_CANDIDATES = [WORKFLOW_DEFECT_FORMATION_ENERGY, WORKFLOW_FORMATION_ENERGY]
+HAFNIUM_CANDIDATES = [MATERIAL_HAFNIUM, MATERIAL_HAFNIUM_DIOXIDE_ORTHORHOMBIC, MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
 
 
 @pytest.mark.parametrize(
     ("query", "filenames", "expected_order"),
     [
         (QUERY_BAND_GAP, [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP], [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]),
-        (QUERY_OXYGEN, [MATERIAL_SILICA, MATERIAL_OXYGEN], [MATERIAL_OXYGEN, MATERIAL_SILICA]),
+        ("Band Gap", [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP], [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]),
         (
             "formation_energy",
             FORMATION_ENERGY_CANDIDATES,
@@ -31,6 +41,40 @@ FORMATION_ENERGY_CANDIDATES = [WORKFLOW_DEFECT_FORMATION_ENERGY, WORKFLOW_FORMAT
 )
 def test_rank_filenames_ranks_the_intended_match_first(query, filenames, expected_order):
     assert rank_filenames(query, filenames) == expected_order
+
+
+@pytest.mark.parametrize(
+    ("query", "filenames", "expected"),
+    [
+        (QUERY_OXYGEN, [MATERIAL_SILICA, MATERIAL_OXYGEN], [MATERIAL_OXYGEN]),
+        ("Ge", [MATERIAL_SILICON_GERMANIUM, MATERIAL_GERMANIUM], [MATERIAL_GERMANIUM]),
+        ("Hafn", [MATERIAL_HAFNIUM], []),
+    ],
+)
+def test_rank_filenames_matches_whole_words_only(query, filenames, expected):
+    assert rank_filenames(query, filenames) == expected
+
+
+@pytest.mark.parametrize(
+    ("query", "expected"),
+    [
+        (QUERY_TITANIUM_NITRIDE, [MATERIAL_TITANIUM_NITRIDE]),
+        (QUERY_TIN, [MATERIAL_TIN]),
+        ("tin", [MATERIAL_TIN, MATERIAL_TITANIUM_NITRIDE]),
+    ],
+)
+def test_rank_filenames_respects_letter_case_typed_with_capitals(query, expected):
+    assert rank_filenames(query, [MATERIAL_TITANIUM_NITRIDE, MATERIAL_TIN]) == expected
+
+
+@pytest.mark.parametrize("query", ["HfO2 MCL", "MCL, HfO2", "HfO2.*MCL", "Hafnium.*MCL", "Hafnium IV Oxide, MCL"])
+def test_rank_filenames_matches_all_words_in_any_order(query):
+    assert rank_filenames(query, HAFNIUM_CANDIDATES) == [MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
+
+
+def test_rank_filenames_decodes_encoded_characters():
+    # "/" is stored as "%2F" in filenames, so space groups are searchable as written: "P2_1/c"
+    assert rank_filenames("P2_1/c", HAFNIUM_CANDIDATES) == [MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
 
 
 @pytest.mark.parametrize(
@@ -51,6 +95,17 @@ def test_rank_filenames_rejects_typo_queries():
     assert rank_filenames(QUERY_BAD_GAP, [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP]) == []
 
 
-def test_materials_get_by_name_first_match_prefers_exact_formula():
-    material = Materials.get_by_name_first_match(QUERY_OXYGEN)
-    assert material["name"].startswith("O2, Oxygen")
+@pytest.mark.parametrize(
+    ("query", "expected_name_prefix"),
+    [
+        (QUERY_OXYGEN, "O2, Oxygen"),
+        (QUERY_TITANIUM_NITRIDE, "TiN, Titanium Nitride"),
+        (QUERY_TIN, "Sn, Tin"),
+        ("Hafnium.*MCL", "HfO2, Hafnium IV Oxide, MCL"),
+        ("Silicon.*100.*reconstructed", "Si, Silicon (100) surface (reconstructed)"),
+        ("MoS2 2D", "MoS2, Molybdenum Disulfide, HEX (P-6m2) 2D"),
+    ],
+)
+def test_materials_get_by_name_first_match(query, expected_name_prefix):
+    material = Materials.get_by_name_first_match(query)
+    assert material["name"].startswith(expected_name_prefix)

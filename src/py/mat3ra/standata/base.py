@@ -103,9 +103,9 @@ class StandataConfig(BaseModel):
 
     def get_filenames_by_name(self, name: str) -> List[str]:
         """
-        Returns filenames ranked for a human name/substring query.
+        Returns filenames containing every word of the name as a whole word, best match first.
 
-        Separators and case are normalized.
+        See ``rank_filenames`` for the matching and ranking rules.
         """
         filenames = [entity.filename for entity in self.entities]
         return rank_filenames(name, filenames)
@@ -199,7 +199,7 @@ class Standata:
     @classmethod
     def get_by_name(cls, name: str) -> List[dict]:
         """
-        Returns entities by name regex.
+        Returns entities whose filename contains every word of the name, best match first (not a regex).
 
         Args:
             name: Name of the entity.
@@ -210,7 +210,7 @@ class Standata:
     @classmethod
     def get_by_name_first_match(cls, name: str) -> dict:
         """
-        Returns the first entity that matches the name regex.
+        Returns the best-matching entity for the name.
 
         Args:
             name: Name of the entity.
