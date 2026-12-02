@@ -49,6 +49,7 @@ categories:
     - wfn
     - wfn_plot
   application:
+    - berkeleygw
     - deepmd
     - espresso
     - jupyterLab
@@ -59,6 +60,20 @@ categories:
     - shell
     - vasp
 entities:
+  - filename: berkeleygw/espresso_mean_field.json
+    categories:
+      - atomic_forces
+      - berkeleygw
+      - espresso
+      - fermi_energy
+      - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
+  - filename: berkeleygw/gw.json
+    categories:
+      - berkeleygw
   - filename: deepmd/deepmd.json
     categories:
       - deepmd
@@ -555,6 +570,17 @@ entities:
   - filename: python/python_script.json
     categories:
       - python
+  - filename: q3/dos.json
+    categories:
+      - density_of_states
+      - fermi_energy
+      - q3
+      - shell
+  - filename: q3/scf_nscf.json
+    categories:
+      - fermi_energy
+      - q3
+      - total_energy
   - filename: q3/total_energy.json
     categories:
       - default
