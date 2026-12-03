@@ -64,6 +64,7 @@ def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_la
         atoms.translate(position_differences.mean(axis=0) @ atoms.cell)
         symmetrized_material = Material(**from_ase(atoms))
         material = get_material_with_primitive_lattice(material, keep_orientation=False)
+        # MP's own setting is kept when its cell already is the standard primitive; otherwise the derived structure
         if symmetrized_material.lattice.to_dict(exclude=["vectors"]) == material.lattice.to_dict(exclude=["vectors"]):
             material = symmetrized_material
     material_dict = material.to_dict()

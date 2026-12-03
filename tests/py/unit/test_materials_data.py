@@ -48,6 +48,16 @@ def test_lattice_type_equalities(filename):
             {"a": 3.849279, "b": 3.849279, "c": 3.849279, "alpha": 60.0, "beta": 60.0, "gamma": 60.0},
             [{"id": 0, "value": [0.875, 0.875, 0.875]}, {"id": 1, "value": [0.125, 0.125, 0.125]}],
         ),
+        (
+            "BN-[Boron_Nitride]-HEX_[P6_3%2Fmmc]_3D_[Bulk]-[mp-7991].json",
+            {"a": 2.50164, "b": 2.50164, "c": 7.36932, "alpha": 90.0, "beta": 90.0, "gamma": 120.0},
+            [
+                {"id": 0, "value": [0.666666667, 0.333333333, 0.75]},
+                {"id": 1, "value": [0.333333333, 0.666666667, 0.25]},
+                {"id": 2, "value": [0.0, 0.0, 0.75]},
+                {"id": 3, "value": [0.0, 0.0, 0.25]},
+            ],
+        ),
     ],
 )
 def test_materials_project_lattice_and_basis(filename, expected_lattice, expected_coordinates):
