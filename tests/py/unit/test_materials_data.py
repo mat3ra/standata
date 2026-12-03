@@ -40,6 +40,22 @@ def test_lattice_type_equalities(filename):
         assert lattice[key] == angle
 
 
+@pytest.mark.parametrize(
+    "filename, expected_lattice, expected_coordinates",
+    [
+        (
+            "Si-[Silicon]-FCC_[Fd-3m]_3D_[Bulk]-[mp-149].json",
+            {"a": 3.849279, "b": 3.849279, "c": 3.849279, "alpha": 60.0, "beta": 60.0, "gamma": 60.0},
+            [{"id": 0, "value": [0.875, 0.875, 0.875]}, {"id": 1, "value": [0.125, 0.125, 0.125]}],
+        ),
+    ],
+)
+def test_materials_project_lattice_and_basis(filename, expected_lattice, expected_coordinates):
+    material = materials_data["filesMapByName"][filename]
+    assert {key: material["lattice"][key] for key in expected_lattice} == expected_lattice
+    assert material["basis"]["coordinates"] == expected_coordinates
+
+
 def test_standata_materials_init():
     """Materials class is initialized with data based on materials_data"""
     assert Materials.data.standataConfig.entities is not None

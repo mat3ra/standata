@@ -55,12 +55,14 @@ def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_la
     material_dict = from_poscar_molecule(poscar) if is_non_periodic else from_poscar(poscar)
     material = Material(**material_dict)
     if use_primitive_lattice:
-        symmetrized_atoms = to_ase(material)
-        served_positions = symmetrized_atoms.get_scaled_positions(wrap=False)
-        refine_symmetry(symmetrized_atoms, symprec=0.01)
-        position_differences = served_positions - symmetrized_atoms.get_scaled_positions(wrap=False)
-        symmetrized_atoms.translate(position_differences.mean(axis=0) @ symmetrized_atoms.cell)
-        symmetrized_material = Material(**from_ase(symmetrized_atoms))
+        # refine_symmetry anchors the symmetric structure on atom 0's served position; the mean translation places it
+        # closest to all served atoms, so one atom's rounding in the source does not shift the whole structure
+        atoms = to_ase(material)
+        served_positions = atoms.get_scaled_positions(wrap=False)
+        refine_symmetry(atoms, symprec=0.01)
+        position_differences = served_positions - atoms.get_scaled_positions(wrap=False)
+        atoms.translate(position_differences.mean(axis=0) @ atoms.cell)
+        symmetrized_material = Material(**from_ase(atoms))
         material = get_material_with_primitive_lattice(material, keep_orientation=False)
         if symmetrized_material.lattice.to_dict(exclude=["vectors"]) == material.lattice.to_dict(exclude=["vectors"]):
             material = symmetrized_material
