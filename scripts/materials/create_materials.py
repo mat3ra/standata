@@ -56,7 +56,10 @@ def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_la
     material = Material(**material_dict)
     if use_primitive_lattice:
         symmetrized_atoms = to_ase(material)
+        served_positions = symmetrized_atoms.get_scaled_positions(wrap=False)
         refine_symmetry(symmetrized_atoms, symprec=0.01)
+        position_differences = served_positions - symmetrized_atoms.get_scaled_positions(wrap=False)
+        symmetrized_atoms.translate(position_differences.mean(axis=0) @ symmetrized_atoms.cell)
         symmetrized_material = Material(**from_ase(symmetrized_atoms))
         material = get_material_with_primitive_lattice(material, keep_orientation=False)
         if symmetrized_material.lattice.to_dict(exclude=["vectors"]) == material.lattice.to_dict(exclude=["vectors"]):
