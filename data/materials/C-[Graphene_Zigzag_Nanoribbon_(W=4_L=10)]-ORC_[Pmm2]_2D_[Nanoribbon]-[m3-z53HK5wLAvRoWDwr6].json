@@ -979,8 +979,7 @@
       }
     ],
     "units": "crystal",
-    "labels": [],
-    "constraints": []
+    "atomic_properties": []
   },
   "external": {
     "id": "m3-z53HK5wLAvRoWDwr6",

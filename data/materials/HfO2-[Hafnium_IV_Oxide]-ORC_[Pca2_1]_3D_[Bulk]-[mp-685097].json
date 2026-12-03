@@ -163,8 +163,7 @@
       }
     ],
     "units": "crystal",
-    "labels": [],
-    "constraints": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-685097",

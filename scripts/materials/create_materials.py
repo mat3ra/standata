@@ -3,18 +3,17 @@ import re
 from typing import Dict
 
 import yaml
+from ase.spacegroup.symmetrize import refine_symmetry
 from mat3ra.esse.models.apse.db.third_party_sources import Source
 from mat3ra.made.material import Material
 from mat3ra.made.tools.analyze.lattice import get_material_with_primitive_lattice
 from mat3ra.made.tools.convert import (
+    from_ase,
     from_poscar,
     from_poscar_molecule,
+    to_ase,
     to_pymatgen,
 )
-from mat3ra.utils.mixins import RoundNumericValuesMixin
-
-LATTICE_LENGTH_PRECISION = 6
-LATTICE_ANGLE_PRECISION = 4
 
 # Paths configured in build-config.js: BUILD_CONFIG.materials.*
 MANIFEST_PATH = 'assets/materials/manifest.yml'  # BUILD_CONFIG.materials.assets.path + manifest
@@ -54,20 +53,15 @@ def read_manifest(manifest_path: str):
 
 def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_lattice: bool = False) -> Dict:
     material_dict = from_poscar_molecule(poscar) if is_non_periodic else from_poscar(poscar)
-    material = Material.create(material_dict)
+    material = Material(**material_dict)
     if use_primitive_lattice:
+        symmetrized_atoms = to_ase(material)
+        refine_symmetry(symmetrized_atoms, symprec=0.01)
+        symmetrized_material = Material(**from_ase(symmetrized_atoms))
         material = get_material_with_primitive_lattice(material, keep_orientation=False)
+        if symmetrized_material.lattice.to_dict(exclude=["vectors"]) == material.lattice.to_dict(exclude=["vectors"]):
+            material = symmetrized_material
     material_dict = material.to_dict()
-
-    # Round lattice values for human-readable JSON output
-    for key in ['a', 'b', 'c']:
-        material_dict['lattice'][key] = RoundNumericValuesMixin.round_array_or_number(
-            material_dict['lattice'][key], LATTICE_LENGTH_PRECISION
-        )
-    for key in ['alpha', 'beta', 'gamma']:
-        material_dict['lattice'][key] = RoundNumericValuesMixin.round_array_or_number(
-            material_dict['lattice'][key], LATTICE_ANGLE_PRECISION
-        )
 
     # Add reduced formula (Made doesn't populate this by default)
     material_dict['formula'] = to_pymatgen(material).composition.reduced_formula

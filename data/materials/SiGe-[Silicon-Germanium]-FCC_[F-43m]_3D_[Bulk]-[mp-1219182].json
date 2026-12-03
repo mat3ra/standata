@@ -36,15 +36,14 @@
       {
         "id": 1,
         "value": [
-          0.75,
-          0.75,
-          0.75
+          0.25,
+          0.25,
+          0.25
         ]
       }
     ],
     "units": "crystal",
-    "labels": [],
-    "constraints": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-1219182",
