@@ -1,8 +1,8 @@
 {
   "name": "W, Tungsten, BCC (Im-3m) 3D (Bulk), mp-91",
   "lattice": {
-    "a": 2.745574,
-    "b": 2.745574,
+    "a": 2.745575,
+    "b": 2.745575,
     "c": 2.745575,
     "alpha": 109.4712,
     "beta": 109.4712,
@@ -31,8 +31,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-91",

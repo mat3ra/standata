@@ -2,8 +2,8 @@
   "name": "Nb, Niobium, BCC (Im-3m) 3D (Bulk), mp-75",
   "lattice": {
     "a": 2.873155,
-    "b": 2.873154,
-    "c": 2.873153,
+    "b": 2.873155,
+    "c": 2.873155,
     "alpha": 109.4712,
     "beta": 109.4712,
     "gamma": 109.4712,
@@ -31,8 +31,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-75",
