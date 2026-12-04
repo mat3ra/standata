@@ -2,7 +2,6 @@ import json
 import re
 from typing import Dict
 
-import numpy as np
 import yaml
 from ase.spacegroup.symmetrize import refine_symmetry
 from mat3ra.esse.models.apse.db.third_party_sources import Source
@@ -54,7 +53,7 @@ def read_manifest(manifest_path: str):
 
 def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_lattice: bool = False) -> Dict:
     material_dict = from_poscar_molecule(poscar) if is_non_periodic else from_poscar(poscar)
-    material = Material(**material_dict)
+    material = Material.create(material_dict)
     if use_primitive_lattice:
         # refine_symmetry anchors the symmetric structure on atom 0's served position; the mean translation places it
         # closest to all served atoms, so one atom's rounding in the source does not shift the whole structure
@@ -64,9 +63,10 @@ def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_la
         position_differences = served_positions - atoms.get_scaled_positions(wrap=False)
         atoms.translate(position_differences.mean(axis=0) @ atoms.cell)
         symmetrized_material = Material(**from_ase(atoms))
-        # the translation can leave an atom just outside the cell; rounding to made's 9 decimals first keeps 1 out
+        # the translation can leave an atom just outside the cell; rounding at made's precision first keeps 1 out
         coordinates = symmetrized_material.basis.coordinates
-        coordinates.values = (np.round(coordinates.values, 9) % 1).tolist()
+        rounded_values = coordinates.round_array_or_number(coordinates.values)
+        coordinates.values = [[value % 1 for value in point] for point in rounded_values]
         material = get_material_with_primitive_lattice(material, keep_orientation=False)
         # MP's own setting is kept when its cell already is the standard primitive; otherwise the derived structure
         if symmetrized_material.lattice.to_dict(exclude=["vectors"]) == material.lattice.to_dict(exclude=["vectors"]):
