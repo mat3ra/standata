@@ -2,6 +2,7 @@ import json
 import re
 from typing import Dict
 
+import numpy as np
 import yaml
 from ase.spacegroup.symmetrize import refine_symmetry
 from mat3ra.esse.models.apse.db.third_party_sources import Source
@@ -63,8 +64,9 @@ def convert_to_esse(poscar: str, is_non_periodic: bool = False, use_primitive_la
         position_differences = served_positions - atoms.get_scaled_positions(wrap=False)
         atoms.translate(position_differences.mean(axis=0) @ atoms.cell)
         symmetrized_material = Material(**from_ase(atoms))
-        # the translation can leave an atom just outside the cell, and made's store keeps such atoms where they are
-        symmetrized_material.basis.to_standard_representation()
+        # the translation can leave an atom just outside the cell; rounding to made's 9 decimals first keeps 1 out
+        coordinates = symmetrized_material.basis.coordinates
+        coordinates.values = (np.round(coordinates.values, 9) % 1).tolist()
         material = get_material_with_primitive_lattice(material, keep_orientation=False)
         # MP's own setting is kept when its cell already is the standard primitive; otherwise the derived structure
         if symmetrized_material.lattice.to_dict(exclude=["vectors"]) == material.lattice.to_dict(exclude=["vectors"]):

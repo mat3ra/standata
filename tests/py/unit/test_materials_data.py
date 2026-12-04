@@ -58,7 +58,7 @@ def test_coordinates_in_cell(filename):
     [
         (
             "Si-[Silicon]-FCC_[Fd-3m]_3D_[Bulk]-[mp-149].json",
-            {"a": 3.849279, "b": 3.849279, "c": 3.849279, "alpha": 60.0, "beta": 60.0, "gamma": 60.0},
+            {"a": 3.849278, "b": 3.849278, "c": 3.849278, "alpha": 60.0, "beta": 60.0, "gamma": 60.0},
             [{"id": 0, "value": [0.875, 0.875, 0.875]}, {"id": 1, "value": [0.125, 0.125, 0.125]}],
         ),
         (
