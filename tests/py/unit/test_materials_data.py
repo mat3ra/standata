@@ -41,6 +41,19 @@ def test_lattice_type_equalities(filename):
 
 
 @pytest.mark.parametrize(
+    "filename",
+    [
+        filename
+        for filename, material in materials_data["filesMapByName"].items()
+        if material["basis"]["units"] == "crystal"
+    ],
+)
+def test_coordinates_in_cell(filename):
+    for coordinate in materials_data["filesMapByName"][filename]["basis"]["coordinates"]:
+        assert all(0 <= value < 1 for value in coordinate["value"])
+
+
+@pytest.mark.parametrize(
     "filename, expected_lattice, expected_coordinates",
     [
         (
