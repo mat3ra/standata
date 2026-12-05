@@ -30,7 +30,7 @@ FIXTURE_KEY_BY_SCOPE = {
     "average-electrostatic-potential-metal": "average-electrostatic-potential-right",
     "pw-scf-metal": "b89d6348-3915-5c24-9fbb-350bc98ac708",
 }
-# (workflow, scope of a SiO2/HfO2 (001) superlattice job and its two bulks, the units the interface's basis is given
+# (workflow, scope of a SiO2/HfO2 (001) interface job and its two bulks, the units the interface's basis is given
 # in): result. Job cTZuQ9ek4x66jAHus, monoclinic HfO2 with c tilted from the a, b normal; profiles every 38th
 # (interface) / 300th (bulks) sample, where the window still sees the tilt.
 RESULT_BY_SCOPE = {

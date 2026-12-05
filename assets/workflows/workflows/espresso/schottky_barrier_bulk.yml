@@ -1,7 +1,7 @@
-# Schottky barrier height of a periodic metal/semiconductor superlattice via the potential lineup method, with bulk
+# Schottky barrier height of a periodic metal/semiconductor interface via the potential lineup method, with bulk
 # references: Φ_p = (E_F − V̄)_metal − (E_VBM − V̄)_semiconductor + (V̄_metal − V̄_semiconductor)_interface, each V̄
 # averaged over one bulk cell (in the interface, at each block's centre); Φ_n = E_g − Φ_p with the computed gap.
-# Assumes 3 structures, in this order: Interface (the superlattice, e.g. HfO2/TiN), Semiconductor and Metal (the two
+# Assumes 3 structures, in this order: Interface (the interface, e.g. HfO2/TiN), Semiconductor and Metal (the two
 # materials in bulk, stacked along the interface normal, in the interface's strain state). The order is not checked:
 # swapped materials give a number, not an error. Blocks are found by element, so the two bulks must differ in
 # composition.
