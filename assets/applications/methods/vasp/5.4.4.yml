@@ -5,6 +5,9 @@ GNU:
     vasp:
       - path: /qm/wf/none/pw/none
       - path: /qm/wf/none/psp/paw
+        # POTCAR sets are released with VASP: this version must only use the matching set.
+        pseudopotential:
+          version: "5.4"
       - path: /linalg/diag/none/davidson/none
 # Some of the options are excluded from generation by `exclude` directive in methods/units/occupations.yml and others
       - regex: \/qm\/wf\/none\/smearing\/(fermi-dirac|gaussian|methfessel-paxton)
