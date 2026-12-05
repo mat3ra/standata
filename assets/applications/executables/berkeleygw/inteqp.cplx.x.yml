@@ -1,0 +1,13 @@
+monitors:
+  - name: standard_output
+results: []
+flavors:
+  inteqp:
+    isDefault: true
+    input:
+      - name: inteqp.inp
+    results: []
+    monitors:
+      - name: standard_output
+    applicationName: berkeleygw
+    executableName: inteqp.cplx.x

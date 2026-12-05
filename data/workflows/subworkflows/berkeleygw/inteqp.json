@@ -1,0 +1,100 @@
+{
+    "_id": "e78156a2-902d-5469-8c97-7e757c7cd517",
+    "name": "GW band structure (BerkeleyGW)",
+    "application": {
+        "name": "berkeleygw"
+    },
+    "properties": [],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "type": "execution",
+            "name": "inteqp",
+            "head": true,
+            "results": [],
+            "monitors": [
+                {
+                    "name": "standard_output"
+                }
+            ],
+            "flowchartId": "3b0c5bd8-70b2-5244-ab26-1a41ee5d3701",
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": true,
+                "name": "berkeleygw",
+                "runConfig": {
+                    "commandTemplate": "mpirun -machinefile {MACHINEFILE} -np {NP} $EXEC_CMD {EXECUTABLE} > {OUTPUTFILE}"
+                },
+                "shortName": "bgw",
+                "summary": "BerkeleyGW",
+                "version": "4.0",
+                "schemaVersion": "2022.8.16"
+            },
+            "executable": {
+                "applicationName": "berkeleygw",
+                "applicationVersion": "*",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": false,
+                "name": "inteqp.cplx.x",
+                "schemaVersion": "2022.8.16"
+            },
+            "flavor": {
+                "applicationName": "berkeleygw",
+                "applicationVersion": "*",
+                "executableName": "inteqp.cplx.x",
+                "input": [
+                    {
+                        "name": "inteqp.inp"
+                    }
+                ],
+                "isDefault": true,
+                "monitors": [
+                    {
+                        "name": "standard_output"
+                    }
+                ],
+                "name": "inteqp",
+                "postProcessors": [],
+                "preProcessors": [],
+                "results": [],
+                "schemaVersion": "2022.8.16"
+            },
+            "input": [
+                {
+                    "template": {
+                        "applicationName": "berkeleygw",
+                        "applicationVersion": "*",
+                        "content": "{#- Inteqp interpolates the Sigma quasiparticle corrections from the coarse k-grid onto the fine\n    k-path and writes the mean-field and quasiparticle band structure to bandstructure.dat.\n    It reads WFN_co (the coarse WFN_inner bands Sigma used) and eqp_co.dat (Sigma's eqp1.dat), both\n    linked by berkeleygw_link_inteqp_inputs.sh, and WFN_fi (k-path, see pw2bgw_wfn_fi.in).\n    Bands are counted from the lowest band: valence + conduction bands on the coarse grid must lie\n    within band_index_min..band_index_max of sigma.inp, the only bands present in eqp_co.dat, and\n    the fine bands must not exceed nbnd in WFN_fi (see pw_bands_bgw_wfn_fi.in). -#}\n# Number of occupied bands of the material (4 for silicon: 8 valence electrons, 2 per band)\nnumber_val_bands_coarse 4\nnumber_val_bands_fine 4\n\n# Number of unoccupied bands to interpolate\nnumber_cond_bands_coarse 10\nnumber_cond_bands_fine 10\n\n# Unfold the coarse grid with the crystal symmetries (WFN_co already holds the full grid, so this\n# only adds equivalent points); use every point of the k-path as given, without unfolding\nuse_symmetries_coarse_grid\nno_symmetries_fine_grid\n",
+                        "contextProviders": [],
+                        "executableName": "inteqp.cplx.x",
+                        "name": "inteqp.inp",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                }
+            ],
+            "context": [],
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}

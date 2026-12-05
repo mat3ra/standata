@@ -74,6 +74,13 @@ entities:
   - filename: berkeleygw/gw.json
     categories:
       - berkeleygw
+  - filename: berkeleygw/inteqp_inputs.json
+    categories:
+      - berkeleygw
+      - shell
+  - filename: berkeleygw/inteqp.json
+    categories:
+      - berkeleygw
   - filename: deepmd/deepmd.json
     categories:
       - deepmd
