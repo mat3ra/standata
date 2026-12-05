@@ -1,3 +1,5 @@
+import { compareVersions, validate as isValidVersion } from "compare-versions";
+
 import {
     FilterableEntity,
     FilterEntityListParams,
@@ -231,6 +233,37 @@ export abstract class ApplicationFilterStandata {
 
     getAvailableEntities(name: string): any {
         return this.filterTree[name] || {};
+    }
+
+    /**
+     * The given version when it has a config, otherwise the closest lower version that has one,
+     * e.g. 5.4.6 -> 5.4.4 when only 5.4.4 is configured. Undefined when there is none.
+     */
+    protected findConfiguredVersion(name: string, version: string): string | undefined {
+        const configuredVersions = Object.keys(this.getAvailableEntities(name));
+        if (configuredVersions.includes(version)) {
+            return version;
+        }
+        if (!isValidVersion(version)) {
+            return undefined;
+        }
+        return configuredVersions
+            .filter(isValidVersion)
+            .filter((configuredVersion) => compareVersions(configuredVersion, version) < 0)
+            .sort(compareVersions)
+            .pop();
+    }
+
+    /**
+     * Filter objects of every build of the given application version, falling back to the
+     * closest lower version when the given one has no config.
+     */
+    protected getFilterObjectsByApplicationVersion(name: string, version: string): FilterObject[] {
+        const configuredVersion = this.findConfiguredVersion(name, version);
+        if (!configuredVersion) {
+            return [];
+        }
+        return getFilterObjects({ filterTree: this.filterTree, name, version: configuredVersion });
     }
 
     protected filterByApplicationParametersGetDefault(
