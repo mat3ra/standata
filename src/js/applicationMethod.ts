@@ -33,27 +33,6 @@ export class ApplicationMethodStandata extends ApplicationFilterStandata {
         return this.getAvailableEntities(name);
     }
 
-    /**
-     * Version of the pseudopotentials this application version is tied to, as declared in
-     * assets/applications/methods/<name>/<version>.yml, e.g. VASP 5.4.4 -> "5.4".
-     * It is the same for every build of that version (GNU, Intel, ...). A version without a
-     * methods file uses the closest lower version that has one, e.g. VASP 5.4.6 -> 5.4.4 -> "5.4".
-     * Undefined when the application declares none (e.g. espresso), so any version may be used.
-     */
-    getPseudopotentialVersionForApplication({
-        name,
-        version,
-    }: Pick<ApplicationSchema, "name"> & { version: string }): string | undefined {
-        if (!version) {
-            throw new Error(`Application version is required to find pseudopotentials: ${name}`);
-        }
-        const requirement = this.getFilterObjectsByApplicationVersion(name, version)
-            .map((filterObject) => ("path" in filterObject ? filterObject.pseudopotential : null))
-            .find(Boolean);
-
-        return requirement?.version;
-    }
-
     getDefaultMethodConfigForApplication(application: ApplicationSchema) {
         const { name, version, build /* executable, flavor */ } = application;
 

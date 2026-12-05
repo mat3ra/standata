@@ -4,14 +4,8 @@ import { ApplicationExecutableTree } from "./application";
 
 export type FilterTree = ApplicationExecutableTree;
 
-/** The pseudopotentials an application version is tied to, e.g. VASP 5.4.4 -> POTCAR 5.4. */
-export interface PseudopotentialRequirement {
-    version: string;
-}
-
 export interface FilterObjectPath {
     path: string;
-    pseudopotential?: PseudopotentialRequirement;
 }
 
 export interface FilterObjectRegex {

@@ -144,50 +144,6 @@ describe("Application Method Standata", () => {
         expect(methods.length).to.equal(categorizedMethodList.length);
     });
 
-    it("ties a VASP version to its POTCAR version", () => {
-        const pseudopotentialVersion = methodStandata.getPseudopotentialVersionForApplication({
-            name: "vasp",
-            version: "5.4.4",
-        });
-
-        expect(pseudopotentialVersion).to.equal("5.4");
-    });
-
-    it("uses the closest lower version when a version has no methods file", () => {
-        ["5.4.6", "6.4.3"].forEach((version) => {
-            const pseudopotentialVersion = methodStandata.getPseudopotentialVersionForApplication({
-                name: "vasp",
-                version,
-            });
-
-            expect(pseudopotentialVersion).to.equal("5.4");
-        });
-    });
-
-    it("has no pseudopotential version below the lowest version with a methods file", () => {
-        const pseudopotentialVersion = methodStandata.getPseudopotentialVersionForApplication({
-            name: "vasp",
-            version: "5.2.12",
-        });
-
-        expect(pseudopotentialVersion).to.equal(undefined);
-    });
-
-    it("has no pseudopotential version for applications that declare none", () => {
-        const pseudopotentialVersion = methodStandata.getPseudopotentialVersionForApplication({
-            name: "espresso",
-            version: "6.3",
-        });
-
-        expect(pseudopotentialVersion).to.equal(undefined);
-    });
-
-    it("requires the application version to find the pseudopotential version", () => {
-        expect(() =>
-            methodStandata.getPseudopotentialVersionForApplication({ name: "vasp", version: "" }),
-        ).to.throw("Application version is required");
-    });
-
     it("can get default method config for VASP application", () => {
         const defaultConfig = methodStandata.getDefaultMethodConfigForApplication({
             name: "vasp",
