@@ -1,5 +1,5 @@
 # Valence band offset of a periodic interface via the potential lineup method, with bulk references.
-# Assumes 3 structures: Interface (the interface, e.g. SiO2/HfO2), Interface Left and Interface Right (the two
+# Assumes 3 structures: Interface (e.g. SiO2/HfO2), Interface Left and Interface Right (the two
 # materials in bulk, stacked along the interface normal, in its strain state); each block of the interface is at least
 # one bulk cell thick. Blocks are found by element, so the two bulks must differ in composition; a bulk with no element
 # of its own is centred in the widest gap between atoms of elements only the other bulk holds. The interface runs no
