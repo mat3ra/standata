@@ -43,12 +43,12 @@
                 "build": "GNU",
                 "hasAdvancedComputeOptions": false,
                 "isDefault": true,
-                "isDefaultVersion": false,
+                "isDefaultVersion": true,
                 "isUsingMaterial": true,
                 "name": "python",
                 "shortName": "py",
                 "summary": "Python Script",
-                "version": "3.10.13",
+                "version": "3.11.10",
                 "schemaVersion": "2022.8.16"
             },
             "executable": {
