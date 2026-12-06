@@ -21,8 +21,9 @@
 /
 &ELECTRONS
     conv_thr = 1.0d-10
-    diagonalization = 'david'
-    diago_david_ndim = 4
+{#- Conjugate gradient, not Davidson: along the k-path Davidson can stop with "S matrix not positive
+    definite" (cdiaghg) at k-points with degenerate bands. CG builds no subspace overlap matrix. #}
+    diagonalization = 'cg'
     diago_full_acc = .true.
 /
 &IONS
