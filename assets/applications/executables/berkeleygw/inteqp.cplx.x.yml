@@ -1,12 +1,14 @@
 monitors:
   - name: standard_output
-results: []
+results:
+  - name: band_structure
 flavors:
   inteqp:
     isDefault: true
     input:
       - name: inteqp.inp
-    results: []
+    results:
+      - name: band_structure
     monitors:
       - name: standard_output
     applicationName: berkeleygw

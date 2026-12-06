@@ -1091,7 +1091,9 @@
                 "version": "4.0",
                 "schemaVersion": "2022.8.16"
             },
-            "properties": [],
+            "properties": [
+                "band_structure"
+            ],
             "model": {
                 "type": "unknown",
                 "subtype": "unknown",
@@ -1106,7 +1108,11 @@
                     "type": "execution",
                     "name": "inteqp",
                     "head": true,
-                    "results": [],
+                    "results": [
+                        {
+                            "name": "band_structure"
+                        }
+                    ],
                     "monitors": [
                         {
                             "name": "standard_output"
@@ -1159,7 +1165,11 @@
                         "name": "inteqp",
                         "postProcessors": [],
                         "preProcessors": [],
-                        "results": [],
+                        "results": [
+                            {
+                                "name": "band_structure"
+                            }
+                        ],
                         "schemaVersion": "2022.8.16"
                     },
                     "input": [

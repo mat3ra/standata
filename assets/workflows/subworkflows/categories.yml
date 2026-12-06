@@ -81,6 +81,7 @@ entities:
       - shell
   - filename: berkeleygw/inteqp.json
     categories:
+      - band_structure
       - berkeleygw
   - filename: berkeleygw/plot_band_structure.json
     categories:

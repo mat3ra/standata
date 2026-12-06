@@ -60,6 +60,13 @@ describe("BerkeleyGW Workflows", () => {
         expect(fineBandsUnit.results).to.deep.include({ name: "band_structure" });
     });
 
+    it("returns the GW band structure from Inteqp", () => {
+        const inteqpUnit = subworkflows
+            .find((subworkflow) => subworkflow.name === "GW band structure (BerkeleyGW)")
+            ?.units.find((unit) => unit.name === "inteqp") as unknown as { results: object[] };
+        expect(inteqpUnit.results).to.deep.include({ name: "band_structure" });
+    });
+
     it("links the Sigma outputs before Inteqp runs", () => {
         expect(unitNames("GW (BerkeleyGW)")).to.deep.equal(["epsilon", "sigma"]);
         expect(unitNames("Inteqp inputs")).to.deep.equal(["berkeleygw_link_inteqp_inputs"]);
