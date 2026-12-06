@@ -1,5 +1,5 @@
 {
-    "_id": "ceaaa256-00d8-575b-ae17-0e2bb2232bb8",
+    "_id": "1261e94d-0e37-5e8e-a09b-e4697bdbfc95",
     "name": "GW Quasiparticle Energies - BerkeleyGW + QE",
     "subworkflows": [
         {
@@ -19,6 +19,7 @@
             },
             "properties": [
                 "atomic_forces",
+                "band_structure",
                 "fermi_energy",
                 "pressure",
                 "stress_tensor",
@@ -595,7 +596,11 @@
                     "type": "execution",
                     "name": "pw_bands_bgw_wfn_fi",
                     "head": false,
-                    "results": [],
+                    "results": [
+                        {
+                            "name": "band_structure"
+                        }
+                    ],
                     "monitors": [
                         {
                             "name": "standard_output"
@@ -645,7 +650,11 @@
                         "name": "pw_bands_bgw_wfn_fi",
                         "postProcessors": [],
                         "preProcessors": [],
-                        "results": [],
+                        "results": [
+                            {
+                                "name": "band_structure"
+                            }
+                        ],
                         "schemaVersion": "2022.8.16"
                     },
                     "input": [
@@ -1394,6 +1403,7 @@
     ],
     "properties": [
         "atomic_forces",
+        "band_structure",
         "fermi_energy",
         "pressure",
         "stress_tensor",

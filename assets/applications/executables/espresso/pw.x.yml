@@ -395,7 +395,9 @@ flavors:
   pw_bands_bgw_wfn_fi:
     input:
       - name: pw_bands_bgw_wfn_fi.in
-    results: []
+    # k-path bands, like pw_bands: the mean-field band structure that Inteqp interpolates onto
+    results:
+      - name: band_structure
     monitors:
       - name: standard_output
     applicationName: espresso

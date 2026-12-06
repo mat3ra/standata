@@ -51,6 +51,15 @@ describe("BerkeleyGW Workflows", () => {
         ]);
     });
 
+    it("returns the mean-field band structure from the k-path bands run", () => {
+        const fineBandsUnit = subworkflows
+            .find((subworkflow) => subworkflow.name === "Mean-field (Quantum ESPRESSO)")
+            ?.units.find((unit) => unit.name === "pw_bands_bgw_wfn_fi") as unknown as {
+            results: object[];
+        };
+        expect(fineBandsUnit.results).to.deep.include({ name: "band_structure" });
+    });
+
     it("links the Sigma outputs before Inteqp runs", () => {
         expect(unitNames("GW (BerkeleyGW)")).to.deep.equal(["epsilon", "sigma"]);
         expect(unitNames("Inteqp inputs")).to.deep.equal(["berkeleygw_link_inteqp_inputs"]);

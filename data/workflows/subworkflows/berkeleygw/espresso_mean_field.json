@@ -6,6 +6,7 @@
     },
     "properties": [
         "atomic_forces",
+        "band_structure",
         "fermi_energy",
         "pressure",
         "stress_tensor",
@@ -582,7 +583,11 @@
             "type": "execution",
             "name": "pw_bands_bgw_wfn_fi",
             "head": false,
-            "results": [],
+            "results": [
+                {
+                    "name": "band_structure"
+                }
+            ],
             "monitors": [
                 {
                     "name": "standard_output"
@@ -632,7 +637,11 @@
                 "name": "pw_bands_bgw_wfn_fi",
                 "postProcessors": [],
                 "preProcessors": [],
-                "results": [],
+                "results": [
+                    {
+                        "name": "band_structure"
+                    }
+                ],
                 "schemaVersion": "2022.8.16"
             },
             "input": [

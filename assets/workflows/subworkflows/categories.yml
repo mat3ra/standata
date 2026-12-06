@@ -63,6 +63,7 @@ entities:
   - filename: berkeleygw/espresso_mean_field.json
     categories:
       - atomic_forces
+      - band_structure
       - berkeleygw
       - espresso
       - fermi_energy
