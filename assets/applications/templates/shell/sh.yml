@@ -28,6 +28,12 @@
   applicationName: shell
   executableName: sh
 
+- content: !readFile 'input_files_templates/shell/bash_berkeleygw_link_inteqp_inputs.j2.sh'
+  name: berkeleygw_link_inteqp_inputs.sh
+  contextProviders: []
+  applicationName: shell
+  executableName: sh
+
 - content: !readFile 'input_files_templates/shell/bash_espresso_collect_dynmat.j2.sh'
   name: espresso_collect_dynmat.sh
   contextProviders: []

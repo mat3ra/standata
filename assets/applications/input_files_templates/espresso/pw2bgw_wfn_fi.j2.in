@@ -1,0 +1,20 @@
+{#- See pw2bgw_wfn.j2.in. Converts the k-path bands (see pw_bands_bgw_wfn_fi.in) to WFN_fi, the
+    fine wavefunctions Inteqp interpolates onto; it must run before any later bands run overwrites
+    them in outdir. The k-path is not a uniform grid, so the k-grid header is zeroed (wfng_nk = 0).
+    real_or_complex = 2 selects the complex flavor; it must match Inteqp (inteqp.cplx.x). -#}
+&input_pw2bgw
+    prefix = '__prefix__'
+    outdir = {% raw %}'{{ JOB_WORK_DIR }}/outdir'{% endraw %}
+    real_or_complex = 2
+    wfng_flag = .true.
+    wfng_file = '../WFN_fi'
+    wfng_kgrid = .true.
+    wfng_nk1 = 0
+    wfng_nk2 = 0
+    wfng_nk3 = 0
+    wfng_dk1 = 0.0
+    wfng_dk2 = 0.0
+    wfng_dk3 = 0.0
+    rhog_flag = .false.
+    vxc_flag = .false.
+/

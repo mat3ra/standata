@@ -11,8 +11,14 @@ const WFNQ_BANDS_TEMPLATE = "espresso/pw_bands_bgw_wfnq.j2.in";
 const WFN_CONVERSION_TEMPLATE = "espresso/pw2bgw_wfn.j2.in";
 const WFNQ_CONVERSION_TEMPLATE = "espresso/pw2bgw_wfnq.j2.in";
 const WFN_INNER_CONVERSION_TEMPLATE = "espresso/pw2bgw_wfn_inner.j2.in";
+const WFN_FINE_BANDS_TEMPLATE = "espresso/pw_bands_bgw_wfn_fi.j2.in";
+const WFN_FINE_CONVERSION_TEMPLATE = "espresso/pw2bgw_wfn_fi.j2.in";
 const EPSILON_TEMPLATE = "berkeleygw/epsilon.j2.inp";
 const SIGMA_TEMPLATE = "berkeleygw/sigma.j2.inp";
+const INTEQP_TEMPLATE = "berkeleygw/inteqp.j2.inp";
+const INTEQP_LINK_TEMPLATE = "shell/bash_berkeleygw_link_inteqp_inputs.j2.sh";
+const PLOT_SCRIPT_TEMPLATE = "python/plot_berkeleygw_band_structure.pyi";
+const PLOT_REQUIREMENTS_TEMPLATE = "python/requirements_plot_berkeleygw_band_structure.j2.txt";
 const Q0_SHIFT_TEMPLATES = [WFNQ_BANDS_TEMPLATE, WFNQ_CONVERSION_TEMPLATE, EPSILON_TEMPLATE];
 
 /// pw2bgw.x real_or_complex value for the complex flavor of BerkeleyGW (*.cplx.x)
@@ -20,6 +26,13 @@ const COMPLEX_FLAVOR = 2;
 
 const KGRID_DIMENSIONS = [2, 3, 4];
 const NUMBER_OF_KPOINTS = KGRID_DIMENSIONS[0] * KGRID_DIMENSIONS[1] * KGRID_DIMENSIONS[2];
+
+/// L - Gamma - X path of the face-centered cubic Brillouin zone, as KPathFormDataManager provides it
+const KPATH = [
+    { coordinates: [0.5, 0.5, 0.5], steps: 43 },
+    { coordinates: [0, 0, 0], steps: 49 },
+    { coordinates: [0.5, 0, 0.5], steps: 1 },
+];
 
 const environment = setupNunjucksEnvironment(new Environment(new FileSystemLoader(TEMPLATES_ROOT)));
 
@@ -38,6 +51,7 @@ const context = {
     },
     cutoffs: { wavefunction: 40, density: 160 },
     kgrid: { dimensions: KGRID_DIMENSIONS, shifts: [0, 0, 0] },
+    kpath: KPATH,
 };
 
 function render(templatePath: string): string {
@@ -154,11 +168,31 @@ describe("BerkeleyGW Template Rendering", () => {
             expect(maximumSigmaBand).to.be.at.most(numberOfSigmaBands);
         });
 
-        it("writes WFN, WFNq and WFN_inner for the complex flavor used by *.cplx.x", () => {
+        it("keeps Inteqp coarse bands within the Sigma band range and fine bands within WFN_fi", () => {
+            const sigmaInput = render(SIGMA_TEMPLATE);
+            const minimumSigmaBand = readIntegerParameter(sigmaInput, "band_index_min");
+            const maximumSigmaBand = readIntegerParameter(sigmaInput, "band_index_max");
+            const numberOfWfnFineBands = readIntegerParameter(
+                render(WFN_FINE_BANDS_TEMPLATE),
+                "nbnd",
+            );
+            const inteqpInput = render(INTEQP_TEMPLATE);
+            const countBands = (grid: string) =>
+                readIntegerParameter(inteqpInput, `number_val_bands_${grid}`) +
+                readIntegerParameter(inteqpInput, `number_cond_bands_${grid}`);
+
+            // eqp_co.dat holds bands band_index_min..band_index_max; Inteqp counts from band 1
+            expect(minimumSigmaBand).to.equal(1);
+            expect(countBands("coarse")).to.be.at.most(maximumSigmaBand);
+            expect(countBands("fine")).to.be.at.most(numberOfWfnFineBands);
+        });
+
+        it("writes WFN, WFNq, WFN_inner and WFN_fi for the complex flavor used by *.cplx.x", () => {
             [
                 WFN_CONVERSION_TEMPLATE,
                 WFNQ_CONVERSION_TEMPLATE,
                 WFN_INNER_CONVERSION_TEMPLATE,
+                WFN_FINE_CONVERSION_TEMPLATE,
             ].forEach((templatePath) => {
                 const realOrComplex = readIntegerParameter(render(templatePath), "real_or_complex");
                 expect(realOrComplex, templatePath).to.equal(COMPLEX_FLAVOR);
@@ -216,6 +250,33 @@ describe("BerkeleyGW Template Rendering", () => {
             if (!match) throw new Error("wfng_dk3 not found in rendered input");
             expect(Number(match[1])).to.be.closeTo(q0Shift * KGRID_DIMENSIONS[2], 1e-8);
         });
+
+        it("renders a bands run on the k-path for WFN_fi", () => {
+            const renderedInput = render(WFN_FINE_BANDS_TEMPLATE);
+            expect(renderedInput).to.include("calculation = 'bands'");
+
+            const lines = renderedInput.split("\n");
+            const headerIndex = lines.indexOf("K_POINTS crystal_b");
+            expect(headerIndex).to.be.greaterThan(-1);
+            expect(Number(lines[headerIndex + 1])).to.equal(KPATH.length);
+            const pathRows = parseNumericRows(
+                lines.slice(headerIndex + 2, headerIndex + 2 + KPATH.length),
+            );
+            expectPointsClose(
+                pathRows,
+                KPATH.map(({ coordinates, steps }) => [...coordinates, steps]),
+            );
+        });
+
+        it("converts the k-path bands as WFN_fi without a k-grid header", () => {
+            const renderedInput = render(WFN_FINE_CONVERSION_TEMPLATE);
+            expect(renderedInput).to.include("wfng_file = '../WFN_fi'");
+            expect(renderedInput).to.include("rhog_flag = .false.");
+            expect(renderedInput).to.include("vxc_flag = .false.");
+            [1, 2, 3].forEach((axis) => {
+                expect(readIntegerParameter(renderedInput, `wfng_nk${axis}`)).to.equal(0);
+            });
+        });
     });
 
     describe("Epsilon (BerkeleyGW)", () => {
@@ -237,6 +298,45 @@ describe("BerkeleyGW Template Rendering", () => {
         it("renders k-points as the full WFN_inner k-grid", () => {
             const expectedKPoints = fullGridPoints().map((point) => [...point, 1]);
             expectPointsClose(extractBlockRows(render(SIGMA_TEMPLATE), "kpoints"), expectedKPoints);
+        });
+    });
+
+    describe("Inteqp (BerkeleyGW)", () => {
+        it("links WFN_inner and eqp1.dat under the names Inteqp reads, after checking both exist", () => {
+            const script = render(INTEQP_LINK_TEMPLATE);
+            expect(script).to.include("ln -sf WFN_inner WFN_co");
+            expect(script).to.include("ln -sf eqp1.dat eqp_co.dat");
+            expect(script).to.include("for required_file in WFN_inner eqp1.dat; do");
+        });
+    });
+
+    describe("band structure plot (Python)", () => {
+        const plotScript = render(PLOT_SCRIPT_TEMPLATE);
+
+        // The k-path corners are found from bandstructure.dat, so the script needs no context
+        it("renders unchanged, with no template syntax", () => {
+            const rawScript = fs.readFileSync(
+                path.join(TEMPLATES_ROOT, PLOT_SCRIPT_TEMPLATE),
+                "utf8",
+            );
+            expect(plotScript).to.equal(rawScript);
+            expect(rawScript).to.not.match(/{[{%#]/);
+        });
+
+        it("counts the same valence bands as Inteqp", () => {
+            const plotValenceBands = readIntegerParameter(plotScript, "NUMBER_OF_VALENCE_BANDS");
+            const inteqpValenceBands = readIntegerParameter(
+                render(INTEQP_TEMPLATE),
+                "number_val_bands_fine",
+            );
+            expect(plotValenceBands).to.equal(inteqpValenceBands);
+        });
+
+        it("pins mat3ra-notebooks-utils to a full api-examples commit", () => {
+            const requirements = render(PLOT_REQUIREMENTS_TEMPLATE);
+            expect(requirements).to.match(
+                /^mat3ra-notebooks-utils\[auxilary\] @ git\+https:\/\/github\.com\/mat3ra\/api-examples\.git@[0-9a-f]{40}$/m,
+            );
         });
     });
 });

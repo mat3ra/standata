@@ -392,6 +392,15 @@ flavors:
     applicationName: espresso
     executableName: pw.x
 
+  pw_bands_bgw_wfn_fi:
+    input:
+      - name: pw_bands_bgw_wfn_fi.in
+    results: []
+    monitors:
+      - name: standard_output
+    applicationName: espresso
+    executableName: pw.x
+
   pw_nscf_magn:
     input:
       - name: pw_nscf_magn.in

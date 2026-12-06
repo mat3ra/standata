@@ -58,6 +58,7 @@ entities:
       - atomic_forces
       - berkeleygw
       - fermi_energy
+      - file_content
       - pressure
       - stress_tensor
       - total_energy

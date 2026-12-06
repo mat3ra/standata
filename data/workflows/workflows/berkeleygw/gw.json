@@ -587,6 +587,170 @@
                         }
                     ],
                     "context": [],
+                    "next": "a25669d8-d07e-5ae0-8b70-ce85cbed4882",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "type": "execution",
+                    "name": "pw_bands_bgw_wfn_fi",
+                    "head": false,
+                    "results": [],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "a25669d8-d07e-5ae0-8b70-ce85cbed4882",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": true,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": true,
+                        "name": "espresso",
+                        "shortName": "qe",
+                        "summary": "Quantum ESPRESSO",
+                        "version": "6.3",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "espresso",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": true,
+                        "isDefault": true,
+                        "name": "pw.x",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "espresso",
+                        "applicationVersion": "*",
+                        "executableName": "pw.x",
+                        "input": [
+                            {
+                                "name": "pw_bands_bgw_wfn_fi.in"
+                            }
+                        ],
+                        "isDefault": false,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "pw_bands_bgw_wfn_fi",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "espresso",
+                                "applicationVersion": "*",
+                                "content": "&CONTROL\n    calculation = 'bands'\n    title = ''\n    verbosity = 'high'\n    restart_mode = '{{ input.RESTART_MODE }}'\n    wf_collect = .true.\n    outdir = {% raw %}'{{ JOB_WORK_DIR }}/outdir'{% endraw %}\n    wfcdir = {% raw %}'{{ JOB_WORK_DIR }}/outdir'{% endraw %}\n    prefix = '__prefix__'\n    pseudo_dir = {% raw %}'{{ JOB_WORK_DIR }}/pseudo'{% endraw %}\n/\n&SYSTEM\n    ibrav = {{ input.IBRAV }}\n    nat = {{ input.NAT }}\n    ntyp = {{ input.NTYP }}\n    ecutwfc = {{ cutoffs.wavefunction }}\n    ecutrho = {{ cutoffs.density }}\n{#- Bands in WFN_fi (occupied + unoccupied): must be >= number_val_bands_fine +\n    number_cond_bands_fine in inteqp.inp #}\n    nbnd = 16\n/\n&ELECTRONS\n    conv_thr = 1.0d-10\n    diagonalization = 'david'\n    diago_david_ndim = 4\n    diago_full_acc = .true.\n/\n&IONS\n/\n&CELL\n/\nATOMIC_SPECIES\n{% for specie in input.ATOMIC_SPECIES -%}\n{{ specie.X }} {{ specie.Mass_X|sprintf(\"%f\") }} {{ specie.PseudoPot_X }}\n{% endfor %}\nATOMIC_POSITIONS crystal\n{%- set print_constraints = false %}\n{%- for position in input.ATOMIC_POSITIONS %}\n    {%- if position[\"if_pos(1)\"] != 1 or position[\"if_pos(2)\"] != 1 or position[\"if_pos(3)\"] != 1 %}\n        {%- set print_constraints = true %}\n    {%- endif %}\n{%- endfor %}\n{% for position in input.ATOMIC_POSITIONS -%}\n{{ position.X|sprintf(\"%-3s\") }} {{ position.x|sprintf(\"%14.9f\") }} {{ position.y|sprintf(\"%14.9f\") }} {{ position.z|sprintf(\"%14.9f\") }}{% if print_constraints %} {{ position[\"if_pos(1)\"] }} {{ position[\"if_pos(2)\"] }} {{ position[\"if_pos(3)\"] }}{% endif %}\n{% endfor %}\nCELL_PARAMETERS angstrom\n{{ input.CELL_PARAMETERS.v1[0]|sprintf(\"%14.9f\") }} {{ input.CELL_PARAMETERS.v1[1]|sprintf(\"%14.9f\") }} {{ input.CELL_PARAMETERS.v1[2]|sprintf(\"%14.9f\") }}\n{{ input.CELL_PARAMETERS.v2[0]|sprintf(\"%14.9f\") }} {{ input.CELL_PARAMETERS.v2[1]|sprintf(\"%14.9f\") }} {{ input.CELL_PARAMETERS.v2[2]|sprintf(\"%14.9f\") }}\n{{ input.CELL_PARAMETERS.v3[0]|sprintf(\"%14.9f\") }} {{ input.CELL_PARAMETERS.v3[1]|sprintf(\"%14.9f\") }} {{ input.CELL_PARAMETERS.v3[2]|sprintf(\"%14.9f\") }}\n{#- k-path for the band structure (KPathFormDataManager), as in pw_bands.j2.in. Inteqp reads\n    these points from WFN_fi as given (no_symmetries_fine_grid in inteqp.inp). #}\nK_POINTS crystal_b\n{{kpath.length}}\n{% for point in kpath -%}\n{% for d in point.coordinates %}{{d|sprintf(\"%14.9f\")}} {% endfor -%}{{point.steps}}\n{% endfor %}\n",
+                                "contextProviders": [
+                                    {
+                                        "name": "KPathFormDataManager"
+                                    },
+                                    {
+                                        "name": "QEPWXInputDataManager"
+                                    },
+                                    {
+                                        "name": "PlanewaveCutoffDataManager"
+                                    }
+                                ],
+                                "executableName": "pw.x",
+                                "name": "pw_bands_bgw_wfn_fi.in",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "next": "da9e1efb-94b6-5515-9b0d-8dd5f5b4fd71",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "type": "execution",
+                    "name": "pw2bgw_wfn_fi",
+                    "head": false,
+                    "results": [],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "da9e1efb-94b6-5515-9b0d-8dd5f5b4fd71",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": true,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": true,
+                        "name": "espresso",
+                        "shortName": "qe",
+                        "summary": "Quantum ESPRESSO",
+                        "version": "6.3",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "espresso",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": false,
+                        "name": "pw2bgw.x",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "espresso",
+                        "applicationVersion": "*",
+                        "executableName": "pw2bgw.x",
+                        "input": [
+                            {
+                                "name": "pw2bgw_wfn_fi.in"
+                            }
+                        ],
+                        "isDefault": false,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "pw2bgw_wfn_fi",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "espresso",
+                                "applicationVersion": "*",
+                                "content": "{#- See pw2bgw_wfn.j2.in. Converts the k-path bands (see pw_bands_bgw_wfn_fi.in) to WFN_fi, the\n    fine wavefunctions Inteqp interpolates onto; it must run before any later bands run overwrites\n    them in outdir. The k-path is not a uniform grid, so the k-grid header is zeroed (wfng_nk = 0).\n    real_or_complex = 2 selects the complex flavor; it must match Inteqp (inteqp.cplx.x). -#}\n&input_pw2bgw\n    prefix = '__prefix__'\n    outdir = {% raw %}'{{ JOB_WORK_DIR }}/outdir'{% endraw %}\n    real_or_complex = 2\n    wfng_flag = .true.\n    wfng_file = '../WFN_fi'\n    wfng_kgrid = .true.\n    wfng_nk1 = 0\n    wfng_nk2 = 0\n    wfng_nk3 = 0\n    wfng_dk1 = 0.0\n    wfng_dk2 = 0.0\n    wfng_dk3 = 0.0\n    rhog_flag = .false.\n    vxc_flag = .false.\n/\n",
+                                "contextProviders": [],
+                                "executableName": "pw2bgw.x",
+                                "name": "pw2bgw_wfn_fi.in",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 }
@@ -793,6 +957,362 @@
             ],
             "schemaVersion": "2022.8.16",
             "isDraft": false
+        },
+        {
+            "_id": "40bec3c3-2bca-54b0-831e-313a7dffdaa1",
+            "name": "Inteqp inputs",
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": false,
+                "name": "shell",
+                "shortName": "sh",
+                "summary": "Shell Script",
+                "version": "5.1.8",
+                "schemaVersion": "2022.8.16"
+            },
+            "properties": [],
+            "model": {
+                "type": "unknown",
+                "subtype": "unknown",
+                "method": {
+                    "type": "unknown",
+                    "subtype": "unknown",
+                    "data": {}
+                }
+            },
+            "units": [
+                {
+                    "type": "execution",
+                    "name": "berkeleygw_link_inteqp_inputs",
+                    "head": true,
+                    "results": [],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "85e2c3ed-bf90-572e-90af-33f40fcc19da",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": false,
+                        "name": "shell",
+                        "shortName": "sh",
+                        "summary": "Shell Script",
+                        "version": "5.1.8",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "name": "sh",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "executableName": "sh",
+                        "input": [
+                            {
+                                "name": "berkeleygw_link_inteqp_inputs.sh"
+                            }
+                        ],
+                        "isDefault": false,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "berkeleygw_link_inteqp_inputs",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "shell",
+                                "applicationVersion": "*",
+                                "content": "#!/bin/bash\n\n# ---------------------------------------------------------------- #\n#                                                                  #\n#  Links the coarse-grid inputs of BerkeleyGW Inteqp               #\n#                                                                  #\n#  inteqp.cplx.x reads fixed file names from the job working       #\n#  directory: WFN_co, the coarse-grid wavefunctions Sigma used     #\n#  (WFN_inner), and eqp_co.dat, the quasiparticle energies Sigma   #\n#  wrote (eqp1.dat). Runs after Sigma, so both targets exist.      #\n#                                                                  #\n# ---------------------------------------------------------------- #\n\nset -e\n\n# ln -s succeeds for a missing target, so check that Sigma produced its outputs\nfor required_file in WFN_inner eqp1.dat; do\n    if [ ! -f \"${required_file}\" ]; then\n        echo \"${required_file} not found in $(pwd): did Sigma run?\" >&2\n        exit 1\n    fi\ndone\n\nln -sf WFN_inner WFN_co\nln -sf eqp1.dat eqp_co.dat\n",
+                                "contextProviders": [],
+                                "executableName": "sh",
+                                "name": "berkeleygw_link_inteqp_inputs.sh",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                }
+            ],
+            "schemaVersion": "2022.8.16",
+            "isDraft": false
+        },
+        {
+            "_id": "e78156a2-902d-5469-8c97-7e757c7cd517",
+            "name": "GW band structure (BerkeleyGW)",
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": true,
+                "name": "berkeleygw",
+                "runConfig": {
+                    "commandTemplate": "mpirun -machinefile {MACHINEFILE} -np {NP} $EXEC_CMD {EXECUTABLE} > {OUTPUTFILE}"
+                },
+                "shortName": "bgw",
+                "summary": "BerkeleyGW",
+                "version": "4.0",
+                "schemaVersion": "2022.8.16"
+            },
+            "properties": [],
+            "model": {
+                "type": "unknown",
+                "subtype": "unknown",
+                "method": {
+                    "type": "unknown",
+                    "subtype": "unknown",
+                    "data": {}
+                }
+            },
+            "units": [
+                {
+                    "type": "execution",
+                    "name": "inteqp",
+                    "head": true,
+                    "results": [],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "3b0c5bd8-70b2-5244-ab26-1a41ee5d3701",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": true,
+                        "name": "berkeleygw",
+                        "runConfig": {
+                            "commandTemplate": "mpirun -machinefile {MACHINEFILE} -np {NP} $EXEC_CMD {EXECUTABLE} > {OUTPUTFILE}"
+                        },
+                        "shortName": "bgw",
+                        "summary": "BerkeleyGW",
+                        "version": "4.0",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "berkeleygw",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": false,
+                        "name": "inteqp.cplx.x",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "berkeleygw",
+                        "applicationVersion": "*",
+                        "executableName": "inteqp.cplx.x",
+                        "input": [
+                            {
+                                "name": "inteqp.inp"
+                            }
+                        ],
+                        "isDefault": true,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "inteqp",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "berkeleygw",
+                                "applicationVersion": "*",
+                                "content": "{#- Inteqp interpolates the Sigma quasiparticle corrections from the coarse k-grid onto the fine\n    k-path and writes the mean-field and quasiparticle band structure to bandstructure.dat.\n    It reads WFN_co (the coarse WFN_inner bands Sigma used) and eqp_co.dat (Sigma's eqp1.dat), both\n    linked by berkeleygw_link_inteqp_inputs.sh, and WFN_fi (k-path, see pw2bgw_wfn_fi.in).\n    Bands are counted from the lowest band: valence + conduction bands on the coarse grid must lie\n    within band_index_min..band_index_max of sigma.inp, the only bands present in eqp_co.dat, and\n    the fine bands must not exceed nbnd in WFN_fi (see pw_bands_bgw_wfn_fi.in). -#}\n# Number of occupied bands of the material (4 for silicon: 8 valence electrons, 2 per band)\nnumber_val_bands_coarse 4\nnumber_val_bands_fine 4\n\n# Number of unoccupied bands to interpolate\nnumber_cond_bands_coarse 10\nnumber_cond_bands_fine 10\n\n# Unfold the coarse grid with the crystal symmetries (WFN_co already holds the full grid, so this\n# only adds equivalent points); use every point of the k-path as given, without unfolding\nuse_symmetries_coarse_grid\nno_symmetries_fine_grid\n",
+                                "contextProviders": [],
+                                "executableName": "inteqp.cplx.x",
+                                "name": "inteqp.inp",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                }
+            ],
+            "schemaVersion": "2022.8.16",
+            "isDraft": false
+        },
+        {
+            "_id": "e79a6957-5098-5380-b7d5-37b11b70b377",
+            "name": "Plot band structure",
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": false,
+                "isUsingMaterial": true,
+                "name": "python",
+                "shortName": "py",
+                "summary": "Python Script",
+                "version": "3.10.13",
+                "schemaVersion": "2022.8.16"
+            },
+            "properties": [
+                "file_content"
+            ],
+            "model": {
+                "type": "unknown",
+                "subtype": "unknown",
+                "method": {
+                    "type": "unknown",
+                    "subtype": "unknown",
+                    "data": {}
+                }
+            },
+            "units": [
+                {
+                    "type": "execution",
+                    "name": "plot_berkeleygw_band_structure",
+                    "head": true,
+                    "results": [
+                        {
+                            "name": "file_content",
+                            "basename": "band_structure.png",
+                            "filetype": "image"
+                        }
+                    ],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "dd61bcaa-abdb-5e4c-acec-aa7d65ad0a51",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": false,
+                        "isUsingMaterial": true,
+                        "name": "python",
+                        "shortName": "py",
+                        "summary": "Python Script",
+                        "version": "3.10.13",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "python",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "name": "python",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "python",
+                        "applicationVersion": "*",
+                        "executableName": "python",
+                        "input": [
+                            {
+                                "name": "script.py",
+                                "templateName": "plot_berkeleygw_band_structure.py"
+                            },
+                            {
+                                "name": "requirements.txt",
+                                "templateName": "requirements_plot_berkeleygw_band_structure.txt"
+                            }
+                        ],
+                        "isDefault": false,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "plot_berkeleygw_band_structure",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [
+                            {
+                                "basename": "band_structure.png",
+                                "filetype": "image",
+                                "name": "file_content"
+                            }
+                        ],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "python",
+                                "applicationVersion": "*",
+                                "content": "# ---------------------------------------------------------------- #\n#                                                                  #\n#  Plots the band structure that BerkeleyGW Inteqp wrote to        #\n#  bandstructure.dat and saves it as band_structure.png.           #\n#                                                                  #\n#  The mean-field and GW bands are each shifted so that their own  #\n#  valence band maximum is at 0 eV. The high-symmetry points are   #\n#  the corners of the k-path, found the way QE bands.x does: the   #\n#  first and last k-points, and every k-point where the path       #\n#  changes direction. They are named from HIGH_SYMMETRY_POINT_     #\n#  LABELS when the number of corners matches, else left unnamed.   #\n#                                                                  #\n# ---------------------------------------------------------------- #\n\nfrom mat3ra.notebooks_utils.core.entity.property.band_structure_analysis import (\n    align_to_valence_band_maximum,\n    get_band_gaps,\n    get_high_symmetry_points,\n    parse_inteqp_band_structure,\n)\nfrom mat3ra.notebooks_utils.ipython.entity.property.band_structure_plot import plot_band_structure\nfrom mat3ra.notebooks_utils.ipython.plot._matplotlib import save_matplotlib_figure_as_png\n\nBAND_STRUCTURE_FILE = \"bandstructure.dat\"\nPLOT_FILE = \"band_structure.png\"\nPLOT_TITLE = \"Band structure: mean field and GW\"\n\n# Number of occupied bands: must equal number_val_bands_fine in inteqp.inp\nNUMBER_OF_VALENCE_BANDS = 4\n\n# Energy window of the plot (eV), relative to the valence band maximum\nENERGY_RANGE = (-13.0, 5.0)\n\n# Names of the k-path corners in order (default FCC k-path of pw_bands_bgw_wfn_fi)\nHIGH_SYMMETRY_POINT_LABELS = [\"L\", \"Γ\", \"X\", \"U\", \"Γ\"]\n\nwith open(BAND_STRUCTURE_FILE) as band_structure_file:\n    band_structure = parse_inteqp_band_structure(band_structure_file.read())\nband_structure = align_to_valence_band_maximum(band_structure, NUMBER_OF_VALENCE_BANDS)\n\nfor method, band_gap in get_band_gaps(band_structure, NUMBER_OF_VALENCE_BANDS).items():\n    print(f\"{method} band gap along the k-path: {band_gap:.3f} eV\")\n\nspecial_points = get_high_symmetry_points(band_structure, HIGH_SYMMETRY_POINT_LABELS)\nif len(special_points) != len(HIGH_SYMMETRY_POINT_LABELS):\n    print(f\"Found {len(special_points)} k-path corners, but {len(HIGH_SYMMETRY_POINT_LABELS)} labels: \"\n          \"marking the corners without names.\")\n\nfigure = plot_band_structure(band_structure, special_points, ENERGY_RANGE, PLOT_TITLE)\nsave_matplotlib_figure_as_png(figure, PLOT_FILE)\nprint(f\"Saved {PLOT_FILE}\")\n",
+                                "contextProviders": [],
+                                "executableName": "python",
+                                "name": "script.py",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        },
+                        {
+                            "template": {
+                                "applicationName": "python",
+                                "applicationVersion": "*",
+                                "content": "# ------------------------------------------------------------------ #\n#                                                                    #\n#  Python package requirements for plot_berkeleygw_band_structure    #\n#                                                                    #\n#  mat3ra-notebooks-utils is pinned to a commit of api-examples      #\n#  until a release with the band structure utilities is on PyPI.     #\n#  The auxilary extra installs matplotlib; ipython is needed by      #\n#  save_matplotlib_figure_as_png, whose module imports IPython.      #\n#                                                                    #\n# ------------------------------------------------------------------ #\n\nmat3ra-notebooks-utils[auxilary] @ git+https://github.com/mat3ra/api-examples.git@79048d4fbc9c6a722fecb13720c00cf08da27d83\nipython\n",
+                                "contextProviders": [],
+                                "executableName": "python",
+                                "name": "requirements.txt",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                }
+            ],
+            "schemaVersion": "2022.8.16",
+            "isDraft": false
         }
     ],
     "units": [
@@ -825,6 +1345,51 @@
             "flowchartId": "0979f259-9b64-5abe-9020-2f1f9054d83d",
             "schemaVersion": "2022.8.16",
             "isDefault": false
+        },
+        {
+            "type": "subworkflow",
+            "name": "Inteqp inputs",
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "_id": "40bec3c3-2bca-54b0-831e-313a7dffdaa1",
+            "flowchartId": "f7881732-82c4-53f3-8513-c8c83828fdae",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "type": "subworkflow",
+            "name": "GW band structure (BerkeleyGW)",
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "_id": "e78156a2-902d-5469-8c97-7e757c7cd517",
+            "flowchartId": "d4b3fee3-d944-55c7-9775-2666b5838e89",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "type": "subworkflow",
+            "name": "Plot band structure",
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "_id": "e79a6957-5098-5380-b7d5-37b11b70b377",
+            "flowchartId": "b81e98db-6227-552a-adfd-4a8d2db00de3",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
         }
     ],
     "properties": [
@@ -834,7 +1399,8 @@
         "stress_tensor",
         "total_energy",
         "total_energy_contributions",
-        "total_force"
+        "total_force",
+        "file_content"
     ],
     "workflows": [],
     "schemaVersion": "2022.8.16",

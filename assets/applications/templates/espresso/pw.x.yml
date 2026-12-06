@@ -428,3 +428,12 @@
     - name: PlanewaveCutoffDataManager
   applicationName: espresso
   executableName: pw.x
+
+- content: !readFile 'input_files_templates/espresso/pw_bands_bgw_wfn_fi.j2.in'
+  name: pw_bands_bgw_wfn_fi.in
+  contextProviders:
+    - name: KPathFormDataManager
+    - name: QEPWXInputDataManager
+    - name: PlanewaveCutoffDataManager
+  applicationName: espresso
+  executableName: pw.x
