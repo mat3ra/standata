@@ -9,5 +9,5 @@
 #                                                                    #
 # ------------------------------------------------------------------ #
 
-mat3ra-notebooks-utils[auxilary] @ git+https://github.com/mat3ra/api-examples.git@79048d4fbc9c6a722fecb13720c00cf08da27d83
+mat3ra-notebooks-utils[auxilary] @ git+https://github.com/mat3ra/api-examples.git@f7e729ea8de860469d26e6c7f6a7b8e68f5544b5
 ipython

@@ -31,8 +31,10 @@ NUMBER_OF_VALENCE_BANDS = 4
 # Energy window of the plot (eV), relative to the valence band maximum
 ENERGY_RANGE = (-13.0, 5.0)
 
-# Names of the k-path corners in order (default FCC k-path of pw_bands_bgw_wfn_fi)
-HIGH_SYMMETRY_POINT_LABELS = ["L", "Γ", "X", "U", "Γ"]
+# Names of the k-path corners in order: the default FCC k-path (AFLOW, made's reciprocal_paths.json)
+# that pw_bands_bgw_wfn_fi gets from KPathFormDataManager. The jump L | U is a straight segment in
+# pw.x, so both ends are corners. Edit this list if the k-path is changed.
+HIGH_SYMMETRY_POINT_LABELS = ["Γ", "X", "W", "K", "Γ", "L", "U", "W", "L", "U", "X"]
 
 with open(BAND_STRUCTURE_FILE) as band_structure_file:
     band_structure = parse_inteqp_band_structure(band_structure_file.read())
