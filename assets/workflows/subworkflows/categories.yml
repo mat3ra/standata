@@ -81,6 +81,11 @@ entities:
   - filename: berkeleygw/inteqp.json
     categories:
       - berkeleygw
+  - filename: berkeleygw/plot_band_structure.json
+    categories:
+      - berkeleygw
+      - file_content
+      - python
   - filename: deepmd/deepmd.json
     categories:
       - deepmd

@@ -17,6 +17,8 @@ const EPSILON_TEMPLATE = "berkeleygw/epsilon.j2.inp";
 const SIGMA_TEMPLATE = "berkeleygw/sigma.j2.inp";
 const INTEQP_TEMPLATE = "berkeleygw/inteqp.j2.inp";
 const INTEQP_LINK_TEMPLATE = "shell/bash_berkeleygw_link_inteqp_inputs.j2.sh";
+const PLOT_SCRIPT_TEMPLATE = "python/plot_berkeleygw_band_structure.pyi";
+const PLOT_REQUIREMENTS_TEMPLATE = "python/requirements_plot_berkeleygw_band_structure.j2.txt";
 const Q0_SHIFT_TEMPLATES = [WFNQ_BANDS_TEMPLATE, WFNQ_CONVERSION_TEMPLATE, EPSILON_TEMPLATE];
 
 /// pw2bgw.x real_or_complex value for the complex flavor of BerkeleyGW (*.cplx.x)
@@ -305,6 +307,36 @@ describe("BerkeleyGW Template Rendering", () => {
             expect(script).to.include("ln -sf WFN_inner WFN_co");
             expect(script).to.include("ln -sf eqp1.dat eqp_co.dat");
             expect(script).to.include("for required_file in WFN_inner eqp1.dat; do");
+        });
+    });
+
+    describe("band structure plot (Python)", () => {
+        const plotScript = render(PLOT_SCRIPT_TEMPLATE);
+
+        // The k-path corners are found from bandstructure.dat, so the script needs no context
+        it("renders unchanged, with no template syntax", () => {
+            const rawScript = fs.readFileSync(
+                path.join(TEMPLATES_ROOT, PLOT_SCRIPT_TEMPLATE),
+                "utf8",
+            );
+            expect(plotScript).to.equal(rawScript);
+            expect(rawScript).to.not.match(/{[{%#]/);
+        });
+
+        it("counts the same valence bands as Inteqp", () => {
+            const plotValenceBands = readIntegerParameter(plotScript, "NUMBER_OF_VALENCE_BANDS");
+            const inteqpValenceBands = readIntegerParameter(
+                render(INTEQP_TEMPLATE),
+                "number_val_bands_fine",
+            );
+            expect(plotValenceBands).to.equal(inteqpValenceBands);
+        });
+
+        it("pins mat3ra-notebooks-utils to a full api-examples commit", () => {
+            const requirements = render(PLOT_REQUIREMENTS_TEMPLATE);
+            expect(requirements).to.match(
+                /^mat3ra-notebooks-utils\[auxilary\] @ git\+https:\/\/github\.com\/mat3ra\/api-examples\.git@[0-9a-f]{40}$/m,
+            );
         });
     });
 });

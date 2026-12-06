@@ -8,3 +8,5 @@ units:
     type: subworkflow
   - name: inteqp
     type: subworkflow
+  - name: plot_band_structure
+    type: subworkflow

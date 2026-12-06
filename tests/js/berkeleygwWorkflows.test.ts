@@ -25,12 +25,14 @@ describe("BerkeleyGW Workflows", () => {
             "GW (BerkeleyGW)",
             "Inteqp inputs",
             "GW band structure (BerkeleyGW)",
+            "Plot band structure",
         ]);
         expect(subworkflows.map((subworkflow) => subworkflow.application.name)).to.deep.equal([
             "espresso",
             "berkeleygw",
             "shell",
             "berkeleygw",
+            "python",
         ]);
     });
 
@@ -53,5 +55,17 @@ describe("BerkeleyGW Workflows", () => {
         expect(unitNames("GW (BerkeleyGW)")).to.deep.equal(["epsilon", "sigma"]);
         expect(unitNames("Inteqp inputs")).to.deep.equal(["berkeleygw_link_inteqp_inputs"]);
         expect(unitNames("GW band structure (BerkeleyGW)")).to.deep.equal(["inteqp"]);
+    });
+
+    it("plots the band structure last and returns the PNG as an image", () => {
+        const plotUnit = subworkflows.find(
+            (subworkflow) => subworkflow.name === "Plot band structure",
+        )?.units[0] as unknown as { name: string; results: object[] };
+        expect(plotUnit.name).to.equal("plot_berkeleygw_band_structure");
+        expect(plotUnit.results).to.deep.include({
+            name: "file_content",
+            basename: "band_structure.png",
+            filetype: "image",
+        });
     });
 });
