@@ -83,6 +83,7 @@ entities:
     categories:
       - band_structure
       - berkeleygw
+      - fermi_energy
   - filename: berkeleygw/plot_band_structure.json
     categories:
       - berkeleygw

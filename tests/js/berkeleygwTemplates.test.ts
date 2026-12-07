@@ -323,13 +323,12 @@ describe("BerkeleyGW Template Rendering", () => {
             expect(rawScript).to.not.match(/{[{%#]/);
         });
 
-        it("counts the same valence bands as Inteqp", () => {
-            const plotValenceBands = readIntegerParameter(plotScript, "NUMBER_OF_VALENCE_BANDS");
-            const inteqpValenceBands = readIntegerParameter(
-                render(INTEQP_TEMPLATE),
-                "number_val_bands_fine",
-            );
-            expect(plotValenceBands).to.equal(inteqpValenceBands);
+        // The plot reads number_val_bands_fine from the Inteqp input in the job directory, so it
+        // cannot disagree with Inteqp about the number of valence bands
+        it("reads the number of valence bands from the Inteqp input", () => {
+            expect(plotScript).to.include('INTEQP_INPUT_FILE = "inteqp.inp"');
+            expect(plotScript).to.not.include("NUMBER_OF_VALENCE_BANDS");
+            expect(render(INTEQP_TEMPLATE)).to.match(/^number_val_bands_fine\s+\d+$/m);
         });
 
         it("pins mat3ra-notebooks-utils to a full api-examples commit", () => {

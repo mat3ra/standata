@@ -1,6 +1,7 @@
 monitors:
   - name: standard_output
 results:
+  - name: fermi_energy
   - name: band_structure
 flavors:
   inteqp:
@@ -8,6 +9,7 @@ flavors:
     input:
       - name: inteqp.inp
     results:
+      - name: fermi_energy
       - name: band_structure
     monitors:
       - name: standard_output

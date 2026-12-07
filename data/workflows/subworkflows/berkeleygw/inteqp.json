@@ -5,7 +5,8 @@
         "name": "berkeleygw"
     },
     "properties": [
-        "band_structure"
+        "band_structure",
+        "fermi_energy"
     ],
     "model": {
         "type": "unknown",
@@ -22,6 +23,9 @@
             "name": "inteqp",
             "head": true,
             "results": [
+                {
+                    "name": "fermi_energy"
+                },
                 {
                     "name": "band_structure"
                 }
@@ -79,6 +83,9 @@
                 "postProcessors": [],
                 "preProcessors": [],
                 "results": [
+                    {
+                        "name": "fermi_energy"
+                    },
                     {
                         "name": "band_structure"
                     }

@@ -60,11 +60,13 @@ describe("BerkeleyGW Workflows", () => {
         expect(fineBandsUnit.results).to.deep.include({ name: "band_structure" });
     });
 
-    it("returns the GW band structure from Inteqp", () => {
+    it("returns the GW band structure and its Fermi energy from Inteqp", () => {
         const inteqpUnit = subworkflows
             .find((subworkflow) => subworkflow.name === "GW band structure (BerkeleyGW)")
             ?.units.find((unit) => unit.name === "inteqp") as unknown as { results: object[] };
         expect(inteqpUnit.results).to.deep.include({ name: "band_structure" });
+        // The web application aligns a band structure to the fermi_energy of its own subworkflow
+        expect(inteqpUnit.results).to.deep.include({ name: "fermi_energy" });
     });
 
     it("links the Sigma outputs before Inteqp runs", () => {
