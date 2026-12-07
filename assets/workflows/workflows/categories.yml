@@ -56,8 +56,10 @@ entities:
   - filename: berkeleygw/gw.json
     categories:
       - atomic_forces
+      - band_structure
       - berkeleygw
       - fermi_energy
+      - file_content
       - pressure
       - stress_tensor
       - total_energy

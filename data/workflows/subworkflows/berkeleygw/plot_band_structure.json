@@ -1,0 +1,129 @@
+{
+    "_id": "e79a6957-5098-5380-b7d5-37b11b70b377",
+    "name": "Plot band structure",
+    "application": {
+        "name": "berkeleygw"
+    },
+    "properties": [
+        "file_content"
+    ],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "type": "execution",
+            "name": "plot_berkeleygw_band_structure",
+            "head": true,
+            "results": [
+                {
+                    "name": "file_content",
+                    "basename": "band_structure.png",
+                    "filetype": "image"
+                }
+            ],
+            "monitors": [
+                {
+                    "name": "standard_output"
+                }
+            ],
+            "flowchartId": "dd61bcaa-abdb-5e4c-acec-aa7d65ad0a51",
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": true,
+                "name": "python",
+                "shortName": "py",
+                "summary": "Python Script",
+                "version": "3.11.10",
+                "schemaVersion": "2022.8.16"
+            },
+            "executable": {
+                "applicationName": "python",
+                "applicationVersion": "*",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "name": "python",
+                "schemaVersion": "2022.8.16"
+            },
+            "flavor": {
+                "applicationName": "python",
+                "applicationVersion": "*",
+                "executableName": "python",
+                "input": [
+                    {
+                        "name": "script.py",
+                        "templateName": "plot_berkeleygw_band_structure.py"
+                    },
+                    {
+                        "name": "requirements.txt",
+                        "templateName": "requirements_plot_berkeleygw_band_structure.txt"
+                    }
+                ],
+                "isDefault": false,
+                "monitors": [
+                    {
+                        "name": "standard_output"
+                    }
+                ],
+                "name": "plot_berkeleygw_band_structure",
+                "postProcessors": [],
+                "preProcessors": [],
+                "results": [
+                    {
+                        "basename": "band_structure.png",
+                        "filetype": "image",
+                        "name": "file_content"
+                    }
+                ],
+                "schemaVersion": "2022.8.16"
+            },
+            "input": [
+                {
+                    "template": {
+                        "applicationName": "python",
+                        "applicationVersion": "*",
+                        "content": "# ---------------------------------------------------------------- #\n#                                                                  #\n#  Plots the band structure that BerkeleyGW Inteqp wrote to        #\n#  bandstructure.dat and saves it as band_structure.png.           #\n#                                                                  #\n#  The number of valence bands is number_val_bands_fine of         #\n#  inteqp.inp. If both mean field and GW have a band gap along     #\n#  the k-path, each is shifted so that its own valence band        #\n#  maximum is at 0 eV. Otherwise (a metal) the absolute energies   #\n#  are plotted. The high-symmetry points are the corners of the    #\n#  k-path, found the way QE bands.x does: the first and last       #\n#  k-points, and every k-point where the path changes direction.   #\n#  They are named from HIGH_SYMMETRY_POINT_LABELS when the number  #\n#  of corners matches, else left unnamed.                          #\n#                                                                  #\n# ---------------------------------------------------------------- #\n\nfrom mat3ra.notebooks_utils.core.entity.property.band_structure_analysis import (\n    align_to_valence_band_maximum,\n    get_band_gaps,\n    get_high_symmetry_points,\n    has_band_gap,\n    parse_inteqp_band_structure,\n    read_number_of_valence_bands,\n)\nfrom mat3ra.notebooks_utils.ipython.entity.property.band_structure_plot import plot_band_structure\nfrom mat3ra.notebooks_utils.ipython.plot._matplotlib import save_matplotlib_figure_as_png\n\nBAND_STRUCTURE_FILE = \"bandstructure.dat\"\nINTEQP_INPUT_FILE = \"inteqp.inp\"\nPLOT_FILE = \"band_structure.png\"\nPLOT_TITLE = \"Band structure: mean field and GW\"\n\n# Energy window of the plot (eV), relative to the valence band maximum; a metal is plotted in full\nENERGY_RANGE = (-13.0, 5.0)\n\n# Names of the k-path corners in order: the default FCC k-path (AFLOW, made's reciprocal_paths.json)\n# that pw_bands_bgw_wfn_fi gets from KPathFormDataManager. The jump L | U is a straight segment in\n# pw.x, so both ends are corners. Edit this list if the k-path is changed.\nHIGH_SYMMETRY_POINT_LABELS = [\"Γ\", \"X\", \"W\", \"K\", \"Γ\", \"L\", \"U\", \"W\", \"L\", \"U\", \"X\"]\n\nwith open(INTEQP_INPUT_FILE) as inteqp_input_file:\n    number_of_valence_bands = read_number_of_valence_bands(inteqp_input_file.read())\nwith open(BAND_STRUCTURE_FILE) as band_structure_file:\n    band_structure = parse_inteqp_band_structure(band_structure_file.read())\n\nis_gapped = has_band_gap(band_structure, number_of_valence_bands)\nif is_gapped:\n    for method, band_gap in get_band_gaps(band_structure, number_of_valence_bands).items():\n        print(f\"{method} band gap along the k-path: {band_gap:.3f} eV\")\n    band_structure = align_to_valence_band_maximum(band_structure, number_of_valence_bands)\nelse:\n    print(\"No band gap along the k-path (metal): plotting absolute energies.\")\n\nspecial_points = get_high_symmetry_points(band_structure, HIGH_SYMMETRY_POINT_LABELS)\nif len(special_points) != len(HIGH_SYMMETRY_POINT_LABELS):\n    print(f\"Found {len(special_points)} k-path corners, but {len(HIGH_SYMMETRY_POINT_LABELS)} labels: \"\n          \"marking the corners without names.\")\n\nfigure = plot_band_structure(\n    band_structure,\n    special_points,\n    ENERGY_RANGE if is_gapped else None,\n    PLOT_TITLE,\n    show_zero_energy_line=is_gapped,\n)\nsave_matplotlib_figure_as_png(figure, PLOT_FILE)\nprint(f\"Saved {PLOT_FILE}\")\n",
+                        "contextProviders": [],
+                        "executableName": "python",
+                        "name": "script.py",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                },
+                {
+                    "template": {
+                        "applicationName": "python",
+                        "applicationVersion": "*",
+                        "content": "# ------------------------------------------------------------------ #\n#                                                                    #\n#  Python package requirements for plot_berkeleygw_band_structure    #\n#                                                                    #\n#  mat3ra-notebooks-utils is pinned to a commit of api-examples      #\n#  until a release with the band structure utilities is on PyPI.     #\n#  The auxilary extra installs matplotlib; ipython is needed by      #\n#  save_matplotlib_figure_as_png, whose module imports IPython.      #\n#                                                                    #\n# ------------------------------------------------------------------ #\n\nmat3ra-notebooks-utils[auxilary] @ git+https://github.com/mat3ra/api-examples.git@f7e729ea8de860469d26e6c7f6a7b8e68f5544b5\nipython\n",
+                        "contextProviders": [],
+                        "executableName": "python",
+                        "name": "requirements.txt",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                }
+            ],
+            "context": [],
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}

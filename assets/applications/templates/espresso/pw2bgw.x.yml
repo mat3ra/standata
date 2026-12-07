@@ -18,3 +18,9 @@
     - name: KGridFormDataManager
   applicationName: espresso
   executableName: pw2bgw.x
+
+- content: !readFile 'input_files_templates/espresso/pw2bgw_wfn_fi.j2.in'
+  name: pw2bgw_wfn_fi.in
+  contextProviders: []
+  applicationName: espresso
+  executableName: pw2bgw.x
