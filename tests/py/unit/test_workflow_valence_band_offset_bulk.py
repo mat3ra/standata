@@ -45,8 +45,6 @@ RESULT_BY_SCOPE = {
 }
 PUBLISHED_RESULTS_BY_OPERAND = {
     ("valence_band_offset_bulk", "VALENCE_BAND_OFFSET"): ["valence_band_offset"],
-    ("schottky_barrier_bulk", "SCHOTTKY_BARRIER_P"): ["schottky_barrier_height_p"],
-    ("schottky_barrier_bulk", "SCHOTTKY_BARRIER_N"): ["schottky_barrier_height_n"],
 }
 
 
