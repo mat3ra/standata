@@ -124,17 +124,19 @@ def test_equation_of_state_volume_loop():
     assert template["content"].count("VOLUME_SCALE ** (1.0 / 3.0)") == 9
 
 
-SCOPE_CHECK_WORKFLOWS = ["valence_band_offset", "valence_band_offset_bulk", "schottky_barrier", "schottky_barrier_bulk"]
+@pytest.mark.parametrize("workflow_path", workflows_data["filesMapByName"])
+def test_flowchart_ids_unique(workflow_path):
+    workflow = workflows_data["filesMapByName"][workflow_path]
+    units = [unit for subworkflow in workflow["subworkflows"] for unit in subworkflow["units"]] + workflow["units"]
+    flowchart_ids = [unit["flowchartId"] for unit in units]
+    duplicates = {flowchart_id for flowchart_id in flowchart_ids if flowchart_ids.count(flowchart_id) > 1}
+    assert not duplicates, f"duplicate flowchartIds {duplicates}: set uniqueFlowchartIds on the repeated subworkflow"
 
 
 @pytest.mark.parametrize("workflow_path", workflows_data["filesMapByName"])
-def test_flowchart_ids_unique_and_input_scopes_resolve_within_subworkflow_or_earlier(workflow_path):
-    workflow = workflows_data["filesMapByName"][workflow_path]
+def test_input_scopes_resolve_within_subworkflow_or_earlier(workflow_path):
     flowchart_ids = []
-    for subworkflow in workflow["subworkflows"]:
+    for subworkflow in workflows_data["filesMapByName"][workflow_path]["subworkflows"]:
         flowchart_ids += [unit["flowchartId"] for unit in subworkflow["units"]]
         scopes = {item["scope"] for unit in subworkflow["units"] for item in unit.get("input", []) if "scope" in item}
-        if workflow_path in [f"espresso/{name}.json" for name in SCOPE_CHECK_WORKFLOWS]:
-            assert scopes <= set(flowchart_ids)
-    flowchart_ids += [unit["flowchartId"] for unit in workflow["units"]]
-    assert len(set(flowchart_ids)) == len(flowchart_ids)
+        assert scopes - {"global"} <= set(flowchart_ids)

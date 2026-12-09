@@ -36,9 +36,9 @@ if INTERFACE["basis"]["units"] == "cartesian":
 heights = coordinates[:, 2] % 1
 positions = np.arange(len(profile)) / len(profile)
 averages = []
-for bulk, own_elements, other_elements in (
-    (BULK_LEFT, left_elements, right_elements),
-    (BULK_RIGHT, right_elements, left_elements),
+for bulk_name, bulk, own_elements, other_elements in (
+    ("BULK_LEFT", BULK_LEFT, left_elements, right_elements),
+    ("BULK_RIGHT", BULK_RIGHT, right_elements, left_elements),
 ):
     own_only_elements = np.setdiff1d(own_elements, other_elements)
     marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)
@@ -51,7 +51,9 @@ for bulk, own_elements, other_elements in (
     window = get_cell_height(bulk["lattice"]) / get_cell_height(INTERFACE["lattice"])
     in_window = np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2
     if not 0 < window < 1 or not in_window.any():
-        raise ValueError(f"Bulk cell of {window:.3f} interface heights: must be inside (0, 1) and hold a sample.")
+        raise ValueError(
+            f"{bulk_name} cell of {window:.3f} interface heights: must be inside (0, 1) and hold a sample."
+        )
     averages.append(profile[in_window].mean())
 
 # print final values to standard output (STDOUT),

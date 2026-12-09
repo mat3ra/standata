@@ -156,8 +156,8 @@ function patchSubworkflowData(
 }
 
 /**
- * Gives a repeated subworkflow's units their own flowchartIds: an id set in `unitConfigs` is kept, the rest are
- * generated from the instance name; input scopes naming the asset's ids follow to the new ids.
+ * Gives a repeated subworkflow's units their own flowchartIds: an id that `unitConfigs` changes is kept, the rest
+ * are generated from the instance name; input scopes naming the asset's ids follow to the new ids.
  */
 function setUniqueFlowchartIds(
     subworkflow: SubworkflowData,

@@ -11,9 +11,12 @@ import ApplicationRegistry from "../../src/js/ApplicationRegistry";
 import StandataDriver from "../../src/js/StandataDriver";
 
 describe("createWorkflow", () => {
-    it("gives a subworkflow referenced with uniqueFlowchartIds its own ids, keeps one set in unitConfigs, and points scopes at them", () => {
+    beforeEach(() => {
         JSONSchemasInterface.setSchemas(schemas as JSONSchema7[]);
         ApplicationRegistry.setDriver(new StandataDriver());
+    });
+
+    it("gives a subworkflow referenced with uniqueFlowchartIds its own ids, keeps one set in unitConfigs, and points scopes at them", () => {
         const subworkflows = {
             espresso: loadYAMLFilesAsMap<SubworkflowData>("assets/workflows/subworkflows/espresso"),
         };

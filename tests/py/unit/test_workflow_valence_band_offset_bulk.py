@@ -116,7 +116,7 @@ def test_calc_subworkflow_publishes_result_properties(workflow_name_and_operand,
 
 @pytest.mark.parametrize(
     "right_bulk_is_left_bulk, left_bulk_c_factor, message",
-    [(True, 1, "same elements"), (False, 10, r"inside \(0, 1\)")],
+    [(True, 1, "same elements"), (False, 10, r"BULK_LEFT cell .* inside \(0, 1\)")],
 )
 def test_find_block_averages_rejects_bulks_it_cannot_place(right_bulk_is_left_bulk, left_bulk_c_factor, message):
     units_by_subworkflow = _get_units_by_subworkflow("valence_band_offset_bulk")
