@@ -81,17 +81,6 @@ entities:
     categories:
       - deepmd
       - espresso
-  - filename: espresso/average_electrostatic_potential_by_material_index.json
-    categories:
-      - atomic_forces
-      - average_potential_profile
-      - espresso
-      - fermi_energy
-      - pressure
-      - stress_tensor
-      - total_energy
-      - total_energy_contributions
-      - total_force
   - filename: espresso/average_electrostatic_potential_find_block_averages.json
     categories:
       - espresso

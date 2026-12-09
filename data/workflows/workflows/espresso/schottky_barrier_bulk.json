@@ -1,6 +1,6 @@
 {
     "_id": "48c72fc7-dfa5-5cbd-b755-9644db9b10d5",
-    "name": "Schottky Barrier Height (Bulk Method)",
+    "name": "Schottky Barrier Height (Block Average)",
     "subworkflows": [
         {
             "_id": "86c3fd14-fa43-530a-bc81-bb5c8e3eecc5",
@@ -39,9 +39,28 @@
             },
             "units": [
                 {
+                    "name": "Set Material Index",
+                    "type": "assignment",
+                    "operand": "MATERIAL_INDEX",
+                    "value": 0,
+                    "input": [],
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "flowchartId": "2d360607-c739-54ad-97a0-8a83f0971f2c",
+                    "head": true,
+                    "next": "9fc7a088-5533-5f70-bb33-f676ec65f565",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
                     "type": "execution",
                     "name": "pw_scf",
-                    "head": true,
+                    "head": false,
                     "results": [
                         {
                             "name": "atomic_forces"
@@ -414,9 +433,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "23dd6295-604a-59ed-a141-c146ee82fcaa",
+                    "flowchartId": "8489d851-3090-5fe1-a30e-83285621416d",
                     "head": true,
-                    "next": "3e6d3a1e-8d6c-5d5f-9a97-ffc0b895ef08",
+                    "next": "64062be6-2e1b-54ff-84e0-eb6710cfc839",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -455,7 +474,7 @@
                             "name": "convergence_electronic"
                         }
                     ],
-                    "flowchartId": "3e6d3a1e-8d6c-5d5f-9a97-ffc0b895ef08",
+                    "flowchartId": "64062be6-2e1b-54ff-84e0-eb6710cfc839",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -553,7 +572,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "pw-bands-calculate-band-gap",
+                    "next": "69937401-8be4-5a5b-b989-eaf474a4389b",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -571,7 +590,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "pw-bands-calculate-band-gap",
+                    "flowchartId": "69937401-8be4-5a5b-b989-eaf474a4389b",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -648,7 +667,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "next": "bb86c522-7035-5832-a719-63d4299afc70",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -660,7 +679,7 @@
                     "input": [
                         {
                             "name": "band_gaps",
-                            "scope": "pw-bands-calculate-band-gap"
+                            "scope": "69937401-8be4-5a5b-b989-eaf474a4389b"
                         }
                     ],
                     "results": [],
@@ -670,9 +689,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "flowchartId": "bb86c522-7035-5832-a719-63d4299afc70",
                     "head": false,
-                    "next": "08819369-b541-5b51-8a40-0ee135039482",
+                    "next": "844e737f-263f-5e74-bc7e-24cac1233674",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -689,9 +708,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "08819369-b541-5b51-8a40-0ee135039482",
+                    "flowchartId": "844e737f-263f-5e74-bc7e-24cac1233674",
                     "head": false,
-                    "next": "771fbb40-ea80-5ba4-ae3f-6cd9a56c26e2",
+                    "next": "5de1f0b0-cc7b-5d90-8208-cc154fdd32e1",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -705,7 +724,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "771fbb40-ea80-5ba4-ae3f-6cd9a56c26e2",
+                    "flowchartId": "5de1f0b0-cc7b-5d90-8208-cc154fdd32e1",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -768,7 +787,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "b1bb2b3e-3197-5bcd-85b0-959cc357c8d3",
+                    "next": "0a5c43b1-052b-59dc-a2b4-33677f788b14",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -782,7 +801,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "b1bb2b3e-3197-5bcd-85b0-959cc357c8d3",
+                    "flowchartId": "0a5c43b1-052b-59dc-a2b4-33677f788b14",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -845,7 +864,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "average-electrostatic-potential-semiconductor",
+                    "next": "29b18125-930f-5691-927c-10a8abc52856",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -863,7 +882,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "average-electrostatic-potential-semiconductor",
+                    "flowchartId": "29b18125-930f-5691-927c-10a8abc52856",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -930,7 +949,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "a632763a-7c0f-56c2-ae0a-0367df1fb6df",
+                    "next": "21b1561f-9328-5b54-abf6-946744989435",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -938,11 +957,11 @@
                     "name": "Set Average ESP Value (Semiconductor)",
                     "type": "assignment",
                     "operand": "AVG_ESP_SEMICONDUCTOR",
-                    "value": "[np.mean(average_potential_profile['yDataSeries'][1])]",
+                    "value": "np.mean(average_potential_profile['yDataSeries'][1])",
                     "input": [
                         {
                             "name": "average_potential_profile",
-                            "scope": "average-electrostatic-potential-semiconductor"
+                            "scope": "29b18125-930f-5691-927c-10a8abc52856"
                         }
                     ],
                     "results": [],
@@ -952,7 +971,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "a632763a-7c0f-56c2-ae0a-0367df1fb6df",
+                    "flowchartId": "21b1561f-9328-5b54-abf6-946744989435",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1010,7 +1029,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "8a4e565b-6c21-5bda-a377-520a7d190296",
+                    "flowchartId": "3d113f1f-0ec9-5a2b-89d7-49e2065d4658",
                     "head": true,
                     "next": "pw-scf-metal",
                     "schemaVersion": "2022.8.16",
@@ -1149,7 +1168,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "28bb682d-d287-5beb-8a67-826449c474ee",
+                    "next": "12c89b31-b912-5c2a-9a2e-5e34a2ea3ca0",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1163,7 +1182,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "28bb682d-d287-5beb-8a67-826449c474ee",
+                    "flowchartId": "12c89b31-b912-5c2a-9a2e-5e34a2ea3ca0",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1226,7 +1245,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "average-electrostatic-potential-metal",
+                    "next": "1356bff7-6b45-5b05-88c4-6c42be604dbc",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1244,7 +1263,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "average-electrostatic-potential-metal",
+                    "flowchartId": "1356bff7-6b45-5b05-88c4-6c42be604dbc",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1311,7 +1330,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "85d6201d-1155-5687-953e-55027430a294",
+                    "next": "23b5e1f7-d06e-5b3d-bf6d-0692119aa8d6",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1319,11 +1338,11 @@
                     "name": "Set Average ESP Value (Metal)",
                     "type": "assignment",
                     "operand": "AVG_ESP_METAL",
-                    "value": "[np.mean(average_potential_profile['yDataSeries'][1])]",
+                    "value": "np.mean(average_potential_profile['yDataSeries'][1])",
                     "input": [
                         {
                             "name": "average_potential_profile",
-                            "scope": "average-electrostatic-potential-metal"
+                            "scope": "1356bff7-6b45-5b05-88c4-6c42be604dbc"
                         }
                     ],
                     "results": [],
@@ -1333,7 +1352,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "85d6201d-1155-5687-953e-55027430a294",
+                    "flowchartId": "23b5e1f7-d06e-5b3d-bf6d-0692119aa8d6",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1381,7 +1400,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "set-material-index-interface",
+                    "flowchartId": "set-material-index",
                     "head": true,
                     "next": "io-job",
                     "schemaVersion": "2022.8.16",
@@ -1539,9 +1558,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "set-material-index-semiconductor",
+                    "flowchartId": "10f603dc-a2f1-58a8-90ca-5879a41731b5",
                     "head": true,
-                    "next": "io-job-semiconductor",
+                    "next": "b6def267-1aa9-5b84-a238-1efb7b13b0ad",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1556,7 +1575,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "io-job-semiconductor",
+                    "flowchartId": "b6def267-1aa9-5b84-a238-1efb7b13b0ad",
                     "source": "api",
                     "input": [
                         {
@@ -1572,7 +1591,7 @@
                         }
                     ],
                     "head": false,
-                    "next": "assign-material-id-semiconductor",
+                    "next": "9bbc11f7-8b90-532b-a72d-bd46372978e3",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1584,7 +1603,7 @@
                     "input": [
                         {
                             "name": "DATA",
-                            "scope": "io-job-semiconductor"
+                            "scope": "b6def267-1aa9-5b84-a238-1efb7b13b0ad"
                         }
                     ],
                     "results": [],
@@ -1594,9 +1613,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "assign-material-id-semiconductor",
+                    "flowchartId": "9bbc11f7-8b90-532b-a72d-bd46372978e3",
                     "head": false,
-                    "next": "io-material-semiconductor",
+                    "next": "c2b61373-8a89-5a25-819e-96df498c8827",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1611,7 +1630,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "io-material-semiconductor",
+                    "flowchartId": "c2b61373-8a89-5a25-819e-96df498c8827",
                     "source": "api",
                     "input": [
                         {
@@ -1627,7 +1646,7 @@
                         }
                     ],
                     "head": false,
-                    "next": "assign-material-semiconductor",
+                    "next": "cb92c94e-a267-5104-b647-7046de45119a",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1639,7 +1658,7 @@
                     "input": [
                         {
                             "name": "DATA",
-                            "scope": "io-material-semiconductor"
+                            "scope": "c2b61373-8a89-5a25-819e-96df498c8827"
                         }
                     ],
                     "results": [],
@@ -1649,7 +1668,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "assign-material-semiconductor",
+                    "flowchartId": "cb92c94e-a267-5104-b647-7046de45119a",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1697,9 +1716,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "set-material-index-metal",
+                    "flowchartId": "744f91f2-b6e9-554b-9f82-f617407afc8a",
                     "head": true,
-                    "next": "io-job-metal",
+                    "next": "b0e5175d-39d3-5444-90a6-65f76969485e",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1714,7 +1733,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "io-job-metal",
+                    "flowchartId": "b0e5175d-39d3-5444-90a6-65f76969485e",
                     "source": "api",
                     "input": [
                         {
@@ -1730,7 +1749,7 @@
                         }
                     ],
                     "head": false,
-                    "next": "assign-material-id-metal",
+                    "next": "b45a35cc-97b8-5e03-accd-9c00dbda7387",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1742,7 +1761,7 @@
                     "input": [
                         {
                             "name": "DATA",
-                            "scope": "io-job-metal"
+                            "scope": "b0e5175d-39d3-5444-90a6-65f76969485e"
                         }
                     ],
                     "results": [],
@@ -1752,9 +1771,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "assign-material-id-metal",
+                    "flowchartId": "b45a35cc-97b8-5e03-accd-9c00dbda7387",
                     "head": false,
-                    "next": "io-material-metal",
+                    "next": "6f375dc2-3d57-5c17-a9f0-4971a3cbcac7",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1769,7 +1788,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "io-material-metal",
+                    "flowchartId": "6f375dc2-3d57-5c17-a9f0-4971a3cbcac7",
                     "source": "api",
                     "input": [
                         {
@@ -1785,7 +1804,7 @@
                         }
                     ],
                     "head": false,
-                    "next": "assign-material-metal",
+                    "next": "807c30fe-af1c-5888-9915-28335aba6303",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1797,7 +1816,7 @@
                     "input": [
                         {
                             "name": "DATA",
-                            "scope": "io-material-metal"
+                            "scope": "6f375dc2-3d57-5c17-a9f0-4971a3cbcac7"
                         }
                     ],
                     "results": [],
@@ -1807,7 +1826,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "assign-material-metal",
+                    "flowchartId": "807c30fe-af1c-5888-9915-28335aba6303",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1909,7 +1928,7 @@
                             "template": {
                                 "applicationName": "python",
                                 "applicationVersion": "*",
-                                "content": "# ----------------------------------------------------------- #\n# This script averages an array along c over each bulk block  #\n# of an interface, in a window as tall as that bulk's cell,   #\n# centred on the block's own atoms; with none, in the widest  #\n# gap between atoms of elements only the other bulk holds.    #\n# Note: This template expects the array and the materials to  #\n# be defined in the context (see details below).              #\n# ----------------------------------------------------------- #\nimport json\n\nimport numpy as np\n\n# Data From Context\n# -----------------\n# 'array_from_context': the profile along c of the interface, a 1D list sampled over its cell.\n# INTERFACE, BULK_LEFT, BULK_RIGHT: the materials assigned by preceding units.\n{% raw %}profile = np.array({{array_from_context}})\nINTERFACE, BULK_LEFT, BULK_RIGHT = json.loads(r\"\"\"{{ [INTERFACE, BULK_LEFT, BULK_RIGHT] | tojson }}\"\"\"){% endraw %}\n\n\ndef get_cell_height(lattice):\n    \"\"\"Cell height normal to a, b (Å): V / |a x b| from the lattice parameters.\"\"\"\n    cosines = np.cos(np.radians([lattice[\"alpha\"], lattice[\"beta\"], lattice[\"gamma\"]]))\n    return lattice[\"c\"] * np.sqrt(1 - cosines @ cosines + 2 * cosines.prod()) / np.sqrt(1 - cosines[2] ** 2)\n\n\n# Find Block Averages\n# -------------------\ninterface_elements, left_elements, right_elements = [\n    np.array([element[\"value\"] for element in material[\"basis\"][\"elements\"]])\n    for material in (INTERFACE, BULK_LEFT, BULK_RIGHT)\n]\ncoordinates = np.array([coordinate[\"value\"] for coordinate in INTERFACE[\"basis\"][\"coordinates\"]])\nif INTERFACE[\"basis\"][\"units\"] == \"cartesian\":\n    coordinates = coordinates @ np.linalg.inv([INTERFACE[\"lattice\"][\"vectors\"][axis] for axis in \"abc\"])\nheights = coordinates[:, 2] % 1\npositions = np.arange(len(profile)) / len(profile)\naverages = []\nfor bulk, own_elements, other_elements in (\n    (BULK_LEFT, left_elements, right_elements),\n    (BULK_RIGHT, right_elements, left_elements),\n):\n    own_only_elements = np.setdiff1d(own_elements, other_elements)\n    marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)\n    block_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])\n    # centre: the middle of the block's atoms (half a cell from their widest gap's), or of the other's widest gap\n    gaps = np.diff(block_heights, append=block_heights[0] + 1)\n    center = (block_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1\n    window = get_cell_height(bulk[\"lattice\"]) / get_cell_height(INTERFACE[\"lattice\"])\n    averages.append(profile[np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2].mean())\n\n# print final values to standard output (STDOUT),\n# so that they can be read by a subsequent assignment unit (using value=STDOUT)\nprint(json.dumps({\"averages\": averages}, indent=4))\n",
+                                "content": "# ----------------------------------------------------------- #\n# This script averages an array along c over each bulk block  #\n# of an interface, in a window as tall as that bulk's cell,   #\n# centred on the block's own atoms; with none, in the widest  #\n# gap between atoms of elements only the other bulk holds.    #\n# Note: This template expects the array and the materials to  #\n# be defined in the context (see details below).              #\n# ----------------------------------------------------------- #\nimport json\n\nimport numpy as np\n\n# Data From Context\n# -----------------\n# 'array_from_context': the profile along c of the interface, a 1D list sampled over its cell.\n# INTERFACE, BULK_LEFT, BULK_RIGHT: the materials assigned by preceding units.\n{% raw %}profile = np.array({{array_from_context}})\nINTERFACE, BULK_LEFT, BULK_RIGHT = json.loads(r\"\"\"{{ [INTERFACE, BULK_LEFT, BULK_RIGHT] | tojson }}\"\"\"){% endraw %}\n\n\ndef get_cell_height(lattice):\n    \"\"\"Cell height normal to a, b (Å): V / |a x b| from the lattice parameters.\"\"\"\n    cosines = np.cos(np.radians([lattice[\"alpha\"], lattice[\"beta\"], lattice[\"gamma\"]]))\n    return lattice[\"c\"] * np.sqrt(1 - cosines @ cosines + 2 * cosines.prod()) / np.sqrt(1 - cosines[2] ** 2)\n\n\n# Find Block Averages\n# -------------------\ninterface_elements, left_elements, right_elements = [\n    np.array([element[\"value\"] for element in material[\"basis\"][\"elements\"]])\n    for material in (INTERFACE, BULK_LEFT, BULK_RIGHT)\n]\ncoordinates = np.array([coordinate[\"value\"] for coordinate in INTERFACE[\"basis\"][\"coordinates\"]])\nif INTERFACE[\"basis\"][\"units\"] == \"cartesian\":\n    coordinates = coordinates @ np.linalg.inv([INTERFACE[\"lattice\"][\"vectors\"][axis] for axis in \"abc\"])\nheights = coordinates[:, 2] % 1\npositions = np.arange(len(profile)) / len(profile)\naverages = []\nfor bulk, own_elements, other_elements in (\n    (BULK_LEFT, left_elements, right_elements),\n    (BULK_RIGHT, right_elements, left_elements),\n):\n    own_only_elements = np.setdiff1d(own_elements, other_elements)\n    marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)\n    if marker_elements.size == 0:\n        raise ValueError(\"The two bulks hold the same elements: their blocks cannot be told apart.\")\n    block_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])\n    # centre: the middle of the block's atoms (half a cell from their widest gap's), or of the other's widest gap\n    gaps = np.diff(block_heights, append=block_heights[0] + 1)\n    center = (block_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1\n    window = get_cell_height(bulk[\"lattice\"]) / get_cell_height(INTERFACE[\"lattice\"])\n    in_window = np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2\n    if not 0 < window < 1 or not in_window.any():\n        raise ValueError(f\"Bulk cell of {window:.3f} interface heights: must be inside (0, 1) and hold a sample.\")\n    averages.append(profile[in_window].mean())\n\n# print final values to standard output (STDOUT),\n# so that they can be read by a subsequent assignment unit (using value=STDOUT)\nprint(json.dumps({\"averages\": averages}, indent=4))\n",
                                 "contextProviders": [],
                                 "executableName": "python",
                                 "name": "find_block_averages.py",
@@ -1994,10 +2013,10 @@
             },
             "units": [
                 {
-                    "name": "Set Semiconductor ESP Minimum Index",
+                    "name": "Lineup of macroscopically averaged ESP in interface",
                     "type": "assignment",
-                    "operand": "SEMICONDUCTOR_ESP_MINIMUM_INDEX",
-                    "value": "-1",
+                    "operand": "ESP_LINEUP",
+                    "value": "AVG_ESP_INTERFACE[1] - AVG_ESP_INTERFACE[0]",
                     "input": [],
                     "results": [],
                     "monitors": [],
@@ -2006,7 +2025,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "70478a31-c470-55e7-b181-83e25466b8b6",
+                    "flowchartId": "b7307787-53e2-599b-ad12-d627b04074b4",
                     "head": true,
                     "next": "7c975d2f-90c1-572d-a823-7fcf55ce5eaf",
                     "schemaVersion": "2022.8.16",
@@ -2035,7 +2054,7 @@
                     "name": "Fermi energy of metal bulk relative to macroscopically averaged ESP of semiconductor in interface",
                     "type": "assignment",
                     "operand": "FERMI_ENERGY_TO_ESP",
-                    "value": "fermi_energy - AVG_ESP_METAL[0] + AVG_ESP_INTERFACE[1] - AVG_ESP_INTERFACE[0]",
+                    "value": "fermi_energy - AVG_ESP_METAL + ESP_LINEUP",
                     "input": [
                         {
                             "name": "fermi_energy",
@@ -2059,7 +2078,7 @@
                     "name": "Valence band maximum relative to macroscopically averaged ESP in semiconductor",
                     "type": "assignment",
                     "operand": "VBM_TO_ESP",
-                    "value": "VBM - AVG_ESP_SEMICONDUCTOR[SEMICONDUCTOR_ESP_MINIMUM_INDEX]",
+                    "value": "VBM - AVG_ESP_SEMICONDUCTOR",
                     "input": [],
                     "results": [],
                     "monitors": [],

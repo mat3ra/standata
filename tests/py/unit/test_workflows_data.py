@@ -122,3 +122,18 @@ def test_equation_of_state_volume_loop():
     assert ordinary_template["name"] == "pw_scf.in"
     assert "VOLUME_SCALE" not in ordinary_template["content"]
     assert template["content"].count("VOLUME_SCALE ** (1.0 / 3.0)") == 9
+
+
+@pytest.mark.parametrize(
+    "workflow_name",
+    ["valence_band_offset", "valence_band_offset_bulk", "schottky_barrier", "schottky_barrier_bulk"],
+)
+def test_flowchart_ids_unique_and_input_scopes_resolve_within_subworkflow_or_earlier(workflow_name):
+    workflow = workflows_data["filesMapByName"][f"espresso/{workflow_name}.json"]
+    flowchart_ids = []
+    for subworkflow in workflow["subworkflows"]:
+        flowchart_ids += [unit["flowchartId"] for unit in subworkflow["units"]]
+        scopes = {item["scope"] for unit in subworkflow["units"] for item in unit.get("input", []) if "scope" in item}
+        assert scopes <= set(flowchart_ids)
+    flowchart_ids += [unit["flowchartId"] for unit in workflow["units"]]
+    assert len(set(flowchart_ids)) == len(flowchart_ids)

@@ -42,12 +42,17 @@ for bulk, own_elements, other_elements in (
 ):
     own_only_elements = np.setdiff1d(own_elements, other_elements)
     marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)
+    if marker_elements.size == 0:
+        raise ValueError("The two bulks hold the same elements: their blocks cannot be told apart.")
     block_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])
     # centre: the middle of the block's atoms (half a cell from their widest gap's), or of the other's widest gap
     gaps = np.diff(block_heights, append=block_heights[0] + 1)
     center = (block_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1
     window = get_cell_height(bulk["lattice"]) / get_cell_height(INTERFACE["lattice"])
-    averages.append(profile[np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2].mean())
+    in_window = np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2
+    if not 0 < window < 1 or not in_window.any():
+        raise ValueError(f"Bulk cell of {window:.3f} interface heights: must be inside (0, 1) and hold a sample.")
+    averages.append(profile[in_window].mean())
 
 # print final values to standard output (STDOUT),
 # so that they can be read by a subsequent assignment unit (using value=STDOUT)

@@ -9,15 +9,16 @@
 # with its own k-points, while the interface's E_F depends on the metal thickness. The interface's Fermi energy is
 # stored with the job; with a bulk-like metal block it gives the same Φ_p.
 # Meaningful when: the cell's two interfaces are equivalent (in a polar stacking the semiconductor block carries a
-# field, and its average belongs to neither interface); each block is at least one bulk cell thick, with a flat V̄
-# there (the stored potential profile shows it); the three calculations use the same functional, pseudopotentials
-# and cutoffs. Φ_n uses the computed gap, which LDA and GGA underestimate; for small gaps it can come out negative.
+# field, and its average belongs to neither interface); each block is at least one bulk cell plus 3 Bohr (the averaging
+# window of average.x, awin) thick, with a flat V̄ there (the stored potential profile shows it); the three
+# calculations use the same functional, pseudopotentials and cutoffs. Φ_n uses the computed gap, which LDA and GGA
+# underestimate; for small gaps it can come out negative.
 # Relevant references:
 #   - http://dx.doi.org/10.1103/PhysRevB.34.5621
 #   - http://dx.doi.org/10.1103/PhysRevLett.61.734
 #   - Prodhomme et al., Appl. Phys. Lett. 99, 022101 (2011)
 
-name: Schottky Barrier Height (Bulk Method)
+name: Schottky Barrier Height (Block Average)
 config:
   attributes:
     isMultiMaterial: true
@@ -29,6 +30,7 @@ units:
         name: Avg ESP (Interface)
   - name: average_electrostatic_potential_via_band_structure
     type: subworkflow
+    uniqueFlowchartIds: true
     config:
       attributes:
         name: BS + Avg ESP (Semiconductor)
@@ -39,23 +41,16 @@ units:
           attributes:
             name: Set Material Index (Semiconductor)
             value: "1"
-      - index: 7
-        type: executionBuilder
-        config:
-          attributes:
-            flowchartId: average-electrostatic-potential-semiconductor
       - index: 8
         type: assignment
         config:
           attributes:
             name: Set Average ESP Value (Semiconductor)
             operand: AVG_ESP_SEMICONDUCTOR
-            value: "[np.mean(average_potential_profile['yDataSeries'][1])]"
-            input:
-              - name: average_potential_profile
-                scope: average-electrostatic-potential-semiconductor
-  - name: average_electrostatic_potential_by_material_index
+            value: "np.mean(average_potential_profile['yDataSeries'][1])"
+  - name: average_electrostatic_potential
     type: subworkflow
+    uniqueFlowchartIds: true
     config:
       attributes:
         name: Avg ESP (Metal)
@@ -71,32 +66,19 @@ units:
         config:
           attributes:
             flowchartId: pw-scf-metal
-      - index: 3
-        type: executionBuilder
-        config:
-          attributes:
-            flowchartId: average-electrostatic-potential-metal
       - index: 4
         type: assignment
         config:
           attributes:
             name: Set Average ESP Value (Metal)
             operand: AVG_ESP_METAL
-            value: "[np.mean(average_potential_profile['yDataSeries'][1])]"
-            input:
-              - name: average_potential_profile
-                scope: average-electrostatic-potential-metal
+            value: "np.mean(average_potential_profile['yDataSeries'][1])"
   - name: shell/utils/get_material_by_index
     type: subworkflow
     config:
       attributes:
         name: Load Interface Material
     unitConfigs:
-      - index: 0
-        type: assignment
-        config:
-          attributes:
-            flowchartId: set-material-index-interface
       - index: 4
         type: assignment
         config:
@@ -104,6 +86,7 @@ units:
             operand: INTERFACE
   - name: shell/utils/get_material_by_index
     type: subworkflow
+    uniqueFlowchartIds: true
     config:
       attributes:
         name: Load Semiconductor Material
@@ -112,37 +95,15 @@ units:
         type: assignment
         config:
           attributes:
-            flowchartId: set-material-index-semiconductor
             value: "1"
-      - index: 1
-        type: io
-        config:
-          attributes:
-            flowchartId: io-job-semiconductor
-      - index: 2
-        type: assignment
-        config:
-          attributes:
-            flowchartId: assign-material-id-semiconductor
-            input:
-              - name: DATA
-                scope: io-job-semiconductor
-      - index: 3
-        type: io
-        config:
-          attributes:
-            flowchartId: io-material-semiconductor
       - index: 4
         type: assignment
         config:
           attributes:
-            flowchartId: assign-material-semiconductor
             operand: BULK_LEFT
-            input:
-              - name: DATA
-                scope: io-material-semiconductor
   - name: shell/utils/get_material_by_index
     type: subworkflow
+    uniqueFlowchartIds: true
     config:
       attributes:
         name: Load Metal Material
@@ -151,46 +112,35 @@ units:
         type: assignment
         config:
           attributes:
-            flowchartId: set-material-index-metal
             value: "2"
-      - index: 1
-        type: io
-        config:
-          attributes:
-            flowchartId: io-job-metal
-      - index: 2
-        type: assignment
-        config:
-          attributes:
-            flowchartId: assign-material-id-metal
-            input:
-              - name: DATA
-                scope: io-job-metal
-      - index: 3
-        type: io
-        config:
-          attributes:
-            flowchartId: io-material-metal
       - index: 4
         type: assignment
         config:
           attributes:
-            flowchartId: assign-material-metal
             operand: BULK_RIGHT
-            input:
-              - name: DATA
-                scope: io-material-metal
   - name: average_electrostatic_potential_find_block_averages
     type: subworkflow
   - name: schottky_barrier
     type: subworkflow
     unitConfigs:
+      - index: 0
+        type: assignment
+        config:
+          attributes:
+            name: Lineup of macroscopically averaged ESP in interface
+            operand: ESP_LINEUP
+            value: "AVG_ESP_INTERFACE[1] - AVG_ESP_INTERFACE[0]"
       - index: 2
         type: assignment
         config:
           attributes:
             name: Fermi energy of metal bulk relative to macroscopically averaged ESP of semiconductor in interface
-            value: "fermi_energy - AVG_ESP_METAL[0] + AVG_ESP_INTERFACE[1] - AVG_ESP_INTERFACE[0]"
+            value: "fermi_energy - AVG_ESP_METAL + ESP_LINEUP"
             input:
               - name: fermi_energy
                 scope: pw-scf-metal
+      - index: 3
+        type: assignment
+        config:
+          attributes:
+            value: "VBM - AVG_ESP_SEMICONDUCTOR"
