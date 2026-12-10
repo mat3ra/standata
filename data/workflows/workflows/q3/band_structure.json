@@ -1,0 +1,359 @@
+{
+    "_id": "c144749c-b2c8-53e0-b799-d2581912734f",
+    "name": "Band Structure - Q3",
+    "subworkflows": [
+        {
+            "_id": "207a69cc-7047-52d1-8f6f-3c2855f80f27",
+            "name": "Band Structure",
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": true,
+                "name": "q3",
+                "runConfig": {
+                    "commandTemplate": "$EXEC_CMD mpirun -np {NP} {EXECUTABLE} {INPUTFILE} > {OUTPUTFILE}"
+                },
+                "shortName": "q3",
+                "summary": "Quantum 3xplorer",
+                "version": "2026.11.26-0",
+                "schemaVersion": "2022.8.16"
+            },
+            "properties": [
+                "band_structure",
+                "fermi_energy",
+                "total_energy"
+            ],
+            "model": {
+                "type": "dft",
+                "subtype": "gga",
+                "method": {
+                    "type": "pseudopotential",
+                    "subtype": "us",
+                    "data": {}
+                },
+                "functional": "pbe"
+            },
+            "units": [
+                {
+                    "name": "io-material",
+                    "type": "io",
+                    "subtype": "input",
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "source": "api",
+                    "flowchartId": "io-material-flowchart-id-q3-band-structure",
+                    "input": [
+                        {
+                            "type": "api",
+                            "endpoint": "materials",
+                            "endpoint_options": {
+                                "params": {
+                                    "query": "{'_id': MATERIAL_ID}",
+                                    "projection": "{}"
+                                }
+                            },
+                            "name": "DATA"
+                        }
+                    ],
+                    "head": true,
+                    "next": "51e48ac9-872f-5ee3-b4bf-1a4e83ea3e5a",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "name": "assign-material",
+                    "type": "assignment",
+                    "operand": "MATERIAL",
+                    "value": "DATA[0]",
+                    "input": [
+                        {
+                            "name": "DATA",
+                            "scope": "io-material-flowchart-id-q3-band-structure"
+                        }
+                    ],
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "flowchartId": "51e48ac9-872f-5ee3-b4bf-1a4e83ea3e5a",
+                    "head": false,
+                    "next": "6621ee4a-fc69-592e-a6fd-707001301632",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "type": "execution",
+                    "name": "q3_scf",
+                    "head": false,
+                    "results": [
+                        {
+                            "name": "total_energy"
+                        },
+                        {
+                            "name": "fermi_energy"
+                        }
+                    ],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "6621ee4a-fc69-592e-a6fd-707001301632",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": true,
+                        "name": "q3",
+                        "runConfig": {
+                            "commandTemplate": "$EXEC_CMD mpirun -np {NP} {EXECUTABLE} {INPUTFILE} > {OUTPUTFILE}"
+                        },
+                        "shortName": "q3",
+                        "summary": "Quantum 3xplorer",
+                        "version": "2026.11.26-0",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "q3",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "name": "q3",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "q3",
+                        "applicationVersion": "*",
+                        "executableName": "q3",
+                        "input": [
+                            {
+                                "name": "q3_scf.yml"
+                            },
+                            {
+                                "name": "material.json"
+                            }
+                        ],
+                        "isDefault": true,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "q3_scf",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [
+                            {
+                                "name": "total_energy"
+                            },
+                            {
+                                "name": "fermi_energy"
+                            }
+                        ],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "q3",
+                                "applicationVersion": "*",
+                                "content": "material: material.json\n\nmethod:\n  type: pseudopotential\n  subtype: ultrasoft\n\n  pseudopotentials:\n{%- for specie in input.ATOMIC_SPECIES %}\n    {{ specie.X }}: {{ specie.PseudoPot_X }}\n{%- endfor %}\n\n  cutoffs:\n    wavefunction: {{ cutoffs.wavefunction }}\n    density: {{ cutoffs.density }}\n\n  scf:\n    convergence_threshold: 1.0e-9\n    max_iterations: 100\n\n    smearing:\n      type: gaussian\n      degauss: 0.02\n\n    mixing:\n      beta: 0.3\n      mode: broyden\n\n    kgrid:\n      dimensions: [{{ kgrid.dimensions | join(', ') }}]\n      shifts: [{{ kgrid.shifts | join(', ') }}]\n\ncontrol:\n  calculation: scf\n  prefix: q3\n  outdir: ./outdir/\n",
+                                "contextProviders": [
+                                    {
+                                        "name": "Q3InputDataManager"
+                                    },
+                                    {
+                                        "name": "KGridFormDataManager"
+                                    },
+                                    {
+                                        "name": "PlanewaveCutoffDataManager"
+                                    }
+                                ],
+                                "executableName": "q3",
+                                "name": "q3_scf.yml",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        },
+                        {
+                            "template": {
+                                "applicationName": "q3",
+                                "applicationVersion": "*",
+                                "content": "{% raw %}{{ MATERIAL | default({}) | tojson }}{% endraw %}\n",
+                                "contextProviders": [],
+                                "executableName": "q3",
+                                "name": "material.json",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "next": "cf3a0131-fd85-5317-8d4d-2eee657cbae4",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "type": "execution",
+                    "name": "q3_bands",
+                    "head": false,
+                    "results": [
+                        {
+                            "name": "band_structure"
+                        }
+                    ],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "cf3a0131-fd85-5317-8d4d-2eee657cbae4",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": true,
+                        "name": "q3",
+                        "runConfig": {
+                            "commandTemplate": "$EXEC_CMD mpirun -np {NP} {EXECUTABLE} {INPUTFILE} > {OUTPUTFILE}"
+                        },
+                        "shortName": "q3",
+                        "summary": "Quantum 3xplorer",
+                        "version": "2026.11.26-0",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "q3",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "name": "q3",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "q3",
+                        "applicationVersion": "*",
+                        "executableName": "q3",
+                        "input": [
+                            {
+                                "name": "q3_bands.yml"
+                            },
+                            {
+                                "name": "material.json"
+                            }
+                        ],
+                        "isDefault": false,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "q3_bands",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [
+                            {
+                                "name": "band_structure"
+                            }
+                        ],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "q3",
+                                "applicationVersion": "*",
+                                "content": "{#- Band structure: a non-self-consistent run along a high-symmetry path, on the effective potential\n    of a preceding q3 SCF run (same prefix and outdir, so the engine finds\n    <outdir>/<prefix>.save/effective-potential.q3cp).\n    The path comes from the unit's k-path (KPathFormDataManager): each vertex carries its label, its\n    crystal coordinates, and `steps`, the number of points on the segment that starts there (as in\n    pw.x's K_POINTS crystal_b). The q3 engine generates no k-points for an NSCF run, so the path is\n    laid out here as control.kpoints_list: each segment's start vertex and the steps toward the next\n    vertex, never the next vertex itself, then the final vertex once. control.band_path and\n    control.band_path_points_per_segment describe the same path, one count per segment, so the\n    engine knows where each segment starts and does not carry wavefunctions across a corner.\n    Every point weighs 1: a path traces lines through the zone rather than sampling it. #}\nmaterial: material.json\n\nmethod:\n  type: pseudopotential\n  subtype: ultrasoft\n\n  pseudopotentials:\n{%- for specie in input.ATOMIC_SPECIES %}\n    {{ specie.X }}: {{ specie.PseudoPot_X }}\n{%- endfor %}\n\n  cutoffs:\n    wavefunction: {{ cutoffs.wavefunction }}\n    density: {{ cutoffs.density }}\n\n  scf:\n    convergence_threshold: 1.0e-9\n    max_iterations: 100\n\n    smearing:\n      type: gaussian\n      degauss: 0.02\n\n    mixing:\n      beta: 0.3\n      mode: broyden\n\ncontrol:\n  calculation: nscf\n  prefix: q3\n  outdir: ./outdir/\n  band_path:\n{%- for vertex in kpath %}\n    - label: \"{{ vertex.point }}\"\n      coordinates: [{{ vertex.coordinates[0] | sprintf(\"%.9f\") }}, {{ vertex.coordinates[1] | sprintf(\"%.9f\") }}, {{ vertex.coordinates[2] | sprintf(\"%.9f\") }}]\n{%- endfor %}\n  band_path_points_per_segment: [{% for vertex in kpath %}{% if not loop.last %}{{ vertex.steps }}{% if loop.revindex > 2 %}, {% endif %}{% endif %}{% endfor %}]\n  kpoints_list:\n{%- for vertex in kpath %}\n{%- if not loop.last %}\n{%- set next_vertex = kpath[loop.index] %}\n{%- for step in range(vertex.steps) %}\n{%- set fraction = step / vertex.steps %}\n    - [{{ (vertex.coordinates[0] + fraction * (next_vertex.coordinates[0] - vertex.coordinates[0])) | sprintf(\"%.9f\") }}, {{ (vertex.coordinates[1] + fraction * (next_vertex.coordinates[1] - vertex.coordinates[1])) | sprintf(\"%.9f\") }}, {{ (vertex.coordinates[2] + fraction * (next_vertex.coordinates[2] - vertex.coordinates[2])) | sprintf(\"%.9f\") }}, 1.0]\n{%- endfor %}\n{%- else %}\n    - [{{ vertex.coordinates[0] | sprintf(\"%.9f\") }}, {{ vertex.coordinates[1] | sprintf(\"%.9f\") }}, {{ vertex.coordinates[2] | sprintf(\"%.9f\") }}, 1.0]\n{%- endif %}\n{%- endfor %}\n",
+                                "contextProviders": [
+                                    {
+                                        "name": "Q3InputDataManager"
+                                    },
+                                    {
+                                        "name": "KPathFormDataManager"
+                                    },
+                                    {
+                                        "name": "PlanewaveCutoffDataManager"
+                                    }
+                                ],
+                                "executableName": "q3",
+                                "name": "q3_bands.yml",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        },
+                        {
+                            "template": {
+                                "applicationName": "q3",
+                                "applicationVersion": "*",
+                                "content": "{% raw %}{{ MATERIAL | default({}) | tojson }}{% endraw %}\n",
+                                "contextProviders": [],
+                                "executableName": "q3",
+                                "name": "material.json",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                }
+            ],
+            "schemaVersion": "2022.8.16",
+            "isDraft": false
+        }
+    ],
+    "units": [
+        {
+            "type": "subworkflow",
+            "name": "Band Structure",
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "_id": "207a69cc-7047-52d1-8f6f-3c2855f80f27",
+            "flowchartId": "c573187f-a8bb-5084-9fcf-1560bf4a7786",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "properties": [
+        "band_structure",
+        "fermi_energy",
+        "total_energy"
+    ],
+    "workflows": [],
+    "schemaVersion": "2022.8.16",
+    "application": {
+        "name": "q3"
+    }
+}
