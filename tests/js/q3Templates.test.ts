@@ -20,6 +20,17 @@ type Q3NonSelfConsistentInput = {
     };
 };
 
+type Q3BandStructureInput = {
+    control: {
+        calculation: string;
+        prefix: string;
+        outdir: string;
+        band_path: { label: string; coordinates: [number, number, number] }[];
+        band_path_points_per_segment: number[];
+        kpoints_list: [number, number, number, number][];
+    };
+};
+
 describe("Q3 Template Rendering", () => {
     const templateDirectory = path.join(
         __dirname,
@@ -78,6 +89,54 @@ describe("Q3 Template Rendering", () => {
         expect(foldedX).to.equal(-0.5);
         expect(shiftedY).to.be.closeTo(1 / 6, 1.0e-9);
         expect(unshiftedZ).to.equal(0);
+    });
+
+    describe("band structure", () => {
+        // Γ-X-L with 4 points on Γ-X and 2 on X-L, as KPathFormDataManager renders it.
+        const kpath = [
+            { point: "Γ", steps: 4, coordinates: [0, 0, 0] },
+            { point: "X", steps: 2, coordinates: [0.5, 0, 0.5] },
+            { point: "L", steps: 10, coordinates: [0.5, 0.5, 0.5] },
+        ];
+        const renderBandStructureInput = () =>
+            yaml.load(
+                environment.getTemplate("bands.inp").render({
+                    input: {
+                        ATOMIC_SPECIES: [
+                            { X: "Si", Mass_X: 28.0855, PseudoPot_X: "/pseudo/si.upf" },
+                        ],
+                    },
+                    cutoffs: { wavefunction: 40, density: 320 },
+                    kpath,
+                }),
+            ) as Q3BandStructureInput;
+
+        it("runs a non-self-consistent pass on the SCF run's prefix and outdir", () => {
+            const { control } = renderBandStructureInput();
+            expect(control.calculation).to.equal("nscf");
+            expect(control.prefix).to.equal("q3");
+            expect(control.outdir).to.equal("./outdir/");
+        });
+
+        it("states the path with one point count per segment", () => {
+            const { control } = renderBandStructureInput();
+            expect(control.band_path.map((vertex) => vertex.label)).to.deep.equal(["Γ", "X", "L"]);
+            expect(control.band_path[1].coordinates).to.deep.equal([0.5, 0, 0.5]);
+            // The last vertex's steps start no segment.
+            expect(control.band_path_points_per_segment).to.deep.equal([4, 2]);
+        });
+
+        it("lays the path out as the k-point list, each segment without its end vertex", () => {
+            const { kpoints_list: kpointsList } = renderBandStructureInput().control;
+            const coordinates = kpointsList.map((kpoint) => kpoint.slice(0, 3));
+            expect(kpointsList).to.have.lengthOf(4 + 2 + 1);
+            expect(coordinates[0]).to.deep.equal([0, 0, 0]);
+            expect(coordinates[1]).to.deep.equal([0.125, 0, 0.125]);
+            expect(coordinates[4]).to.deep.equal([0.5, 0, 0.5]);
+            expect(coordinates[5]).to.deep.equal([0.5, 0.25, 0.5]);
+            expect(coordinates[6]).to.deep.equal([0.5, 0.5, 0.5]);
+            expect(kpointsList.every((kpoint) => kpoint[3] === 1)).to.equal(true);
+        });
     });
 
     it("renders the DOS Python script verbatim", () => {
