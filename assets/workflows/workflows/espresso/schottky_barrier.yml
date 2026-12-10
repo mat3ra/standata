@@ -11,7 +11,7 @@
 #   - http://dx.doi.org/10.1103/PhysRevLett.61.734
 #   - http://dx.doi.org/10.1088/0953-8984/19/21/213203
 
-name: Schottky Barrier Height
+name: Schottky Barrier Height (Potential Minima)
 config:
   attributes:
     isMultiMaterial: true
@@ -23,23 +23,11 @@ units:
       attributes:
         name: Avg ESP (Interface)
     unitConfigs:
-      - index: 0
+      - index: 1
         type: executionBuilder
         config:
           attributes:
             flowchartId: pw-scf-interface
-      - index: 2
-        type: executionBuilder
-        config:
-          attributes:
-            flowchartId: average-electrostatic-potential-interface
-      - index: 3
-        type: assignment
-        config:
-          attributes:
-            input:
-              - name: average_potential_profile
-                scope: average-electrostatic-potential-interface
   - name: average_electrostatic_potential_find_minima
     type: subworkflow
     config:
@@ -55,6 +43,7 @@ units:
   # semiconductor-related subworkflows
   - name: average_electrostatic_potential_via_band_structure
     type: subworkflow
+    uniqueFlowchartIds: true
     config:
       attributes:
         name: BS + Avg ESP (Semiconductor)
@@ -67,23 +56,16 @@ units:
             value: "1"
   - name: average_electrostatic_potential_find_minima
     type: subworkflow
+    uniqueFlowchartIds: true
     config:
       attributes:
         name: Find ESP Values (Semiconductor)
     unitConfigs:
-      - index: 0
-        type: executionBuilder
-        config:
-          attributes:
-            flowchartId: python-find-extrema-semiconductor
       - index: 1
         type: assignment
         config:
           attributes:
             operand: AVG_ESP_SEMICONDUCTOR
-            input:
-              - name: STDOUT
-                scope: python-find-extrema-semiconductor
 
   # final subworkflow to calculate Schottky barrier heights
   - name: schottky_barrier
