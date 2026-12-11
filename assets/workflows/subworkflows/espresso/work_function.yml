@@ -1,6 +1,5 @@
-# Expects array_from_context (macroscopically averaged ESP, eV) and reads fermi_energy from the pw-scf unit.
-# The vacuum level is the potential maximum, which holds for symmetric slabs:
-# an asymmetric slab needs a dipole correction in the pw.x input.
+# Note: this subworkflow is NOT self-sufficient!
+# It expects array_from_context (macroscopically averaged ESP, eV) and reads fermi_energy from the pw-scf unit.
 application:
   name: python
   version: 3.10.13
