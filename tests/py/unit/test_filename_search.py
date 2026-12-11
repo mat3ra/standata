@@ -11,7 +11,10 @@ MATERIAL_OXYGEN = "O2-[Oxygen]-MCLC_[C2%2Fm]_3D_[Bulk]-[mp-12957].json"
 MATERIAL_SILICA = "SiO2-[Quartz]-HEX_[P3_121]_3D_[Bulk]-[mp-7000].json"
 MATERIAL_GERMANIUM = "Ge-[Germanium]-FCC_[Fd-3m]_3D_[Bulk]-[mp-32].json"
 MATERIAL_SILICON_GERMANIUM = "SiGe-[Silicon-Germanium]-FCC_[F-43m]_3D_[Bulk]-[mp-1219182].json"
+MATERIAL_SILICON = "Si-[Silicon]-FCC_[Fd-3m]_3D_[Bulk]-[mp-149].json"
 MATERIAL_TIN = "Sn-[Tin]-FCC_[Fd-3m]_3D_[Bulk]-[mp-117].json"
+MATERIAL_TIN_OXIDE = "SnO-[Tin_Oxide]-TET_[P4%2Fnmm]_3D_[Bulk]-[mp-2097].json"
+MATERIAL_PLATINUM = "Pt-[Platinum]-FCC_[Fm-3m]_3D_[Bulk]-[mp-126].json"
 MATERIAL_TITANIUM_NITRIDE = "TiN-[Titanium_Nitride]-FCC_[Fm-3m]_3D_[Bulk]-[mp-492].json"
 MATERIAL_HAFNIUM = "Hf-[Hafnium]-HEX_[P6_3%2Fmmc]_3D_[Bulk]-[mp-103].json"
 MATERIAL_HAFNIUM_DIOXIDE_ORTHORHOMBIC = "HfO2-[Hafnium_IV_Oxide]-ORC_[Pnma]_3D_[Bulk]-[mp-741].json"
@@ -25,6 +28,7 @@ QUERY_TIN = "Tin"
 
 FORMATION_ENERGY_CANDIDATES = [WORKFLOW_DEFECT_FORMATION_ENERGY, WORKFLOW_FORMATION_ENERGY]
 HAFNIUM_CANDIDATES = [MATERIAL_HAFNIUM, MATERIAL_HAFNIUM_DIOXIDE_ORTHORHOMBIC, MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
+PSEUDOPOTENTIALS_PBE = ["gbrv_us_pbesol.json", "vasp_paw_pbe_5.4.json", "gbrv_us_pbe.json"]
 
 
 @pytest.mark.parametrize(
@@ -37,6 +41,10 @@ HAFNIUM_CANDIDATES = [MATERIAL_HAFNIUM, MATERIAL_HAFNIUM_DIOXIDE_ORTHORHOMBIC, M
             FORMATION_ENERGY_CANDIDATES,
             [WORKFLOW_FORMATION_ENERGY, WORKFLOW_DEFECT_FORMATION_ENERGY],
         ),
+        ("silicon", [MATERIAL_SILICON_GERMANIUM, MATERIAL_SILICON], [MATERIAL_SILICON, MATERIAL_SILICON_GERMANIUM]),
+        ("Silicon", [MATERIAL_SILICON_GERMANIUM, MATERIAL_SILICON], [MATERIAL_SILICON, MATERIAL_SILICON_GERMANIUM]),
+        ("pbe", PSEUDOPOTENTIALS_PBE, ["gbrv_us_pbe.json", "vasp_paw_pbe_5.4.json", "gbrv_us_pbesol.json"]),
+        ("PBE", PSEUDOPOTENTIALS_PBE, ["gbrv_us_pbe.json", "vasp_paw_pbe_5.4.json", "gbrv_us_pbesol.json"]),
     ],
 )
 def test_rank_filenames_ranks_the_intended_match_first(query, filenames, expected_order):
@@ -48,10 +56,13 @@ def test_rank_filenames_ranks_the_intended_match_first(query, filenames, expecte
     [
         (QUERY_OXYGEN, [MATERIAL_SILICA, MATERIAL_OXYGEN], [MATERIAL_OXYGEN]),
         ("Ge", [MATERIAL_SILICON_GERMANIUM, MATERIAL_GERMANIUM], [MATERIAL_GERMANIUM]),
-        ("Hafn", [MATERIAL_HAFNIUM], []),
+        ("Si", [MATERIAL_SILICA, MATERIAL_SILICON_GERMANIUM, MATERIAL_SILICON], [MATERIAL_SILICON]),
+        ("Hafn", [MATERIAL_HAFNIUM], [MATERIAL_HAFNIUM]),
+        ("titan", [MATERIAL_PLATINUM, MATERIAL_TITANIUM_NITRIDE], [MATERIAL_TITANIUM_NITRIDE]),
+        ("ti", [MATERIAL_PLATINUM], []),
     ],
 )
-def test_rank_filenames_matches_whole_words_only(query, filenames, expected):
+def test_rank_filenames_matches_whole_formulas_and_word_beginnings(query, filenames, expected):
     assert rank_filenames(query, filenames) == expected
 
 
@@ -59,12 +70,13 @@ def test_rank_filenames_matches_whole_words_only(query, filenames, expected):
     ("query", "expected"),
     [
         (QUERY_TITANIUM_NITRIDE, [MATERIAL_TITANIUM_NITRIDE]),
-        (QUERY_TIN, [MATERIAL_TIN]),
-        ("tin", [MATERIAL_TIN, MATERIAL_TITANIUM_NITRIDE]),
+        (QUERY_TIN, [MATERIAL_TIN, MATERIAL_TIN_OXIDE]),
+        ("tin", [MATERIAL_TIN, MATERIAL_TIN_OXIDE]),
+        ("Sn", [MATERIAL_TIN]),
     ],
 )
-def test_rank_filenames_respects_letter_case_typed_with_capitals(query, expected):
-    assert rank_filenames(query, [MATERIAL_TITANIUM_NITRIDE, MATERIAL_TIN]) == expected
+def test_rank_filenames_respects_letter_case_of_formulas(query, expected):
+    assert rank_filenames(query, [MATERIAL_TITANIUM_NITRIDE, MATERIAL_TIN_OXIDE, MATERIAL_TIN]) == expected
 
 
 @pytest.mark.parametrize("query", ["HfO2 MCL", "MCL, HfO2", "HfO2.*MCL", "Hafnium.*MCL", "Hafnium IV Oxide, MCL"])

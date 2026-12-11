@@ -20,6 +20,7 @@ dependencies = [
     "pandas",
     "typer",
     "pydantic",
+    "mat3ra-periodic-table",
 ]
 
 [project.optional-dependencies]
