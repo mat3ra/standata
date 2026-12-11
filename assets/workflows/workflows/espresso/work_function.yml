@@ -1,0 +1,12 @@
+name: Work Function
+units:
+  - name: average_electrostatic_potential
+    type: subworkflow
+    unitConfigs:
+      - index: 1
+        type: executionBuilder
+        config:
+          attributes:
+            flowchartId: pw-scf
+  - name: work_function
+    type: subworkflow
