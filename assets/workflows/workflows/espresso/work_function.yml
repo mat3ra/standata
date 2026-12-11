@@ -1,0 +1,20 @@
+# Work function Φ = vacuum level - Fermi energy; the vacuum level is the maximum of the macroscopically
+# averaged electrostatic potential (bare + Hartree, no xc).
+# The workflow assumes 1 structure: a slab with vacuum on both sides, symmetric.
+# An asymmetric slab needs a dipole correction in the pw.x input.
+#
+# Relevant references:
+#   - https://doi.org/10.1103/PhysRevB.80.235407
+
+name: Work Function
+units:
+  - name: average_electrostatic_potential
+    type: subworkflow
+    unitConfigs:
+      - index: 1
+        type: executionBuilder
+        config:
+          attributes:
+            flowchartId: pw-scf
+  - name: work_function
+    type: subworkflow

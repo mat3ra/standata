@@ -1,0 +1,21 @@
+# Note: this subworkflow is NOT self-sufficient!
+# It expects array_from_context (macroscopically averaged ESP, eV) and reads fermi_energy from the pw-scf unit.
+application:
+  name: python
+  version: 3.10.13
+method:
+  name: UnknownMethod
+model:
+  name: UnknownModel
+name: Calculate Work Function
+units:
+  - config:
+      name: Work Function
+      operand: WORK_FUNCTION
+      value: "max(array_from_context) - fermi_energy"
+      input:
+        - name: fermi_energy
+          scope: pw-scf
+      results:
+        - name: work_function
+    type: assignment

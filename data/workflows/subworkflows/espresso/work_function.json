@@ -1,0 +1,50 @@
+{
+    "_id": "5c41a326-9a2c-5a92-8d1d-ef3237ecd8e4",
+    "name": "Calculate Work Function",
+    "application": {
+        "name": "espresso"
+    },
+    "properties": [
+        "work_function"
+    ],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "name": "Work Function",
+            "type": "assignment",
+            "operand": "WORK_FUNCTION",
+            "value": "max(array_from_context) - fermi_energy",
+            "input": [
+                {
+                    "name": "fermi_energy",
+                    "scope": "pw-scf"
+                }
+            ],
+            "results": [
+                {
+                    "name": "work_function"
+                }
+            ],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "flowchartId": "b623ca9f-ac2e-5052-8fc5-99e033a0b158",
+            "head": true,
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}
