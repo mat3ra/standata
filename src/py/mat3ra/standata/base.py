@@ -93,7 +93,7 @@ class StandataConfig(BaseModel):
         Returns filenames that match the regular expression in catalog order.
 
         Use anchors such as ``band_gap\\.json$`` when an exact path/stem is required.
-        For user-friendly ranked search, use ``get_filenames_by_name``.
+        For user-friendly ranked search, use ``Standata.get_filenames_by_name``.
         """
         filenames = []
         for entity in self.entities:
