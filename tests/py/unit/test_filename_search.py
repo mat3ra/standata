@@ -87,6 +87,13 @@ def test_materials_get_by_name_first_match(query, expected_name_prefix):
     assert material["name"].startswith(expected_name_prefix)
 
 
-def test_materials_get_by_name_finds_formula_not_lattice_name():
-    names = [material["name"] for material in Materials.get_by_name("C")]
-    assert "Si, Silicon, FCC (Fd-3m) 3D (Bulk), mp-149" not in names
+@pytest.mark.parametrize(
+    ("query", "excluded_name"),
+    [
+        ("C", "Si, Silicon, FCC (Fd-3m) 3D (Bulk), mp-149"),
+        ("tin", "TiN, Titanium Nitride, FCC (Fm-3m) 3D (Bulk), mp-492"),
+    ],
+)
+def test_materials_get_by_name_excludes(query, excluded_name):
+    names = [material["name"] for material in Materials.get_by_name(query)]
+    assert excluded_name not in names
