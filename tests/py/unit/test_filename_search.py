@@ -8,6 +8,7 @@ WORKFLOW_BAND_GAP = "espresso/band_gap.json"
 WORKFLOW_BAND_GAP_HSE = "espresso/band_gap_dos_hse.json"
 WORKFLOW_FORMATION_ENERGY = "espresso/formation_energy.json"
 WORKFLOW_DEFECT_FORMATION_ENERGY = "espresso/defect_formation_energy.json"
+WORKFLOW_BAND_STRUCTURE_SOC = "espresso/band_structure_soc.json"
 MATERIAL_OXYGEN = "O2-[Oxygen]-MCLC_[C2%2Fm]_3D_[Bulk]-[mp-12957].json"
 MATERIAL_SILICA = "SiO2-[Quartz]-HEX_[P3_121]_3D_[Bulk]-[mp-7000].json"
 MATERIAL_HAFNIUM = "Hf-[Hafnium]-HEX_[P6_3%2Fmmc]_3D_[Bulk]-[mp-103].json"
@@ -21,30 +22,29 @@ QUERY_TITANIUM_NITRIDE = "TiN"
 QUERY_TIN = "Tin"
 
 FORMATION_ENERGY_CANDIDATES = [WORKFLOW_DEFECT_FORMATION_ENERGY, WORKFLOW_FORMATION_ENERGY]
+BAND_GAP_CANDIDATES = [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP]
 HAFNIUM_CANDIDATES = [MATERIAL_HAFNIUM, MATERIAL_HAFNIUM_DIOXIDE_ORTHORHOMBIC, MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
 
 
 @pytest.mark.parametrize(
-    ("query", "filenames", "expected_order"),
+    ("standata", "query", "filenames", "expected_order"),
     [
-        (QUERY_BAND_GAP, [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP], [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]),
-        ("Band Gap", [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP], [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]),
-        (QUERY_OXYGEN, [MATERIAL_SILICA, MATERIAL_OXYGEN], [MATERIAL_OXYGEN, MATERIAL_SILICA]),
-        ("SOC", [WORKFLOW_BAND_GAP, "espresso/band_structure_soc.json"], ["espresso/band_structure_soc.json"]),
+        (WorkflowStandata, QUERY_BAND_GAP, BAND_GAP_CANDIDATES, [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]),
+        (WorkflowStandata, "Band Gap", BAND_GAP_CANDIDATES, [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]),
+        (Materials, QUERY_OXYGEN, [MATERIAL_SILICA, MATERIAL_OXYGEN], [MATERIAL_OXYGEN, MATERIAL_SILICA]),
+        (WorkflowStandata, "SOC", [WORKFLOW_BAND_GAP, WORKFLOW_BAND_STRUCTURE_SOC], [WORKFLOW_BAND_STRUCTURE_SOC]),
         (
+            WorkflowStandata,
             "formation_energy",
             FORMATION_ENERGY_CANDIDATES,
             [WORKFLOW_FORMATION_ENERGY, WORKFLOW_DEFECT_FORMATION_ENERGY],
         ),
+        (Materials, "P2_1/c", HAFNIUM_CANDIDATES, [MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]),
     ],
 )
-def test_rank_filenames_ranks_the_intended_match_first(query, filenames, expected_order):
-    assert rank_filenames(query, filenames, {}) == expected_order
-
-
-def test_rank_filenames_decodes_encoded_characters():
-    # "/" is stored as "%2F" in filenames, so space groups are searchable as written: "P2_1/c"
-    assert rank_filenames("P2_1/c", HAFNIUM_CANDIDATES, {}) == [MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
+def test_rank_filenames_ranks_the_intended_match_first(standata, query, filenames, expected_order):
+    items = {filename: standata.get_search_item(filename) for filename in filenames}
+    assert rank_filenames(query, items) == expected_order
 
 
 @pytest.mark.parametrize(
@@ -56,13 +56,14 @@ def test_rank_filenames_decodes_encoded_characters():
     ],
 )
 def test_rank_filenames_ignores_trailing_extension(query_with_extension, query_bare):
-    candidates = FORMATION_ENERGY_CANDIDATES + [WORKFLOW_BAND_GAP, WORKFLOW_BAND_GAP_HSE]
-    assert rank_filenames(query_with_extension, candidates, {}) == rank_filenames(query_bare, candidates, {})
-    assert rank_filenames(query_with_extension, candidates, {}), "extension-suffixed query must still match"
+    candidates = FORMATION_ENERGY_CANDIDATES + BAND_GAP_CANDIDATES
+    items = {filename: WorkflowStandata.get_search_item(filename) for filename in candidates}
+    assert rank_filenames(query_with_extension, items) == rank_filenames(query_bare, items)
+    assert rank_filenames(query_with_extension, items), "extension-suffixed query must still match"
 
 
 def test_rank_filenames_rejects_typo_queries():
-    assert rank_filenames(QUERY_BAD_GAP, [WORKFLOW_BAND_GAP_HSE, WORKFLOW_BAND_GAP], {}) == []
+    assert WorkflowStandata.get_by_name(QUERY_BAD_GAP) == []
 
 
 @pytest.mark.parametrize(
