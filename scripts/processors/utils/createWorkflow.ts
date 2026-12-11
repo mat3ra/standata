@@ -30,6 +30,7 @@ type WorkflowUnitData = {
 type SubworkflowUnitData = {
     name: string;
     type: "subworkflow";
+    uniqueFlowchartIds?: boolean;
     config?: AttributesConfig & FunctionsConfig & Partial<SubworkflowSchema>;
     unitConfigs?: SubworkflowUnitConfig[];
 };
@@ -154,6 +155,42 @@ function patchSubworkflowData(
     }, subworkflowData);
 }
 
+/**
+ * Gives a repeated subworkflow's units their own flowchartIds: an id that `unitConfigs` changes is kept, the rest
+ * are generated from the instance name; input scopes naming the asset's ids follow to the new ids.
+ */
+function setUniqueFlowchartIds(
+    subworkflow: SubworkflowData,
+    patchedSubworkflow: SubworkflowData,
+): SubworkflowData {
+    const instanceName = patchedSubworkflow.config?.attributes?.name || subworkflow.name;
+    const flowchartIds = patchedSubworkflow.units.map(({ config }, index) => {
+        const assetFlowchartId = subworkflow.units[index].config.flowchartId;
+        return config.flowchartId !== assetFlowchartId
+            ? config.flowchartId
+            : generateFlowChartId(`${instanceName}-${assetFlowchartId || config.name}`);
+    });
+    const flowchartIdByAssetFlowchartId = new Map(
+        subworkflow.units.map(({ config }, index) => [config.flowchartId, flowchartIds[index]]),
+    );
+    const units = patchedSubworkflow.units.map(({ config, ...unit }, index) => ({
+        ...unit,
+        config: {
+            ...config,
+            flowchartId: flowchartIds[index],
+            ...("input" in config && {
+                input: config.input?.map((item) =>
+                    "scope" in item && flowchartIdByAssetFlowchartId.has(item.scope)
+                        ? { ...item, scope: flowchartIdByAssetFlowchartId.get(item.scope) }
+                        : item,
+                ),
+            }),
+        },
+    })) as AnyUnitConfig[];
+
+    return { ...patchedSubworkflow, units };
+}
+
 function createSubworkflowFromUnitData(
     appName: string,
     unitData: SubworkflowUnitData,
@@ -185,7 +222,12 @@ function createSubworkflowFromUnitData(
 
     const patchedSubworkflowData = patchSubworkflowData(subworkflowData, unitData);
 
-    return createSubworkflow(patchedSubworkflowData, cache);
+    return createSubworkflow(
+        unitData.uniqueFlowchartIds
+            ? setUniqueFlowchartIds(subworkflowData, patchedSubworkflowData)
+            : patchedSubworkflowData,
+        cache,
+    );
 }
 
 function createWorkflowFromWorkflowData(

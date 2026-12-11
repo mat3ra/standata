@@ -1,6 +1,6 @@
 {
     "_id": "d8e08cac-7747-50aa-b925-41f214d722c6",
-    "name": "Valence Band Offset (2D)",
+    "name": "Valence Band Offset (Potential Minima)",
     "subworkflows": [
         {
             "_id": "9c65d03e-6a30-58f3-947a-f174342be0c3",
@@ -606,7 +606,7 @@
                 "build": "GNU",
                 "hasAdvancedComputeOptions": false,
                 "isDefault": true,
-                "isDefaultVersion": true,
+                "isDefaultVersion": false,
                 "isUsingMaterial": true,
                 "name": "python",
                 "shortName": "py",
@@ -645,7 +645,7 @@
                         "build": "GNU",
                         "hasAdvancedComputeOptions": false,
                         "isDefault": true,
-                        "isDefaultVersion": true,
+                        "isDefaultVersion": false,
                         "isUsingMaterial": true,
                         "name": "python",
                         "shortName": "py",
@@ -797,9 +797,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "0bd31760-f6e4-5826-b282-882c06c97f94",
+                    "flowchartId": "5048b120-d02f-5c96-99b9-a831fc45199e",
                     "head": true,
-                    "next": "3e6d3a1e-8d6c-5d5f-9a97-ffc0b895ef08",
+                    "next": "7075543b-5ea5-5933-8e7b-90cbecd9872e",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -838,7 +838,7 @@
                             "name": "convergence_electronic"
                         }
                     ],
-                    "flowchartId": "3e6d3a1e-8d6c-5d5f-9a97-ffc0b895ef08",
+                    "flowchartId": "7075543b-5ea5-5933-8e7b-90cbecd9872e",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -936,7 +936,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "pw-bands-calculate-band-gap-left",
+                    "next": "48737e73-0630-5697-a966-f58b9c907272",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -954,7 +954,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "pw-bands-calculate-band-gap-left",
+                    "flowchartId": "48737e73-0630-5697-a966-f58b9c907272",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1031,7 +1031,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "next": "ef340683-75c1-5d76-9e9d-7db9db2c2bd2",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1043,7 +1043,7 @@
                     "input": [
                         {
                             "name": "band_gaps",
-                            "scope": "pw-bands-calculate-band-gap-left"
+                            "scope": "48737e73-0630-5697-a966-f58b9c907272"
                         }
                     ],
                     "results": [],
@@ -1053,9 +1053,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "flowchartId": "ef340683-75c1-5d76-9e9d-7db9db2c2bd2",
                     "head": false,
-                    "next": "08819369-b541-5b51-8a40-0ee135039482",
+                    "next": "66bc741c-a958-5f30-b82e-200cfea98c4c",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1072,9 +1072,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "08819369-b541-5b51-8a40-0ee135039482",
+                    "flowchartId": "66bc741c-a958-5f30-b82e-200cfea98c4c",
                     "head": false,
-                    "next": "dfc4f1c5-5856-588a-99df-6d5fb46bb429",
+                    "next": "20709c33-74b3-5721-bd7c-f8448a60e9a4",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1088,7 +1088,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "dfc4f1c5-5856-588a-99df-6d5fb46bb429",
+                    "flowchartId": "20709c33-74b3-5721-bd7c-f8448a60e9a4",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1151,7 +1151,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "b1bb2b3e-3197-5bcd-85b0-959cc357c8d3",
+                    "next": "275fba76-c258-549f-83c1-2b56ef278ca5",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1165,7 +1165,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "b1bb2b3e-3197-5bcd-85b0-959cc357c8d3",
+                    "flowchartId": "275fba76-c258-549f-83c1-2b56ef278ca5",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1228,7 +1228,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "average-electrostatic-potential-left",
+                    "next": "7a997b6d-0f54-5d3d-8186-28450502b73c",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1246,7 +1246,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "average-electrostatic-potential-left",
+                    "flowchartId": "7a997b6d-0f54-5d3d-8186-28450502b73c",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1313,7 +1313,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "c6c11873-91d7-5422-8302-3dcc1ce971e9",
+                    "next": "af94faa8-b776-5110-b293-20f19e8a74a7",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1325,7 +1325,7 @@
                     "input": [
                         {
                             "name": "average_potential_profile",
-                            "scope": "average-electrostatic-potential-left"
+                            "scope": "7a997b6d-0f54-5d3d-8186-28450502b73c"
                         }
                     ],
                     "results": [],
@@ -1335,7 +1335,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "c6c11873-91d7-5422-8302-3dcc1ce971e9",
+                    "flowchartId": "af94faa8-b776-5110-b293-20f19e8a74a7",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1351,7 +1351,7 @@
                 "build": "GNU",
                 "hasAdvancedComputeOptions": false,
                 "isDefault": true,
-                "isDefaultVersion": true,
+                "isDefaultVersion": false,
                 "isUsingMaterial": true,
                 "name": "python",
                 "shortName": "py",
@@ -1380,7 +1380,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "python-find-extrema-left",
+                    "flowchartId": "da861f03-f9cc-5d33-95d8-850a1f7e7b8f",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1390,7 +1390,7 @@
                         "build": "GNU",
                         "hasAdvancedComputeOptions": false,
                         "isDefault": true,
-                        "isDefaultVersion": true,
+                        "isDefaultVersion": false,
                         "isUsingMaterial": true,
                         "name": "python",
                         "shortName": "py",
@@ -1461,7 +1461,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "8fce780b-5555-5b73-b3d1-1bb24a4c759d",
+                    "next": "b113d82c-2597-5319-9243-143a5225dd12",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1469,11 +1469,11 @@
                     "name": "Set Average ESP Value",
                     "type": "assignment",
                     "operand": "AVG_ESP_LEFT",
-                    "value": "json.loads(STDOUT)['minima']",
+                    "value": "json.loads(STDOUT)['minima'][0]",
                     "input": [
                         {
                             "name": "STDOUT",
-                            "scope": "python-find-extrema-left"
+                            "scope": "da861f03-f9cc-5d33-95d8-850a1f7e7b8f"
                         }
                     ],
                     "results": [],
@@ -1483,7 +1483,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "8fce780b-5555-5b73-b3d1-1bb24a4c759d",
+                    "flowchartId": "b113d82c-2597-5319-9243-143a5225dd12",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1542,9 +1542,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "a05809d1-cc0d-5a0b-bf5e-d43b90a6ac4b",
+                    "flowchartId": "716727c9-da14-55f1-8c5e-a62064c4df49",
                     "head": true,
-                    "next": "b89d6348-3915-5c24-9fbb-350bc98ac708",
+                    "next": "10f6dc1e-3cee-519e-b63e-733a9337877f",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1583,7 +1583,7 @@
                             "name": "convergence_electronic"
                         }
                     ],
-                    "flowchartId": "b89d6348-3915-5c24-9fbb-350bc98ac708",
+                    "flowchartId": "10f6dc1e-3cee-519e-b63e-733a9337877f",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1681,7 +1681,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "pw-bands-calculate-band-gap-right",
+                    "next": "d0f830eb-8e16-5490-bc9b-a27e4ad7ab4f",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1699,7 +1699,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "pw-bands-calculate-band-gap-right",
+                    "flowchartId": "d0f830eb-8e16-5490-bc9b-a27e4ad7ab4f",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1776,7 +1776,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "next": "5935f62e-9149-5d94-a680-0c6bf50e93f9",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1788,7 +1788,7 @@
                     "input": [
                         {
                             "name": "band_gaps",
-                            "scope": "pw-bands-calculate-band-gap-right"
+                            "scope": "d0f830eb-8e16-5490-bc9b-a27e4ad7ab4f"
                         }
                     ],
                     "results": [],
@@ -1798,9 +1798,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "flowchartId": "5935f62e-9149-5d94-a680-0c6bf50e93f9",
                     "head": false,
-                    "next": "08819369-b541-5b51-8a40-0ee135039482",
+                    "next": "c5699769-a312-5a64-afaa-922c104d1d15",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1817,9 +1817,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "08819369-b541-5b51-8a40-0ee135039482",
+                    "flowchartId": "c5699769-a312-5a64-afaa-922c104d1d15",
                     "head": false,
-                    "next": "bc3f514c-4bed-521b-85a3-4e0edfdc3585",
+                    "next": "43dcd908-2a72-5658-9b3d-b24c322a94d3",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1833,7 +1833,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "bc3f514c-4bed-521b-85a3-4e0edfdc3585",
+                    "flowchartId": "43dcd908-2a72-5658-9b3d-b24c322a94d3",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1896,7 +1896,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "28bb682d-d287-5beb-8a67-826449c474ee",
+                    "next": "5d9c110d-d9ad-5b4a-b901-650c876d5164",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1910,7 +1910,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "28bb682d-d287-5beb-8a67-826449c474ee",
+                    "flowchartId": "5d9c110d-d9ad-5b4a-b901-650c876d5164",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1973,7 +1973,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "average-electrostatic-potential-right",
+                    "next": "02711414-20b0-5f18-addf-4b8d2e2d0463",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1991,7 +1991,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "average-electrostatic-potential-right",
+                    "flowchartId": "02711414-20b0-5f18-addf-4b8d2e2d0463",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -2058,7 +2058,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "c6c11873-91d7-5422-8302-3dcc1ce971e9",
+                    "next": "08308ce2-9c74-5ec8-b02d-72362b087be0",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -2070,7 +2070,7 @@
                     "input": [
                         {
                             "name": "average_potential_profile",
-                            "scope": "average-electrostatic-potential-right"
+                            "scope": "02711414-20b0-5f18-addf-4b8d2e2d0463"
                         }
                     ],
                     "results": [],
@@ -2080,7 +2080,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "c6c11873-91d7-5422-8302-3dcc1ce971e9",
+                    "flowchartId": "08308ce2-9c74-5ec8-b02d-72362b087be0",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -2096,7 +2096,7 @@
                 "build": "GNU",
                 "hasAdvancedComputeOptions": false,
                 "isDefault": true,
-                "isDefaultVersion": true,
+                "isDefaultVersion": false,
                 "isUsingMaterial": true,
                 "name": "python",
                 "shortName": "py",
@@ -2125,7 +2125,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "python-find-extrema-right",
+                    "flowchartId": "184e2b84-710b-5bc7-8e82-b1e138e28b6b",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -2135,7 +2135,7 @@
                         "build": "GNU",
                         "hasAdvancedComputeOptions": false,
                         "isDefault": true,
-                        "isDefaultVersion": true,
+                        "isDefaultVersion": false,
                         "isUsingMaterial": true,
                         "name": "python",
                         "shortName": "py",
@@ -2206,7 +2206,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "8fce780b-5555-5b73-b3d1-1bb24a4c759d",
+                    "next": "27829c55-b125-5b80-a646-e6ba27d96d81",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -2214,11 +2214,11 @@
                     "name": "Set Average ESP Value",
                     "type": "assignment",
                     "operand": "AVG_ESP_RIGHT",
-                    "value": "json.loads(STDOUT)['minima']",
+                    "value": "json.loads(STDOUT)['minima'][0]",
                     "input": [
                         {
                             "name": "STDOUT",
-                            "scope": "python-find-extrema-right"
+                            "scope": "184e2b84-710b-5bc7-8e82-b1e138e28b6b"
                         }
                     ],
                     "results": [],
@@ -2228,7 +2228,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "8fce780b-5555-5b73-b3d1-1bb24a4c759d",
+                    "flowchartId": "27829c55-b125-5b80-a646-e6ba27d96d81",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -2244,7 +2244,7 @@
                 "build": "GNU",
                 "hasAdvancedComputeOptions": false,
                 "isDefault": true,
-                "isDefaultVersion": true,
+                "isDefaultVersion": false,
                 "isUsingMaterial": true,
                 "name": "python",
                 "shortName": "py",
@@ -2288,7 +2288,7 @@
                     "name": "Difference of macroscopically averaged ESP in bulk",
                     "type": "assignment",
                     "operand": "AVG_ESP_DIFF",
-                    "value": "AVG_ESP_LEFT[0] - AVG_ESP_RIGHT[0]",
+                    "value": "AVG_ESP_LEFT - AVG_ESP_RIGHT",
                     "input": [],
                     "results": [],
                     "monitors": [],

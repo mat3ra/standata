@@ -40,7 +40,8 @@ tests = [
     "gradio",
     "pydantic",
     "mat3ra-esse",
-    "mat3ra-utils"
+    "mat3ra-utils",
+    "jinja2"
 ]
 all = [
     "mat3ra-standata[tests]",
@@ -60,7 +61,11 @@ requires = [
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools_scm]
-git_describe_command = "git describe --tags --long"
+# `--match` restricts version inference to release tags (e.g. `2026.8.13-0`, `v1.0.1`).
+# Without it, `git describe` can pick up any tag pointing at (or preceding) the built
+# commit -- e.g. the `wip-<sha>` tags created by our WIP release jobs -- and the build
+# then fails with "Can't parse version from tag ...".
+git_describe_command = "git describe --tags --long --match [v0-9]*"
 
 [tool.setuptools.packages.find]
 where = ["src/py"]

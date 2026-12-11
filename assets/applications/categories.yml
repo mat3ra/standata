@@ -55,7 +55,7 @@ entities:
       - default_version
       - default_build
       - default
-  - filename: python/python_gnu_3.10.13.json
+  - filename: python/python_gnu_3.11.10.json
     categories:
       - programming_language
       - scripting
@@ -66,4 +66,20 @@ entities:
       - programming_language
       - scripting
       - default_version
+      - default
+  - filename: q3/q3_gnu_2026.11.26-0.json
+    categories:
+      - quantum-mechanical
+      - modeling
+      - compiled
+      - default_version
+      - default_build
+      - default
+  - filename: berkeleygw/berkeleygw_gnu_4.0.json
+    categories:
+      - quantum-mechanical
+      - modeling
+      - compiled
+      - default_version
+      - default_build
       - default

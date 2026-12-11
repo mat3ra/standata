@@ -19,12 +19,15 @@ categories:
     - hubbard_v_nn
     - interfacial_energy
     - lumo_energy
+    - material
     - phonon_dispersions
     - phonon_dos
     - potential_profile
     - pressure
     - reaction_energy_barrier
     - reaction_energy_profile
+    - schottky_barrier_height_n
+    - schottky_barrier_height_p
     - stress_tensor
     - surface_energy
     - thermal_correction_to_energy
@@ -46,14 +49,31 @@ categories:
     - wfn
     - wfn_plot
   application:
+    - berkeleygw
     - deepmd
     - espresso
+    - jupyterLab
     - lammps
     - nwchem
     - python
+    - q3
     - shell
     - vasp
 entities:
+  - filename: berkeleygw/espresso_mean_field.json
+    categories:
+      - atomic_forces
+      - berkeleygw
+      - espresso
+      - fermi_energy
+      - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
+  - filename: berkeleygw/gw.json
+    categories:
+      - berkeleygw
   - filename: deepmd/deepmd.json
     categories:
       - deepmd
@@ -61,6 +81,10 @@ entities:
     categories:
       - deepmd
       - espresso
+  - filename: espresso/average_electrostatic_potential_find_block_averages.json
+    categories:
+      - espresso
+      - python
   - filename: espresso/average_electrostatic_potential_find_minima.json
     categories:
       - espresso
@@ -205,6 +229,11 @@ entities:
       - total_energy
       - total_energy_contributions
       - total_force
+  - filename: espresso/equation_of_state.json
+    categories:
+      - espresso
+      - material
+      - total_energy
   - filename: espresso/esm_relax.json
     categories:
       - atomic_forces
@@ -391,6 +420,11 @@ entities:
   - filename: espresso/resolve_elemental_total_energies.json
     categories:
       - espresso
+  - filename: espresso/schottky_barrier.json
+    categories:
+      - espresso
+      - schottky_barrier_height_n
+      - schottky_barrier_height_p
   - filename: espresso/surface_energy.json
     categories:
       - atomic_forces
@@ -453,6 +487,9 @@ entities:
       - total_energy_contributions
       - total_force
       - zero_point_energy
+  - filename: jupyterLab/notebook.json
+    categories:
+      - jupyterLab
   - filename: lammps/emin.json
     categories:
       - lammps
@@ -464,6 +501,13 @@ entities:
       - total_energy
       - total_energy_contributions
       - zero_point_energy
+  - filename: nwchem/geometry_relaxation.json
+    categories:
+      - final_structure
+      - nwchem
+      - total_energy
+      - total_energy_contributions
+      - variable-cell_relaxation
   - filename: nwchem/total_energy.json
     categories:
       - homo_energy
@@ -471,6 +515,9 @@ entities:
       - nwchem
       - total_energy
       - total_energy_contributions
+  - filename: python/custom_script.json
+    categories:
+      - python
   - filename: python/ml/classification_tail.json
     categories:
       - creates-predictions-csv-during-predict-phase
@@ -512,10 +559,33 @@ entities:
   - filename: python/python_script.json
     categories:
       - python
+  - filename: q3/dos.json
+    categories:
+      - density_of_states
+      - fermi_energy
+      - q3
+      - shell
+  - filename: q3/scf_nscf.json
+    categories:
+      - fermi_energy
+      - q3
+      - total_energy
+  - filename: q3/total_energy.json
+    categories:
+      - default
+      - fermi_energy
+      - q3
+      - total_energy
   - filename: shell/batch_espresso_pwscf.json
     categories:
       - shell
+  - filename: shell/custom_script.json
+    categories:
+      - shell
   - filename: shell/fetch_bulk_total_energy.json
+    categories:
+      - shell
+  - filename: shell/fetch_reference_property.json
     categories:
       - shell
   - filename: shell/hello_world.json

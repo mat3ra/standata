@@ -110,6 +110,17 @@ sources:
     doi: 10.17188/1200591
     url: https://next-gen.materialsproject.org/materials/mp-2534
 
+  - filename: mp-2172.poscar
+    common_name: Aluminum Arsenide
+    lattice_type: FCC
+    space_group: F-43m
+    dimensionality: 3D
+    form_factor: Bulk
+    source_id: mp-2172
+    source: MaterialsProject
+    doi: 10.17188/1197136
+    url: https://next-gen.materialsproject.org/materials/mp-2172
+
   - filename: mp-804.poscar
     common_name: Gallium Nitride
     lattice_type: HEX
@@ -397,6 +408,17 @@ sources:
     doi: 10.17188/1267252
     url: https://next-gen.materialsproject.org/materials/mp-546794
 
+  - filename: mp-8352.poscar
+    common_name: Beta Cristobalite
+    lattice_type: FCC
+    space_group: Fd-3m
+    dimensionality: 3D
+    form_factor: Bulk
+    source_id: mp-8352
+    source: MaterialsProject
+    doi: 10.17188/1281939
+    url: https://next-gen.materialsproject.org/materials/mp-8352
+
   - filename: mavrl-si-100-r.poscar
     common_name: Silicon (100) surface (reconstructed)
     lattice_type: TRI
@@ -463,6 +485,17 @@ sources:
     doi: 10.17188/1267443
     url: https://next-gen.materialsproject.org/materials/mp-550893
 
+  - filename: mp-685097.poscar
+    common_name: Hafnium IV Oxide
+    lattice_type: ORC
+    space_group: Pca2_1
+    dimensionality: 3D
+    form_factor: Bulk
+    source_id: mp-685097
+    source: MaterialsProject
+    doi: 10.17188/1284096
+    url: https://next-gen.materialsproject.org/materials/mp-685097
+
   - filename: mp-2097.poscar
     common_name: Tin Oxide
     lattice_type: TET
@@ -473,6 +506,17 @@ sources:
     source: MaterialsProject
     doi: 10.17188/1196204
     url: https://next-gen.materialsproject.org/materials/mp-2097
+
+  - filename: mp-856.poscar
+    common_name: Tin Dioxide
+    lattice_type: TET
+    space_group: P4_2/mnm
+    dimensionality: 3D
+    form_factor: Bulk
+    source_id: mp-856
+    source: MaterialsProject
+    doi: 10.17188/1272823
+    url: https://next-gen.materialsproject.org/materials/mp-856
 
   - filename: 2dm-3941.poscar
     common_name: Niobium Diselenide
@@ -904,3 +948,14 @@ sources:
     source: MaterialsProject
     doi:
     url: https://next-gen.materialsproject.org/materials/mp-1274279
+
+  - filename: mp-1559.poscar
+    common_name: Magnesium Nitride
+    lattice_type: BCC
+    space_group: Ia-3
+    dimensionality: 3D
+    form_factor: Bulk
+    source_id: mp-1559
+    source: MaterialsProject
+    doi: 10.17188/1191251
+    url: https://next-gen.materialsproject.org/materials/mp-1559
