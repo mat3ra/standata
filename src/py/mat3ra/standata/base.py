@@ -101,15 +101,6 @@ class StandataConfig(BaseModel):
                 filenames.append(entity.filename)
         return filenames
 
-    def get_filenames_by_name(self, name: str) -> List[str]:
-        """
-        Returns filenames matching every word of the name, best match first.
-
-        See ``rank_filenames`` for the matching and ranking rules.
-        """
-        filenames = [entity.filename for entity in self.entities]
-        return rank_filenames(name, filenames)
-
     # TODO: This is not used, but left in preparation for the future when the number of entities is large
     @property
     def __lookup_table(self) -> pd.DataFrame:
@@ -159,6 +150,15 @@ class StandataData(BaseModel):
         """
         super().__init__(filesMapByName=self._initialize_files_map(data), standataConfig=self._initialize_config(data))
 
+    def get_filenames_by_name(self, name: str) -> List[str]:
+        """
+        Returns filenames matching every word of the name, best match first.
+
+        See ``rank_filenames`` for the matching and ranking rules.
+        """
+        name_by_filename = {filename: entity["name"] for filename, entity in self.filesMapByName.dictionary.items()}
+        return rank_filenames(name, list(name_by_filename), name_by_filename)
+
     @staticmethod
     def _initialize_files_map(data: Dict) -> StandataFilesMapByName:
         """
@@ -204,7 +204,7 @@ class Standata:
         Args:
             name: Name of the entity.
         """
-        matching_filenames = cls.data.standataConfig.get_filenames_by_name(name)
+        matching_filenames = cls.data.get_filenames_by_name(name)
         return cls.data.filesMapByName.get_objects_by_filenames(matching_filenames)
 
     @classmethod
@@ -239,7 +239,7 @@ class Standata:
         """
         categories = cls.data.standataConfig.convert_tags_to_categories_list(*tags)
         category_matches = set(cls.data.standataConfig.get_filenames_by_categories(*categories))
-        name_matches = cls.data.standataConfig.get_filenames_by_name(name)
+        name_matches = cls.data.get_filenames_by_name(name)
         matching_filenames = [filename for filename in name_matches if filename in category_matches]
 
         if not matching_filenames:
@@ -272,7 +272,7 @@ class Standata:
 
     @classmethod
     def filter_by_name(cls, name: str) -> "Standata":
-        matching_filenames = cls.data.standataConfig.get_filenames_by_name(name)
+        matching_filenames = cls.data.get_filenames_by_name(name)
         filtered_data = cls._create_filtered_data(matching_filenames)
         return type(cls.__name__, (cls,), {"data": filtered_data})
 
