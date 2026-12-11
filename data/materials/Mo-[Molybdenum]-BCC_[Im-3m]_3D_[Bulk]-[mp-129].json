@@ -1,9 +1,9 @@
 {
   "name": "Mo, Molybdenum, BCC (Im-3m) 3D (Bulk), mp-129",
   "lattice": {
-    "a": 2.743239,
-    "b": 2.743239,
-    "c": 2.743239,
+    "a": 2.743238,
+    "b": 2.743238,
+    "c": 2.743238,
     "alpha": 109.4712,
     "beta": 109.4712,
     "gamma": 109.4712,
@@ -31,7 +31,8 @@
       }
     ],
     "units": "crystal",
-    "atomic_properties": []
+    "constraints": [],
+    "labels": []
   },
   "external": {
     "id": "mp-129",

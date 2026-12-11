@@ -115,7 +115,8 @@
       }
     ],
     "units": "crystal",
-    "atomic_properties": []
+    "constraints": [],
+    "labels": []
   },
   "external": {
     "id": "mp-154",

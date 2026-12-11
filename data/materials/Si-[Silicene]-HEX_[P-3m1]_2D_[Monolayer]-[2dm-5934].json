@@ -43,7 +43,8 @@
       }
     ],
     "units": "crystal",
-    "atomic_properties": []
+    "constraints": [],
+    "labels": []
   },
   "external": {
     "id": "2dm-5934",
