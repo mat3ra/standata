@@ -93,22 +93,13 @@ class StandataConfig(BaseModel):
         Returns filenames that match the regular expression in catalog order.
 
         Use anchors such as ``band_gap\\.json$`` when an exact path/stem is required.
-        For user-friendly ranked search, use ``get_filenames_by_name``.
+        For user-friendly ranked search, use ``Standata.get_filenames_by_name``.
         """
         filenames = []
         for entity in self.entities:
             if re.search(regex, entity.filename):
                 filenames.append(entity.filename)
         return filenames
-
-    def get_filenames_by_name(self, name: str) -> List[str]:
-        """
-        Returns filenames ranked for a human name/substring query.
-
-        Separators and case are normalized.
-        """
-        filenames = [entity.filename for entity in self.entities]
-        return rank_filenames(name, filenames)
 
     # TODO: This is not used, but left in preparation for the future when the number of entities is large
     @property
@@ -197,20 +188,34 @@ class Standata:
         return list(cls.data.filesMapByName.dictionary.keys())
 
     @classmethod
+    def get_search_item(cls, filename: str) -> dict:
+        """
+        Returns what the name search reads for the entity in filename: its name and the filename, no formula.
+        """
+        return {"name": f"{cls.data.filesMapByName.dictionary[filename]['name']} {filename}", "formula": ""}
+
+    @classmethod
+    def get_filenames_by_name(cls, name: str) -> List[str]:
+        """
+        Returns filenames matching every word of the name, best match first (see ``rank_filenames``).
+        """
+        return rank_filenames(name, {filename: cls.get_search_item(filename) for filename in cls.get_names()})
+
+    @classmethod
     def get_by_name(cls, name: str) -> List[dict]:
         """
-        Returns entities by name regex.
+        Returns entities matching every word of the name, best first (see ``rank_filenames``); not a regex.
 
         Args:
             name: Name of the entity.
         """
-        matching_filenames = cls.data.standataConfig.get_filenames_by_name(name)
+        matching_filenames = cls.get_filenames_by_name(name)
         return cls.data.filesMapByName.get_objects_by_filenames(matching_filenames)
 
     @classmethod
     def get_by_name_first_match(cls, name: str) -> dict:
         """
-        Returns the first entity that matches the name regex.
+        Returns the best-matching entity for the name.
 
         Args:
             name: Name of the entity.
@@ -239,7 +244,7 @@ class Standata:
         """
         categories = cls.data.standataConfig.convert_tags_to_categories_list(*tags)
         category_matches = set(cls.data.standataConfig.get_filenames_by_categories(*categories))
-        name_matches = cls.data.standataConfig.get_filenames_by_name(name)
+        name_matches = cls.get_filenames_by_name(name)
         matching_filenames = [filename for filename in name_matches if filename in category_matches]
 
         if not matching_filenames:
@@ -272,7 +277,7 @@ class Standata:
 
     @classmethod
     def filter_by_name(cls, name: str) -> "Standata":
-        matching_filenames = cls.data.standataConfig.get_filenames_by_name(name)
+        matching_filenames = cls.get_filenames_by_name(name)
         filtered_data = cls._create_filtered_data(matching_filenames)
         return type(cls.__name__, (cls,), {"data": filtered_data})
 
