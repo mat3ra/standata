@@ -81,6 +81,10 @@ entities:
     categories:
       - deepmd
       - espresso
+  - filename: espresso/average_electrostatic_potential_find_block_averages.json
+    categories:
+      - espresso
+      - python
   - filename: espresso/average_electrostatic_potential_find_minima.json
     categories:
       - espresso
@@ -555,6 +559,17 @@ entities:
   - filename: python/python_script.json
     categories:
       - python
+  - filename: q3/dos.json
+    categories:
+      - density_of_states
+      - fermi_energy
+      - q3
+      - shell
+  - filename: q3/scf_nscf.json
+    categories:
+      - fermi_energy
+      - q3
+      - total_energy
   - filename: q3/total_energy.json
     categories:
       - default
