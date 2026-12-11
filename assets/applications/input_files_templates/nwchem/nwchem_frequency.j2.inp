@@ -1,5 +1,6 @@
  {% if input.RESTART %}restart{% else %}start{% endif %} nwchem
  title "Test"
+ memory total 1000 mb
  charge {{ input.CHARGE }}
 {%- if not input.RESTART %}
  geometry units angstrom noautosym
@@ -11,6 +12,7 @@
  end
  dft
  xc {{ input.FUNCTIONAL }}
+ grid nodisk
  mult {{ input.MULT }}
  end
  driver

@@ -4,7 +4,7 @@
     "subworkflows": [
         {
             "systemName": "nwchem-geometry-relaxation",
-            "_id": "7a234777-f928-5332-a347-775f207431a2",
+            "_id": "8e92862d-d93e-5fd8-8b9f-d9d9acf336c6",
             "name": "Geometry Relaxation",
             "application": {
                 "build": "GNU",
@@ -25,13 +25,13 @@
             ],
             "model": {
                 "type": "dft",
-                "subtype": "gga",
+                "subtype": "hybrid",
+                "functional": "b3lyp",
                 "method": {
                     "type": "localorbital",
                     "subtype": "pople",
                     "data": {}
-                },
-                "functional": "pbe"
+                }
             },
             "units": [
                 {
@@ -150,7 +150,7 @@
             "status": "idle",
             "statusTrack": [],
             "tags": [],
-            "_id": "7a234777-f928-5332-a347-775f207431a2",
+            "_id": "8e92862d-d93e-5fd8-8b9f-d9d9acf336c6",
             "flowchartId": "fb712b79-456d-5313-9786-3ad85d23fb9b",
             "schemaVersion": "2022.8.16",
             "isDefault": false

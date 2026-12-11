@@ -5,6 +5,10 @@ method:
   name: LocalOrbitalMethod
 model:
   name: DFTModel
+  config:
+    type: dft
+    subtype: hybrid
+    functional: b3lyp
 name: Total Energy
 units:
   - config:
