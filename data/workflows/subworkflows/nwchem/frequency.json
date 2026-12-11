@@ -1,5 +1,5 @@
 {
-    "_id": "97436597-653f-5c7e-8e97-bf13641243bf",
+    "_id": "c4559a1d-65f7-542f-ac40-e937180fa71d",
     "name": "Frequency",
     "application": {
         "name": "nwchem"
@@ -13,13 +13,13 @@
     ],
     "model": {
         "type": "dft",
-        "subtype": "gga",
+        "subtype": "hybrid",
+        "functional": "b3lyp",
         "method": {
             "type": "localorbital",
             "subtype": "pople",
             "data": {}
-        },
-        "functional": "pbe"
+        }
     },
     "units": [
         {
@@ -116,7 +116,7 @@
                     "template": {
                         "applicationName": "nwchem",
                         "applicationVersion": "*",
-                        "content": " {% if input.RESTART %}restart{% else %}start{% endif %} nwchem\n title \"Test\"\n charge {{ input.CHARGE }}\n{%- if not input.RESTART %}\n geometry units angstrom noautosym\n {{ input.ATOMIC_POSITIONS }}\n end\n{%- endif %}\n basis\n   * library {{ input.BASIS }}\n end\n dft\n xc {{ input.FUNCTIONAL }}\n mult {{ input.MULT }}\n end\n driver\n maxiter 256\n inhess 1\n print default\n end\n # Uncomment the following line to perform a geometry optimization before the frequency calculation\n # task dft optimize\n task dft freq\n",
+                        "content": " {% if input.RESTART %}restart{% else %}start{% endif %} nwchem\n title \"Test\"\n charge {{ input.CHARGE }}\n{%- if not input.RESTART %}\n geometry units angstrom noautosym\n {{ input.ATOMIC_POSITIONS }}\n end\n{%- endif %}\n basis\n   * library {{ input.BASIS }}\n end\n dft\n xc {{ input.FUNCTIONAL }}\n # keeps the XC grid in memory: on disk the frequency SCF aborts with \"grpwrite: insuff eafsize\"\n grid nodisk\n mult {{ input.MULT }}\n end\n driver\n maxiter 256\n inhess 1\n print default\n end\n # Uncomment the following line to perform a geometry optimization before the frequency calculation\n # task dft optimize\n task dft freq\n",
                         "contextProviders": [
                             {
                                 "name": "NWChemInputDataManager"

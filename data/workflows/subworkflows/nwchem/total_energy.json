@@ -1,5 +1,5 @@
 {
-    "_id": "9e7a15b7-0b7d-5a8e-be7f-b8fcacd5cc13",
+    "_id": "8a99ee47-8caa-59df-a2ce-dee9cf3e67fa",
     "name": "Total Energy",
     "application": {
         "name": "nwchem"
@@ -12,13 +12,13 @@
     ],
     "model": {
         "type": "dft",
-        "subtype": "gga",
+        "subtype": "hybrid",
+        "functional": "b3lyp",
         "method": {
             "type": "localorbital",
             "subtype": "pople",
             "data": {}
-        },
-        "functional": "pbe"
+        }
     },
     "units": [
         {

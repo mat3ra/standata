@@ -1,6 +1,6 @@
 {
     "systemName": "nwchem-geometry-relaxation",
-    "_id": "7a234777-f928-5332-a347-775f207431a2",
+    "_id": "8e92862d-d93e-5fd8-8b9f-d9d9acf336c6",
     "name": "Geometry Relaxation",
     "application": {
         "name": "nwchem"
@@ -12,13 +12,13 @@
     ],
     "model": {
         "type": "dft",
-        "subtype": "gga",
+        "subtype": "hybrid",
+        "functional": "b3lyp",
         "method": {
             "type": "localorbital",
             "subtype": "pople",
             "data": {}
-        },
-        "functional": "pbe"
+        }
     },
     "units": [
         {

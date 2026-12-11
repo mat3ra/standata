@@ -11,6 +11,8 @@
  end
  dft
  xc {{ input.FUNCTIONAL }}
+ # keeps the XC grid in memory: on disk the frequency SCF aborts with "grpwrite: insuff eafsize"
+ grid nodisk
  mult {{ input.MULT }}
  end
  driver
