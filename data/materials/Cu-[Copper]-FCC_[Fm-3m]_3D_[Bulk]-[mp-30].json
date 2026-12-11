@@ -2,7 +2,7 @@
   "name": "Cu, Copper, FCC (Fm-3m) 3D (Bulk), mp-30",
   "lattice": {
     "a": 2.560619,
-    "b": 2.56062,
+    "b": 2.560619,
     "c": 2.560619,
     "alpha": 60.0,
     "beta": 60.0,
@@ -31,8 +31,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-30",

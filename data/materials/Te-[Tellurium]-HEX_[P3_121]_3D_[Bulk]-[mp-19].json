@@ -1,7 +1,7 @@
 {
-  "name": "Te, Tellurium, RHL (P3_121) 3D (Bulk), mp-19",
+  "name": "Te, Tellurium, HEX (P3_121) 3D (Bulk), mp-19",
   "lattice": {
-    "a": 4.601352,
+    "a": 4.601353,
     "b": 4.601353,
     "c": 5.900062,
     "alpha": 89.9552,
@@ -11,7 +11,7 @@
       "length": "angstrom",
       "angle": "degree"
     },
-    "type": "RHL"
+    "type": "HEX"
   },
   "basis": {
     "elements": [
@@ -55,8 +55,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-19",

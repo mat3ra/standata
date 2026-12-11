@@ -1,5 +1,5 @@
 {
-  "name": "TiN, Titanium Nitride, FCC (Fm-3m) 3D (Bulk), mp-492",
+  "name": "TiN, Titanium Nitride, CUB (Fm-3m) 3D (Bulk), mp-492",
   "lattice": {
     "a": 4.241247,
     "b": 4.241247,
@@ -11,7 +11,7 @@
       "length": "angstrom",
       "angle": "degree"
     },
-    "type": "FCC"
+    "type": "CUB"
   },
   "basis": {
     "elements": [
@@ -115,8 +115,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-492",

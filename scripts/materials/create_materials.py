@@ -9,10 +9,6 @@ from mat3ra.made.tools.convert import (
     from_poscar_molecule,
     to_pymatgen,
 )
-from mat3ra.utils.mixins import RoundNumericValuesMixin
-
-LATTICE_LENGTH_PRECISION = 6
-LATTICE_ANGLE_PRECISION = 4
 
 # Paths configured in build-config.js: BUILD_CONFIG.materials.*
 MANIFEST_PATH = 'assets/materials/manifest.yml'  # BUILD_CONFIG.materials.assets.path + manifest
@@ -54,16 +50,7 @@ def convert_to_esse(poscar: str, is_non_periodic: bool = False) -> Dict:
     material_dict = from_poscar_molecule(poscar) if is_non_periodic else from_poscar(poscar)
     material = Material.create(material_dict)
     
-    # Round lattice values for human-readable JSON output
-    for key in ['a', 'b', 'c']:
-        material_dict['lattice'][key] = RoundNumericValuesMixin.round_array_or_number(
-            material_dict['lattice'][key], LATTICE_LENGTH_PRECISION
-        )
-    for key in ['alpha', 'beta', 'gamma']:
-        material_dict['lattice'][key] = RoundNumericValuesMixin.round_array_or_number(
-            material_dict['lattice'][key], LATTICE_ANGLE_PRECISION
-        )
-    del material_dict['lattice']['vectors']
+    material_dict['lattice'] = material.lattice.to_dict()
     
     # Add reduced formula (Made doesn't populate this by default)
     material_dict['formula'] = to_pymatgen(material).composition.reduced_formula

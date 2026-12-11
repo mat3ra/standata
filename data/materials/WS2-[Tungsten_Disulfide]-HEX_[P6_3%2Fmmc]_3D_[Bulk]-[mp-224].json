@@ -1,7 +1,7 @@
 {
   "name": "WS2, Tungsten Disulfide, HEX (P6_3/mmc) 3D (Bulk), mp-224",
   "lattice": {
-    "a": 3.190731,
+    "a": 3.19073,
     "b": 3.19073,
     "c": 14.2024,
     "alpha": 90.0,
@@ -91,8 +91,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-224",

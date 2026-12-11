@@ -2,7 +2,7 @@
   "name": "Zr, Zirconium, HEX (P6_3/mmc) 3D (Bulk), mp-131",
   "lattice": {
     "a": 3.239231,
-    "b": 3.239232,
+    "b": 3.239231,
     "c": 5.17222,
     "alpha": 90.0,
     "beta": 90.0,
@@ -43,8 +43,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-131",

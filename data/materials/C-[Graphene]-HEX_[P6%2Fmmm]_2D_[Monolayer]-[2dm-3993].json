@@ -2,7 +2,7 @@
   "name": "C, Graphene, HEX (P6/mmm) 2D (Monolayer), 2dm-3993",
   "lattice": {
     "a": 2.464955,
-    "b": 2.464956,
+    "b": 2.464955,
     "c": 19.996729,
     "alpha": 90.0,
     "beta": 90.0,
@@ -43,8 +43,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "2dm-3993",

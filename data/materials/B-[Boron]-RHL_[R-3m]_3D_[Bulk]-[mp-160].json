@@ -3,7 +3,7 @@
   "lattice": {
     "a": 5.042457,
     "b": 5.042457,
-    "c": 5.042458,
+    "c": 5.042457,
     "alpha": 58.1186,
     "beta": 58.1186,
     "gamma": 58.1186,
@@ -163,8 +163,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-160",

@@ -2,7 +2,7 @@
   "name": "V, Vanadium, BCC (Im-3m) 3D (Bulk), mp-146",
   "lattice": {
     "a": 2.582834,
-    "b": 2.582833,
+    "b": 2.582834,
     "c": 2.582834,
     "alpha": 109.4712,
     "beta": 109.4712,
@@ -31,8 +31,7 @@
       }
     ],
     "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "atomic_properties": []
   },
   "external": {
     "id": "mp-146",
