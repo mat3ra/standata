@@ -14,6 +14,7 @@ MATERIAL_SILICON_GERMANIUM = "SiGe-[Silicon-Germanium]-FCC_[F-43m]_3D_[Bulk]-[mp
 MATERIAL_SILICON = "Si-[Silicon]-FCC_[Fd-3m]_3D_[Bulk]-[mp-149].json"
 MATERIAL_TIN = "Sn-[Tin]-FCC_[Fd-3m]_3D_[Bulk]-[mp-117].json"
 MATERIAL_TIN_OXIDE = "SnO-[Tin_Oxide]-TET_[P4%2Fnmm]_3D_[Bulk]-[mp-2097].json"
+MATERIAL_TIN_DIOXIDE = "SnO2-[Tin_Dioxide]-TET_[P4_2%2Fmnm]_3D_[Bulk]-[mp-856].json"
 MATERIAL_PLATINUM = "Pt-[Platinum]-FCC_[Fm-3m]_3D_[Bulk]-[mp-126].json"
 MATERIAL_TITANIUM_NITRIDE = "TiN-[Titanium_Nitride]-FCC_[Fm-3m]_3D_[Bulk]-[mp-492].json"
 MATERIAL_HAFNIUM = "Hf-[Hafnium]-HEX_[P6_3%2Fmmc]_3D_[Bulk]-[mp-103].json"
@@ -60,6 +61,7 @@ def test_rank_filenames_ranks_the_intended_match_first(query, filenames, expecte
         ("Hafn", [MATERIAL_HAFNIUM], [MATERIAL_HAFNIUM]),
         ("titan", [MATERIAL_PLATINUM, MATERIAL_TITANIUM_NITRIDE], [MATERIAL_TITANIUM_NITRIDE]),
         ("ti", [MATERIAL_PLATINUM], []),
+        ("fcc", [MATERIAL_SILICA, MATERIAL_SILICON], [MATERIAL_SILICON]),
     ],
 )
 def test_rank_filenames_matches_whole_formulas_and_word_beginnings(query, filenames, expected):
@@ -70,13 +72,14 @@ def test_rank_filenames_matches_whole_formulas_and_word_beginnings(query, filena
     ("query", "expected"),
     [
         (QUERY_TITANIUM_NITRIDE, [MATERIAL_TITANIUM_NITRIDE]),
-        (QUERY_TIN, [MATERIAL_TIN, MATERIAL_TIN_OXIDE]),
-        ("tin", [MATERIAL_TIN, MATERIAL_TIN_OXIDE]),
+        (QUERY_TIN, [MATERIAL_TIN, MATERIAL_TIN_OXIDE, MATERIAL_TIN_DIOXIDE]),
+        ("tin", [MATERIAL_TIN, MATERIAL_TIN_OXIDE, MATERIAL_TIN_DIOXIDE, MATERIAL_TITANIUM_NITRIDE]),
         ("Sn", [MATERIAL_TIN]),
     ],
 )
 def test_rank_filenames_respects_letter_case_of_formulas(query, expected):
-    assert rank_filenames(query, [MATERIAL_TITANIUM_NITRIDE, MATERIAL_TIN_OXIDE, MATERIAL_TIN]) == expected
+    candidates = [MATERIAL_TITANIUM_NITRIDE, MATERIAL_TIN_DIOXIDE, MATERIAL_TIN_OXIDE, MATERIAL_TIN]
+    assert rank_filenames(query, candidates) == expected
 
 
 @pytest.mark.parametrize("query", ["HfO2 MCL", "MCL, HfO2", "HfO2.*MCL", "Hafnium.*MCL", "Hafnium IV Oxide, MCL"])

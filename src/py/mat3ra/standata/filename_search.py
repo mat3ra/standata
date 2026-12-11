@@ -7,6 +7,7 @@ from mat3ra.periodic_table import PERIODIC_TABLE
 
 WORD_PATTERN = re.compile(r"[^\W_]+")
 FORMULA_PATTERN = re.compile(rf"(?:(?:{'|'.join(PERIODIC_TABLE)})\d*)+")
+WHOLE_WORD, WORD_BEGINNING, FORMULA_WITHOUT_CAPITALS, NO_MATCH = range(4)
 
 
 def _split_into_words(text: str) -> List[str]:
@@ -21,41 +22,46 @@ def _is_formula(word: str) -> bool:
     return FORMULA_PATTERN.fullmatch(word) is not None
 
 
-def _words_match(query_word: str, name_word: str, whole: bool = False) -> bool:
+def _match_rank(query_word: str, name_word: str) -> int:
     """
-    Returns whether a query word matches a word of a name.
+    Returns how a query word matches a word of a name, best first.
 
-    A formula (element symbols with counts: "TiN", "Sn", "SiO2") matches only the same formula, letter
-    case included, so "tin" never matches "TiN". Other words match other words regardless of case, as a
-    whole word or, unless ``whole``, as its beginning ("titan" matches "Titanium", "ti" never "Platinum").
+    A formula (element symbols with counts: "TiN", "Sn", "SiO2") typed with capitals matches only the same
+    formula, letter case included. Other words match regardless of case: the whole word first, then its
+    beginning ("titan" matches "Titanium", "ti" never "Platinum"), then a formula typed without capitals
+    ("tin" matches "Tin" before "TiN", "fcc" matches "FCC").
     """
     if _is_formula(query_word) or _is_formula(name_word):
-        return query_word == name_word
-    if whole:
-        return query_word.casefold() == name_word.casefold()
-    return name_word.casefold().startswith(query_word.casefold())
+        if query_word == name_word:
+            return WHOLE_WORD
+        if query_word.islower() and query_word == name_word.casefold():
+            return FORMULA_WITHOUT_CAPITALS
+        return NO_MATCH
+    if query_word.casefold() == name_word.casefold():
+        return WHOLE_WORD
+    if name_word.casefold().startswith(query_word.casefold()):
+        return WORD_BEGINNING
+    return NO_MATCH
 
 
-def _match_sort_key(query_words: List[str], filename: str) -> Optional[Tuple[bool, int, int, str]]:
+def _match_sort_key(query_words: List[str], filename: str) -> Optional[Tuple[int, int, int, str]]:
     """
     Returns a sort key ranking ``filename`` against the query words, or ``None`` unless every query
     word matches a word of the filename, its directory and extension included.
 
-    Names matching every query word as a whole word rank before names matched by a word's beginning.
-    Then names with fewer words beyond the query, so an exact name wins ("band_gap" before
-    "band_gap_dos_hse"). Then shorter names, then filenames alphabetically, giving a deterministic order.
+    Names rank by their weakest query word match (see ``_match_rank``). Then names with fewer words beyond
+    the query, so an exact name wins ("band_gap" before "band_gap_dos_hse"). Then shorter names, then
+    filenames alphabetically, giving a deterministic order.
     """
     filename_words = _split_into_words(unquote(filename))
-    if not all(any(_words_match(query_word, word) for word in filename_words) for query_word in query_words):
+    weakest_rank = max(min(_match_rank(query_word, word) for word in filename_words) for query_word in query_words)
+    if weakest_rank == NO_MATCH:
         return None
-    has_prefix_match = not all(
-        any(_words_match(query_word, word, whole=True) for word in filename_words) for query_word in query_words
-    )
     name = unquote(Path(filename).stem)
     unmatched_word_count = sum(
-        not any(_words_match(query_word, word) for query_word in query_words) for word in _split_into_words(name)
+        min(_match_rank(query_word, word) for query_word in query_words) == NO_MATCH for word in _split_into_words(name)
     )
-    return has_prefix_match, unmatched_word_count, len(name), filename
+    return weakest_rank, unmatched_word_count, len(name), filename
 
 
 def rank_filenames(query: str, filenames: List[str]) -> List[str]:
@@ -63,7 +69,7 @@ def rank_filenames(query: str, filenames: List[str]) -> List[str]:
     Returns the filenames matching ``query``, best match first.
 
     A filename matches when every word of the query matches one of its words, in any order (see
-    ``_words_match``). A formula matches only itself ("O2" does not find "SiO2", "Ge" does not find "SiGe"),
+    ``_match_rank``). A formula matches only itself ("O2" does not find "SiO2", "Ge" does not find "SiGe"),
     and punctuation only separates words, so "HfO2 MCL", "MCL, HfO2" and "HfO2.*MCL" are the same query.
     Encoded characters in filenames are decoded first, so "P2_1/c" finds "P2_1%2Fc".
 
