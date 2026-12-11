@@ -6,8 +6,9 @@ from urllib.parse import unquote
 from mat3ra.periodic_table import PERIODIC_TABLE
 
 WORD_PATTERN = re.compile(r"[^\W_]+")
-FORMULA_PATTERN = re.compile(rf"(?:(?:{'|'.join(PERIODIC_TABLE)})\d*)+")
-WHOLE_WORD, WORD_BEGINNING, FORMULA_WITHOUT_CAPITALS, NO_MATCH = range(4)
+ELEMENT_PATTERN = re.compile("|".join(sorted(PERIODIC_TABLE, key=len, reverse=True)))
+FORMULA_PATTERN = re.compile(rf"(?:(?:{ELEMENT_PATTERN.pattern})\d*)+")
+WHOLE_WORD, WORD_BEGINNING, FORMULA_CONTAINING_ELEMENTS, FORMULA_WITHOUT_CAPITALS, NO_MATCH = range(5)
 
 
 def _split_into_words(text: str) -> List[str]:
@@ -26,14 +27,19 @@ def _match_rank(query_word: str, name_word: str) -> int:
     """
     Returns how a query word matches a word of a name, best first.
 
-    A formula (element symbols with counts: "TiN", "Sn", "SiO2") typed with capitals matches only the same
-    formula, letter case included. Other words match regardless of case: the whole word first, then its
-    beginning ("titan" matches "Titanium", "ti" never "Platinum"), then a formula typed without capitals
-    ("tin" matches "Tin" before "TiN", "fcc" matches "FCC").
+    A formula (element symbols with counts: "TiN", "Sn", "SiO2") typed with capitals matches the same
+    formula, letter case included, then formulas with all of its elements ("Si" matches "SiO2" after "Si").
+    Other words match regardless of case: the whole word first, then its beginning ("titan" matches
+    "Titanium", "ti" never "Platinum"), then last a formula typed without capitals ("tin" matches "Tin"
+    before "TiN", "fcc" matches "FCC").
     """
-    if _is_formula(query_word) or _is_formula(name_word):
+    if _is_formula(query_word) and _is_formula(name_word):
         if query_word == name_word:
             return WHOLE_WORD
+        if set(ELEMENT_PATTERN.findall(query_word)) <= set(ELEMENT_PATTERN.findall(name_word)):
+            return FORMULA_CONTAINING_ELEMENTS
+        return NO_MATCH
+    if _is_formula(query_word) or _is_formula(name_word):
         if query_word.islower() and query_word == name_word.casefold():
             return FORMULA_WITHOUT_CAPITALS
         return NO_MATCH
@@ -69,8 +75,8 @@ def rank_filenames(query: str, filenames: List[str]) -> List[str]:
     Returns the filenames matching ``query``, best match first.
 
     A filename matches when every word of the query matches one of its words, in any order (see
-    ``_match_rank``). A formula matches only itself ("O2" does not find "SiO2", "Ge" does not find "SiGe"),
-    and punctuation only separates words, so "HfO2 MCL", "MCL, HfO2" and "HfO2.*MCL" are the same query.
+    ``_match_rank``). A formula finds itself before formulas with its elements ("Ge" before "SiGe"), and
+    punctuation only separates words, so "HfO2 MCL", "MCL, HfO2" and "HfO2.*MCL" are the same query.
     Encoded characters in filenames are decoded first, so "P2_1/c" finds "P2_1%2Fc".
 
     A file extension is a word like any other: "band_gap.json" and "band_gap" find the same files in the
