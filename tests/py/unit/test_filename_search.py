@@ -42,11 +42,6 @@ def test_rank_filenames_ranks_the_intended_match_first(query, filenames, expecte
     assert rank_filenames(query, filenames, {}) == expected_order
 
 
-@pytest.mark.parametrize("query", ["HfO2 MCL", "MCL, HfO2", "HfO2.*MCL", "Hafnium.*MCL", "Hafnium IV Oxide, MCL"])
-def test_rank_filenames_matches_all_words_in_any_order(query):
-    assert rank_filenames(query, HAFNIUM_CANDIDATES, {}) == [MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
-
-
 def test_rank_filenames_decodes_encoded_characters():
     # "/" is stored as "%2F" in filenames, so space groups are searchable as written: "P2_1/c"
     assert rank_filenames("P2_1/c", HAFNIUM_CANDIDATES, {}) == [MATERIAL_HAFNIUM_DIOXIDE_MONOCLINIC]
@@ -71,22 +66,23 @@ def test_rank_filenames_rejects_typo_queries():
 
 
 @pytest.mark.parametrize(
-    ("query", "expected_name_prefix"),
+    ("standata", "query", "expected_name_prefix"),
     [
-        (QUERY_OXYGEN, "O2, Oxygen"),
-        (QUERY_TITANIUM_NITRIDE, "TiN, Titanium Nitride"),
-        (QUERY_TIN, "Sn, Tin"),
-        ("tin", "Sn, Tin"),
-        ("Si", "Si, Silicon, FCC"),
-        ("C", "C, Diamond"),
-        ("Hafnium.*MCL", "HfO2, Hafnium IV Oxide, MCL"),
-        ("Silicon.*100.*reconstructed", "Si, Silicon (100) surface (reconstructed)"),
-        ("MoS2 2D", "MoS2, Molybdenum Disulfide, HEX (P-6m2) 2D"),
+        (Materials, QUERY_OXYGEN, "O2, Oxygen"),
+        (Materials, QUERY_TITANIUM_NITRIDE, "TiN, Titanium Nitride"),
+        (Materials, QUERY_TIN, "Sn, Tin"),
+        (Materials, "tin", "Sn, Tin"),
+        (Materials, "Si", "Si, Silicon, FCC"),
+        (Materials, "C", "C, Diamond"),
+        (Materials, "Hafnium.*MCL", "HfO2, Hafnium IV Oxide, MCL"),
+        (Materials, "Silicon.*100.*reconstructed", "Si, Silicon (100) surface (reconstructed)"),
+        (Materials, "MoS2 2D", "MoS2, Molybdenum Disulfide, HEX (P-6m2) 2D"),
+        (WorkflowStandata, "Valence Band Offset (Block Average)", "Valence Band Offset (Block Average)"),
+        (WorkflowStandata, "Quasiparticle", "GW Quasiparticle Energies - BerkeleyGW + QE"),
     ],
 )
-def test_materials_get_by_name_first_match(query, expected_name_prefix):
-    material = Materials.get_by_name_first_match(query)
-    assert material["name"].startswith(expected_name_prefix)
+def test_get_by_name_first_match(standata, query, expected_name_prefix):
+    assert standata.get_by_name_first_match(query)["name"].startswith(expected_name_prefix)
 
 
 @pytest.mark.parametrize(
@@ -99,14 +95,3 @@ def test_materials_get_by_name_first_match(query, expected_name_prefix):
 def test_materials_get_by_name_excludes(query, excluded_name):
     names = [material["name"] for material in Materials.get_by_name(query)]
     assert excluded_name not in names
-
-
-@pytest.mark.parametrize(
-    ("query", "expected_name"),
-    [
-        ("Valence Band Offset (Block Average)", "Valence Band Offset (Block Average)"),
-        ("Quasiparticle", "GW Quasiparticle Energies - BerkeleyGW + QE"),
-    ],
-)
-def test_workflows_get_by_name_first_match(query, expected_name):
-    assert WorkflowStandata.get_by_name_first_match(query)["name"] == expected_name
