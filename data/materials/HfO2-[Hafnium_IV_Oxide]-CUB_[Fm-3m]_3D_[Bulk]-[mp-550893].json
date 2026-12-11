@@ -1,9 +1,9 @@
 {
-  "name": "TiN, Titanium Nitride, FCC (Fm-3m) 3D (Bulk), mp-492",
+  "name": "HfO2, Hafnium IV Oxide, CUB (Fm-3m) 3D (Bulk), mp-550893",
   "lattice": {
-    "a": 4.241247,
-    "b": 4.241247,
-    "c": 4.241247,
+    "a": 5.032159,
+    "b": 5.032159,
+    "c": 5.032159,
     "alpha": 90.0,
     "beta": 90.0,
     "gamma": 90.0,
@@ -11,41 +11,57 @@
       "length": "angstrom",
       "angle": "degree"
     },
-    "type": "FCC"
+    "type": "CUB"
   },
   "basis": {
     "elements": [
       {
         "id": 0,
-        "value": "Ti"
+        "value": "Hf"
       },
       {
         "id": 1,
-        "value": "Ti"
+        "value": "Hf"
       },
       {
         "id": 2,
-        "value": "Ti"
+        "value": "Hf"
       },
       {
         "id": 3,
-        "value": "Ti"
+        "value": "Hf"
       },
       {
         "id": 4,
-        "value": "N"
+        "value": "O"
       },
       {
         "id": 5,
-        "value": "N"
+        "value": "O"
       },
       {
         "id": 6,
-        "value": "N"
+        "value": "O"
       },
       {
         "id": 7,
-        "value": "N"
+        "value": "O"
+      },
+      {
+        "id": 8,
+        "value": "O"
+      },
+      {
+        "id": 9,
+        "value": "O"
+      },
+      {
+        "id": 10,
+        "value": "O"
+      },
+      {
+        "id": 11,
+        "value": "O"
       }
     ],
     "coordinates": [
@@ -84,33 +100,65 @@
       {
         "id": 4,
         "value": [
-          0.0,
-          0.5,
-          0.0
+          0.25,
+          0.25,
+          0.75
         ]
       },
       {
         "id": 5,
         "value": [
-          0.0,
-          0.0,
-          0.5
+          0.25,
+          0.75,
+          0.75
         ]
       },
       {
         "id": 6,
         "value": [
-          0.5,
-          0.5,
-          0.5
+          0.25,
+          0.75,
+          0.25
         ]
       },
       {
         "id": 7,
         "value": [
-          0.5,
-          0.0,
-          0.0
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "id": 8,
+        "value": [
+          0.75,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "id": 9,
+        "value": [
+          0.75,
+          0.75,
+          0.25
+        ]
+      },
+      {
+        "id": 10,
+        "value": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "id": 11,
+        "value": [
+          0.75,
+          0.25,
+          0.75
         ]
       }
     ],
@@ -118,10 +166,10 @@
     "atomic_properties": []
   },
   "external": {
-    "id": "mp-492",
+    "id": "mp-550893",
     "source": "MaterialsProject",
-    "doi": null,
-    "url": "https://next-gen.materialsproject.org/materials/mp-492",
+    "doi": "10.17188/1267443",
+    "url": "https://next-gen.materialsproject.org/materials/mp-550893",
     "origin": true
   },
   "isNonPeriodic": false

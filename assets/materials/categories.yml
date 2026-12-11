@@ -238,7 +238,7 @@ entities:
       - non-magnetic
       - nitride
       - ceramic
-  - filename: TiN-[Titanium_Nitride]-FCC_[Fm-3m]_3D_[Bulk]-[mp-492].json
+  - filename: TiN-[Titanium_Nitride]-CUB_[Fm-3m]_3D_[Bulk]-[mp-492].json
     categories:
       - 3D
       - bulk
@@ -252,7 +252,7 @@ entities:
       - bulk
       - insulator
       - non-magnetic
-  - filename: Pt-[Platinum]-FCC_[Fm-3m]_3D_[Bulk]-[mp-126].json
+  - filename: Pt-[Platinum]-CUB_[Fm-3m]_3D_[Bulk]-[mp-126].json
     categories:
       - 3D
       - bulk
@@ -313,7 +313,7 @@ entities:
       - insulator
       - non-magnetic
       - oxide
-  - filename: HfO2-[Hafnium_IV_Oxide]-FCC_[Fm-3m]_3D_[Bulk]-[mp-550893].json
+  - filename: HfO2-[Hafnium_IV_Oxide]-CUB_[Fm-3m]_3D_[Bulk]-[mp-550893].json
     categories:
       - 3D
       - bulk
@@ -417,7 +417,7 @@ entities:
       - metal
       - non-magnetic
       - metals & alloys
-  - filename: N2-[Nitrogen]-FCC_[P2_13]_3D_[Bulk]-[mp-154].json
+  - filename: N2-[Nitrogen]-CUB_[P2_13]_3D_[Bulk]-[mp-154].json
     categories:
       - 3D
       - bulk
@@ -469,7 +469,7 @@ entities:
       - metal
       - non-magnetic
       - metals & alloys
-  - filename: Te-[Tellurium]-RHL_[P3_121]_3D_[Bulk]-[mp-19].json
+  - filename: Te-[Tellurium]-HEX_[P3_121]_3D_[Bulk]-[mp-19].json
     categories:
       - 3D
       - bulk
