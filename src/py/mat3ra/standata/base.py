@@ -103,7 +103,7 @@ class StandataConfig(BaseModel):
 
     def get_filenames_by_name(self, name: str) -> List[str]:
         """
-        Returns filenames containing every word of the name as a whole word, best match first.
+        Returns filenames matching every word of the name, best match first.
 
         See ``rank_filenames`` for the matching and ranking rules.
         """
