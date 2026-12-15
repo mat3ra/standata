@@ -3,7 +3,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ag",
-      "hash": "99129ff10a4247235ca5e485d398d135",
+      "hash": "6efb3fe9a042916d98100170a843b995",
       "filename": "ag_pbe_dojo-oncv_0.4.upf",
       "path": "ag/gga/pbe/dojo-oncv/0.4/nc-fr/ag_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -73,7 +73,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Al",
-      "hash": "5347f149382e7732c9bd417a7385791c",
+      "hash": "4974d48a734c9d7d1eb6780a1419d19d",
       "filename": "al_pbe_dojo-oncv_0.4.upf",
       "path": "al/gga/pbe/dojo-oncv/0.4/nc-fr/al_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -122,7 +122,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ar",
-      "hash": "a3a93481c449c1abdcdd63392020cef6",
+      "hash": "ec1c412fe97526a8a49473797d4479ae",
       "filename": "ar_pbe_dojo-oncv_0.4.upf",
       "path": "ar/gga/pbe/dojo-oncv/0.4/nc-fr/ar_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -171,7 +171,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "As",
-      "hash": "79a75bd3863c85c52f250af2336651f4",
+      "hash": "ed4a5761676be3a8e0ac50fb21aff680",
       "filename": "as_pbe_dojo-oncv_0.4.upf",
       "path": "as/gga/pbe/dojo-oncv/0.4/nc-fr/as_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -255,7 +255,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Au",
-      "hash": "7beaf1d67f37422626c722bc3a1fac57",
+      "hash": "0f4c7ff4841ea3d6668dbbe9cc620d4d",
       "filename": "au_pbe_dojo-oncv_0.4.upf",
       "path": "au/gga/pbe/dojo-oncv/0.4/nc-fr/au_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -325,7 +325,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "B",
-      "hash": "ce916a3094bf472ddc16051dab197f72",
+      "hash": "8d3529416d991d290d09c9d3752026a1",
       "filename": "b_pbe_dojo-oncv_0.4.upf",
       "path": "b/gga/pbe/dojo-oncv/0.4/nc-fr/b_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -374,7 +374,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ba",
-      "hash": "b908462f4a3016b1d7097c4e38cda519",
+      "hash": "ff8590dcc3c38e82ea7836f0e0b456a2",
       "filename": "ba_pbe_dojo-oncv_0.4.upf",
       "path": "ba/gga/pbe/dojo-oncv/0.4/nc-fr/ba_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -430,7 +430,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Be",
-      "hash": "d0a197263a7fe468876de98d26899ca9",
+      "hash": "6186e60bc21338bacfa422b01fe849b0",
       "filename": "be_pbe_dojo-oncv_0.4.upf",
       "path": "be/gga/pbe/dojo-oncv/0.4/nc-fr/be_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -472,7 +472,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Bi",
-      "hash": "9c789b21a2c8467c8d95861e4265973f",
+      "hash": "b58db6b17bb11f29c4ad96d3c792cac6",
       "filename": "bi_pbe_dojo-oncv_0.4.upf",
       "path": "bi/gga/pbe/dojo-oncv/0.4/nc-fr/bi_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -556,7 +556,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Br",
-      "hash": "9a0157d713d2765e79371ab062c53f5c",
+      "hash": "a64c8e2c7da5d32b13e4d3c95c352a26",
       "filename": "br_pbe_dojo-oncv_0.4.upf",
       "path": "br/gga/pbe/dojo-oncv/0.4/nc-fr/br_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -619,7 +619,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "C",
-      "hash": "d5c9bd2400f3884fedbf096652015fb6",
+      "hash": "d80ec9912146af6c4c1760317d1f95e9",
       "filename": "c_pbe_dojo-oncv_0.4.upf",
       "path": "c/gga/pbe/dojo-oncv/0.4/nc-fr/c_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -668,7 +668,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ca",
-      "hash": "4868545d948a209cb88d71d5557c2e0e",
+      "hash": "dc487c86beea18d9c6a1517259e81704",
       "filename": "ca_pbe_dojo-oncv_0.4.upf",
       "path": "ca/gga/pbe/dojo-oncv/0.4/nc-fr/ca_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -724,7 +724,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cd",
-      "hash": "e501195776f0d3bd8b931bb69be00e7f",
+      "hash": "e9e8f1095fc0b6ce8271b8344c780fa6",
       "filename": "cd_pbe_dojo-oncv_0.4.upf",
       "path": "cd/gga/pbe/dojo-oncv/0.4/nc-fr/cd_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -794,7 +794,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cl",
-      "hash": "88c0002c44b637f7bc850c763376414c",
+      "hash": "b1ddb435c2952724bdf458cc656d2c80",
       "filename": "cl_pbe_dojo-oncv_0.4.upf",
       "path": "cl/gga/pbe/dojo-oncv/0.4/nc-fr/cl_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -843,7 +843,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Co",
-      "hash": "3a1827240fb9a5e744f5e5c5571fded1",
+      "hash": "5025e55def73e686899be73cabb26c16",
       "filename": "co_pbe_dojo-oncv_0.4.upf",
       "path": "co/gga/pbe/dojo-oncv/0.4/nc-fr/co_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -913,7 +913,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cr",
-      "hash": "5aeb514348a5a9fdaf9362b629a1e5b1",
+      "hash": "43a3b10b2b45002aa017ead99d15dbe1",
       "filename": "cr_pbe_dojo-oncv_0.4.upf",
       "path": "cr/gga/pbe/dojo-oncv/0.4/nc-fr/cr_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -983,7 +983,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cs",
-      "hash": "03508273df02c90700b6c2781efbf1e8",
+      "hash": "0949d7fbeea01e664226101e754fa92a",
       "filename": "cs_pbe_dojo-oncv_0.4.upf",
       "path": "cs/gga/pbe/dojo-oncv/0.4/nc-fr/cs_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1039,7 +1039,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cu",
-      "hash": "ff2b78b6ede323fe31dcef5713249c6f",
+      "hash": "9a21896b61199c41c3004318ad70860f",
       "filename": "cu_pbe_dojo-oncv_0.4.upf",
       "path": "cu/gga/pbe/dojo-oncv/0.4/nc-fr/cu_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1109,7 +1109,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "F",
-      "hash": "29ba7d6ec5855dd81bba6b5acb90d258",
+      "hash": "abe63f1f76c40dc8c91ba0a2d7d66777",
       "filename": "f_pbe_dojo-oncv_0.4.upf",
       "path": "f/gga/pbe/dojo-oncv/0.4/nc-fr/f_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1158,7 +1158,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Fe",
-      "hash": "19fa9b27cb3ab1b3e1e4e3e8f951d98f",
+      "hash": "9850259346a3d33ad8bb8e9de6f9dcf8",
       "filename": "fe_pbe_dojo-oncv_0.4.upf",
       "path": "fe/gga/pbe/dojo-oncv/0.4/nc-fr/fe_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1228,7 +1228,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ga",
-      "hash": "3a348f6de93104d5243cf2a6454e381c",
+      "hash": "b6232aa50aac28bcdf812f4096321d42",
       "filename": "ga_pbe_dojo-oncv_0.4.upf",
       "path": "ga/gga/pbe/dojo-oncv/0.4/nc-fr/ga_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1312,7 +1312,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ge",
-      "hash": "194e949785b0c65b12302d9f4fee0566",
+      "hash": "d5fce95af0e5476801c28d54c6a38fe7",
       "filename": "ge_pbe_dojo-oncv_0.4.upf",
       "path": "ge/gga/pbe/dojo-oncv/0.4/nc-fr/ge_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1396,7 +1396,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "H",
-      "hash": "9f2abfbf092d9cc3c58a2078e110c3ff",
+      "hash": "95156ffc763ef7c24633d2a3a64354af",
       "filename": "h_pbe_dojo-oncv_0.4.upf",
       "path": "h/gga/pbe/dojo-oncv/0.4/nc-fr/h_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1431,7 +1431,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "He",
-      "hash": "bc8b1d0818ec7ca302a57b40ece09280",
+      "hash": "9272141eebead17f5d158a4ad954fadb",
       "filename": "he_pbe_dojo-oncv_0.4.upf",
       "path": "he/gga/pbe/dojo-oncv/0.4/nc-fr/he_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1466,7 +1466,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Hf",
-      "hash": "7ce8e8bfcdc0ea1938cc76ec724f666b",
+      "hash": "35cc3a14db7fa49b0c27e7c0a9d69364",
       "filename": "hf_pbe_dojo-oncv_0.4.upf",
       "path": "hf/gga/pbe/dojo-oncv/0.4/nc-fr/hf_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1550,7 +1550,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Hg",
-      "hash": "3a793d16e9748b7523c5e57d54de7b7e",
+      "hash": "0b5d1d182e06f4f67c1e76c017282c5a",
       "filename": "hg_pbe_dojo-oncv_0.4.upf",
       "path": "hg/gga/pbe/dojo-oncv/0.4/nc-fr/hg_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1620,7 +1620,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "I",
-      "hash": "ae7f56d4a4cb302f1a2f83c4683e1c3d",
+      "hash": "534a5733d683250d7f23fb8cdba3a1eb",
       "filename": "i_pbe_dojo-oncv_0.4.upf",
       "path": "i/gga/pbe/dojo-oncv/0.4/nc-fr/i_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1683,7 +1683,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "In",
-      "hash": "e4f6cee66cc87fe449313054d8eef1a0",
+      "hash": "60b58d5dcaed5744798fd907564d11ec",
       "filename": "in_pbe_dojo-oncv_0.4.upf",
       "path": "in/gga/pbe/dojo-oncv/0.4/nc-fr/in_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1767,7 +1767,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ir",
-      "hash": "223b50918383aad4d11f97ffb6eef407",
+      "hash": "850b2ad7e2193da95aa23560e3073a97",
       "filename": "ir_pbe_dojo-oncv_0.4.upf",
       "path": "ir/gga/pbe/dojo-oncv/0.4/nc-fr/ir_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1837,7 +1837,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "K",
-      "hash": "239d7d20b77658eec238b48fa352ca9e",
+      "hash": "138c3bccb5218ec3316beae0c1f1e8fa",
       "filename": "k_pbe_dojo-oncv_0.4.upf",
       "path": "k/gga/pbe/dojo-oncv/0.4/nc-fr/k_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1893,7 +1893,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Kr",
-      "hash": "78f8c2e4015ed81026d773789665bb73",
+      "hash": "6d211bd84e170dbe44fcb9e23c857e21",
       "filename": "kr_pbe_dojo-oncv_0.4.upf",
       "path": "kr/gga/pbe/dojo-oncv/0.4/nc-fr/kr_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -1942,7 +1942,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "La",
-      "hash": "74985dea962fffb8c227cbffe6fc672b",
+      "hash": "c36bb9ed3b4a3b71a5eb5de960d8e536",
       "filename": "la_pbe_dojo-oncv_0.4.upf",
       "path": "la/gga/pbe/dojo-oncv/0.4/nc-fr/la_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2012,7 +2012,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Li",
-      "hash": "364c1db7432c63d449937689a5becee4",
+      "hash": "328686ff68a8714a7f06ee21071e2554",
       "filename": "li_pbe_dojo-oncv_0.4.upf",
       "path": "li/gga/pbe/dojo-oncv/0.4/nc-fr/li_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2054,7 +2054,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Lu",
-      "hash": "10680af205204923d61203b2a4d4ace5",
+      "hash": "cc3848bf2cd36afa043c2c195b54d269",
       "filename": "lu_pbe_dojo-oncv_0.4.upf",
       "path": "lu/gga/pbe/dojo-oncv/0.4/nc-fr/lu_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2138,7 +2138,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mg",
-      "hash": "66b8ea346bb2d40492d1233db6b8fe81",
+      "hash": "750ff570619d62cb51988197239ea73b",
       "filename": "mg_pbe_dojo-oncv_0.4.upf",
       "path": "mg/gga/pbe/dojo-oncv/0.4/nc-fr/mg_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2194,7 +2194,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mn",
-      "hash": "fb5971f949cc3ac3ac58572d27761766",
+      "hash": "231c72cfd7142acf0135bcd0b31d751d",
       "filename": "mn_pbe_dojo-oncv_0.4.upf",
       "path": "mn/gga/pbe/dojo-oncv/0.4/nc-fr/mn_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2264,7 +2264,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mo",
-      "hash": "f326dee9f03979c19c2c1348e318bd2d",
+      "hash": "4e1c3579de4f68baf863f15f5be96aa1",
       "filename": "mo_pbe_dojo-oncv_0.4.upf",
       "path": "mo/gga/pbe/dojo-oncv/0.4/nc-fr/mo_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2334,7 +2334,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "N",
-      "hash": "e5be2ad5ddb489363feb17e6089e7a8d",
+      "hash": "ff7f9f91e4136e6855b4906c31c1cc72",
       "filename": "n_pbe_dojo-oncv_0.4.upf",
       "path": "n/gga/pbe/dojo-oncv/0.4/nc-fr/n_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2383,7 +2383,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Na",
-      "hash": "c9b21bd927ffdade89a86940f8d95b7a",
+      "hash": "5cc9e3e9635f0b9e0056521f6116a380",
       "filename": "na_pbe_dojo-oncv_0.4.upf",
       "path": "na/gga/pbe/dojo-oncv/0.4/nc-fr/na_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2439,7 +2439,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Nb",
-      "hash": "28d1d82b086bba997518253006ff4a96",
+      "hash": "c762db8da245f77f81a67bd8eb2832ec",
       "filename": "nb_pbe_dojo-oncv_0.4.upf",
       "path": "nb/gga/pbe/dojo-oncv/0.4/nc-fr/nb_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2509,7 +2509,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ne",
-      "hash": "b3476968ce364e9eb8e641ce55c2ae19",
+      "hash": "55e35fa80b0fc016ad1cf45f322fd537",
       "filename": "ne_pbe_dojo-oncv_0.4.upf",
       "path": "ne/gga/pbe/dojo-oncv/0.4/nc-fr/ne_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2558,7 +2558,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ni",
-      "hash": "19ce2d96c1662c68c95e0ad38740ebac",
+      "hash": "0cdbbb0eb0761807232cd02a06f33ccf",
       "filename": "ni_pbe_dojo-oncv_0.4.upf",
       "path": "ni/gga/pbe/dojo-oncv/0.4/nc-fr/ni_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2628,7 +2628,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "O",
-      "hash": "9405dcee22d62d951b25bf55dca77ceb",
+      "hash": "fe98bca61575eac10524cf82b2cdd71b",
       "filename": "o_pbe_dojo-oncv_0.4.upf",
       "path": "o/gga/pbe/dojo-oncv/0.4/nc-fr/o_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2677,7 +2677,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Os",
-      "hash": "6f924f9f6a94084b8945880d4d592712",
+      "hash": "b5c40bb6643eb5d69e8181192c70fae9",
       "filename": "os_pbe_dojo-oncv_0.4.upf",
       "path": "os/gga/pbe/dojo-oncv/0.4/nc-fr/os_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2747,7 +2747,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "P",
-      "hash": "ea908e8e7888a601250642edddc5e96e",
+      "hash": "04c1173e06a58ef69d00f9ee2aabe133",
       "filename": "p_pbe_dojo-oncv_0.4.upf",
       "path": "p/gga/pbe/dojo-oncv/0.4/nc-fr/p_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2796,7 +2796,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pb",
-      "hash": "166851007483e93336d4c173943f2b71",
+      "hash": "43c3bd64df52d5c61520f58709d8fee3",
       "filename": "pb_pbe_dojo-oncv_0.4.upf",
       "path": "pb/gga/pbe/dojo-oncv/0.4/nc-fr/pb_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2880,7 +2880,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pd",
-      "hash": "83b8ae7b8bd9c3a952480ce8691e49a0",
+      "hash": "be3bbc102036a849029d587ce4b31d2e",
       "filename": "pd_pbe_dojo-oncv_0.4.upf",
       "path": "pd/gga/pbe/dojo-oncv/0.4/nc-fr/pd_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -2943,7 +2943,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Po",
-      "hash": "da9c0f78bb67defd345157ba6fbeb90a",
+      "hash": "17331521f4b6267042273799bfd35e4c",
       "filename": "po_pbe_dojo-oncv_0.4.upf",
       "path": "po/gga/pbe/dojo-oncv/0.4/nc-fr/po_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3027,7 +3027,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pt",
-      "hash": "2561f1fc74040c0ec76550cfaf096898",
+      "hash": "38b37cc9fce0bd1ebfe8ed3e237ab632",
       "filename": "pt_pbe_dojo-oncv_0.4.upf",
       "path": "pt/gga/pbe/dojo-oncv/0.4/nc-fr/pt_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3097,7 +3097,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rb",
-      "hash": "2e3c300f470ce164f73d1c36b693f223",
+      "hash": "1f418f1ed72b6579f8407a2dc217539d",
       "filename": "rb_pbe_dojo-oncv_0.4.upf",
       "path": "rb/gga/pbe/dojo-oncv/0.4/nc-fr/rb_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3153,7 +3153,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Re",
-      "hash": "9d3edc1ef6f560b16a3d110e2a073604",
+      "hash": "b5f6a4eed0c71b9177890aff2d2363a2",
       "filename": "re_pbe_dojo-oncv_0.4.upf",
       "path": "re/gga/pbe/dojo-oncv/0.4/nc-fr/re_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3223,7 +3223,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rh",
-      "hash": "5fc63ff4f28c623d302996b2e656d18c",
+      "hash": "241d26aaf374bcfaabd851d12f133a4e",
       "filename": "rh_pbe_dojo-oncv_0.4.upf",
       "path": "rh/gga/pbe/dojo-oncv/0.4/nc-fr/rh_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3293,7 +3293,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rn",
-      "hash": "55942e4988fd22c5c934b183de15b19a",
+      "hash": "5b92fb1c94902cd74f9fa44376ed130a",
       "filename": "rn_pbe_dojo-oncv_0.4.upf",
       "path": "rn/gga/pbe/dojo-oncv/0.4/nc-fr/rn_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3356,7 +3356,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ru",
-      "hash": "74ca58c375dca0ec8980473f70a2917d",
+      "hash": "90ff6e8e149ee22343b569aff5daab8f",
       "filename": "ru_pbe_dojo-oncv_0.4.upf",
       "path": "ru/gga/pbe/dojo-oncv/0.4/nc-fr/ru_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3426,7 +3426,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "S",
-      "hash": "b69115f3dba127a1782fb257c2ae93ca",
+      "hash": "a7319d53700e7dada26ada44d0048388",
       "filename": "s_pbe_dojo-oncv_0.4.upf",
       "path": "s/gga/pbe/dojo-oncv/0.4/nc-fr/s_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3475,7 +3475,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sb",
-      "hash": "09a78ffd390f87841e3969580de48bf9",
+      "hash": "1ad943e00646579cfd623705c3dd851f",
       "filename": "sb_pbe_dojo-oncv_0.4.upf",
       "path": "sb/gga/pbe/dojo-oncv/0.4/nc-fr/sb_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3559,7 +3559,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sc",
-      "hash": "05897125947cac8c3eebb809ff1576f5",
+      "hash": "f613200ef442e369aae3332e14fc0a4a",
       "filename": "sc_pbe_dojo-oncv_0.4.upf",
       "path": "sc/gga/pbe/dojo-oncv/0.4/nc-fr/sc_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3629,7 +3629,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Se",
-      "hash": "8223b90f5b6a3c4d359f2a124dc58795",
+      "hash": "30d7d3b12b976f1c73f509d990a3a504",
       "filename": "se_pbe_dojo-oncv_0.4.upf",
       "path": "se/gga/pbe/dojo-oncv/0.4/nc-fr/se_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3713,7 +3713,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Si",
-      "hash": "b4a145fee65b3fc2284326f8e7054bc1",
+      "hash": "d8e8ea3dd55db7858206a05f373c9c65",
       "filename": "si_pbe_dojo-oncv_0.4.upf",
       "path": "si/gga/pbe/dojo-oncv/0.4/nc-fr/si_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3762,7 +3762,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sn",
-      "hash": "8f6f98ecbb1272bd6bb99b40a08e45c9",
+      "hash": "b5eb311ec384e3b4c306deec45692d80",
       "filename": "sn_pbe_dojo-oncv_0.4.upf",
       "path": "sn/gga/pbe/dojo-oncv/0.4/nc-fr/sn_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3846,7 +3846,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sr",
-      "hash": "13938d562aad84024b81c6b66fe51fdf",
+      "hash": "142d6a58a11c32a195124742dfa6094d",
       "filename": "sr_pbe_dojo-oncv_0.4.upf",
       "path": "sr/gga/pbe/dojo-oncv/0.4/nc-fr/sr_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3902,7 +3902,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ta",
-      "hash": "9e7bbc6d89d42068e66e0c1a47bf29b5",
+      "hash": "c482cf07069a7dbc5d65eb5765480a7c",
       "filename": "ta_pbe_dojo-oncv_0.4.upf",
       "path": "ta/gga/pbe/dojo-oncv/0.4/nc-fr/ta_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -3986,7 +3986,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tc",
-      "hash": "51d84edfdb22be9363b43aeba70d22a3",
+      "hash": "a68e1ec66280a56f246b117cfc93479e",
       "filename": "tc_pbe_dojo-oncv_0.4.upf",
       "path": "tc/gga/pbe/dojo-oncv/0.4/nc-fr/tc_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4056,7 +4056,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Te",
-      "hash": "6c9fd22de3b85aa6df83867b2abee316",
+      "hash": "030eb7a0ff10695d19ad0551ece3bcac",
       "filename": "te_pbe_dojo-oncv_0.4.upf",
       "path": "te/gga/pbe/dojo-oncv/0.4/nc-fr/te_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4140,7 +4140,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ti",
-      "hash": "13ddf61d5954ae042c50b6b25e1642f3",
+      "hash": "4a66ab2547244c2167df87966c0752a5",
       "filename": "ti_pbe_dojo-oncv_0.4.upf",
       "path": "ti/gga/pbe/dojo-oncv/0.4/nc-fr/ti_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4210,7 +4210,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tl",
-      "hash": "81c91a0948fc479b6497eec02f0530d2",
+      "hash": "57913b6bc416af860636c2c4e6f79caf",
       "filename": "tl_pbe_dojo-oncv_0.4.upf",
       "path": "tl/gga/pbe/dojo-oncv/0.4/nc-fr/tl_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4294,7 +4294,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "V",
-      "hash": "59aa65f99ecad2a63ca99daaf9ace7ce",
+      "hash": "f3eaf2f8b12999b28b8a4e139b19fe14",
       "filename": "v_pbe_dojo-oncv_0.4.upf",
       "path": "v/gga/pbe/dojo-oncv/0.4/nc-fr/v_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4364,7 +4364,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "W",
-      "hash": "6e88be97c5a30447326389389d4aefdf",
+      "hash": "75b1d432d85d028982bb81b068264ebf",
       "filename": "w_pbe_dojo-oncv_0.4.upf",
       "path": "w/gga/pbe/dojo-oncv/0.4/nc-fr/w_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4434,7 +4434,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Xe",
-      "hash": "c367789b16b65dae31f9850a7d4d4f3d",
+      "hash": "5bb07fb442a461471c178c2fcbb91b1b",
       "filename": "xe_pbe_dojo-oncv_0.4.upf",
       "path": "xe/gga/pbe/dojo-oncv/0.4/nc-fr/xe_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4483,7 +4483,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Y",
-      "hash": "48cae7b3c4e12eca959c6e53c6687cf8",
+      "hash": "1c07ae898b396ab0948291dc189e371c",
       "filename": "y_pbe_dojo-oncv_0.4.upf",
       "path": "y/gga/pbe/dojo-oncv/0.4/nc-fr/y_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4553,7 +4553,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Zn",
-      "hash": "a379c8dc3b26172f94a04c61fa429005",
+      "hash": "506e7667e9e4d2294b6195faf3386e92",
       "filename": "zn_pbe_dojo-oncv_0.4.upf",
       "path": "zn/gga/pbe/dojo-oncv/0.4/nc-fr/zn_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [
@@ -4623,7 +4623,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Zr",
-      "hash": "99451e1b98e1dc1fb4932e380fd16b7e",
+      "hash": "56dce08add83a74c8134698ad5f23cbc",
       "filename": "zr_pbe_dojo-oncv_0.4.upf",
       "path": "zr/gga/pbe/dojo-oncv/0.4/nc-fr/zr_pbe_dojo-oncv_0.4.upf",
       "valenceConfiguration": [

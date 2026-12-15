@@ -3,7 +3,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ag",
-      "hash": "a6be7502038987a117c6f5e02532fd18",
+      "hash": "9d23c1cc14612a91a02bad9896596c66",
       "filename": "ag_pbe_dojo-jth_1.1.upf",
       "path": "ag/gga/pbe/dojo-jth/1.1/paw/ag_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -30,7 +30,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Al",
-      "hash": "0465f66e64733079e00b6c8f983cecc5",
+      "hash": "fd3ab6bbf4b2322b308692f0f9c61a66",
       "filename": "al_pbe_dojo-jth_1.1.upf",
       "path": "al/gga/pbe/dojo-jth/1.1/paw/al_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -72,7 +72,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ar",
-      "hash": "1b28b82a4d01c1453d08a85a0088d0f6",
+      "hash": "71e537ad3ce968ee35607da1c00d0bf1",
       "filename": "ar_pbe_dojo-jth_1.1.upf",
       "path": "ar/gga/pbe/dojo-jth/1.1/paw/ar_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -114,7 +114,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "As",
-      "hash": "433b49b4236d64488f41910cd8cafe78",
+      "hash": "2a1d197c4eb65045fc6fd5cf1ea03193",
       "filename": "as_pbe_dojo-jth_1.1.upf",
       "path": "as/gga/pbe/dojo-jth/1.1/paw/as_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -156,7 +156,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "At",
-      "hash": "3370c5f19103e165809e23d1385e78ca",
+      "hash": "0a61b2996e95e7c7058331225f1adcba",
       "filename": "at_pbe_dojo-jth_1.1.upf",
       "path": "at/gga/pbe/dojo-jth/1.1/paw/at_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -198,7 +198,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Au",
-      "hash": "491b4a537cb8af1b3e03a3ddf7339469",
+      "hash": "31dac1512f88907b0532f58dff9463b7",
       "filename": "au_pbe_dojo-jth_1.1.upf",
       "path": "au/gga/pbe/dojo-jth/1.1/paw/au_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -225,7 +225,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "B",
-      "hash": "147f42f1d392547cb8a8d8ba6c612dcc",
+      "hash": "fd2b89335242e8c3d7e869c098272012",
       "filename": "b_pbe_dojo-jth_1.1.upf",
       "path": "b/gga/pbe/dojo-jth/1.1/paw/b_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -267,7 +267,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ba",
-      "hash": "8e2669eb54947761bdc20c730b59eea1",
+      "hash": "60c741802ae9fa469f79b8d3227b9f5e",
       "filename": "ba_pbe_dojo-jth_1.1.upf",
       "path": "ba/gga/pbe/dojo-jth/1.1/paw/ba_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -294,7 +294,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Be",
-      "hash": "4f85671e14525e639cbcfaa366282120",
+      "hash": "9857bc92d0d0e730cd624bb4c7a60946",
       "filename": "be_pbe_dojo-jth_1.1.upf",
       "path": "be/gga/pbe/dojo-jth/1.1/paw/be_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -321,7 +321,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Bi",
-      "hash": "7316ec98d0b145f89b7efeae2c0fa26e",
+      "hash": "4097467aac943eed88de7669e161a990",
       "filename": "bi_pbe_dojo-jth_1.1.upf",
       "path": "bi/gga/pbe/dojo-jth/1.1/paw/bi_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -363,7 +363,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Br",
-      "hash": "1e7386ddbf9da269437d0da87ba7e72b",
+      "hash": "73163be612cd7838693c7e51084096a2",
       "filename": "br_pbe_dojo-jth_1.1.upf",
       "path": "br/gga/pbe/dojo-jth/1.1/paw/br_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -405,7 +405,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "C",
-      "hash": "581f8a52c8fd2a4509ea10f7be9dc652",
+      "hash": "97f42ffd943b0217b1b3b9cef70c8633",
       "filename": "c_pbe_dojo-jth_1.1.upf",
       "path": "c/gga/pbe/dojo-jth/1.1/paw/c_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -447,7 +447,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ca",
-      "hash": "6d00da80e8d4b1f451a9b7575821fc42",
+      "hash": "e615b066594495e833d5242dea308772",
       "filename": "ca_pbe_dojo-jth_1.1.upf",
       "path": "ca/gga/pbe/dojo-jth/1.1/paw/ca_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -474,7 +474,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cd",
-      "hash": "765dcb5f74d0e9103a39853158f94460",
+      "hash": "5ee58d39058ddf3f3f9acb8be5a486cb",
       "filename": "cd_pbe_dojo-jth_1.1.upf",
       "path": "cd/gga/pbe/dojo-jth/1.1/paw/cd_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -501,7 +501,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ce",
-      "hash": "476dda42cab52c0c7279b379c5bf4c1b",
+      "hash": "aa8aab02a2816ab8e9c6406606f1beae",
       "filename": "ce_pbe_dojo-jth_1.1.upf",
       "path": "ce/gga/pbe/dojo-jth/1.1/paw/ce_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -564,7 +564,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cl",
-      "hash": "9d4a99bfcf2f6d79fff838a96103aec1",
+      "hash": "8dcccf57eb156e38e6d633e61693da79",
       "filename": "cl_pbe_dojo-jth_1.1.upf",
       "path": "cl/gga/pbe/dojo-jth/1.1/paw/cl_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -606,7 +606,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Co",
-      "hash": "300f018ce35a46a5b9002e81b1087bba",
+      "hash": "cffb08d4b44ba41e9ff514946b1efa61",
       "filename": "co_pbe_dojo-jth_1.1.upf",
       "path": "co/gga/pbe/dojo-jth/1.1/paw/co_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -662,7 +662,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cr",
-      "hash": "2f7111cbf806c61302f4ea70c1a02987",
+      "hash": "e217d978c0c4e13e38e76b81c96a0b9b",
       "filename": "cr_pbe_dojo-jth_1.1.upf",
       "path": "cr/gga/pbe/dojo-jth/1.1/paw/cr_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -718,7 +718,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cs",
-      "hash": "07f8b646debb8bb2165561f1a470d856",
+      "hash": "541f6363487545700a1f267f58e7ad21",
       "filename": "cs_pbe_dojo-jth_1.1.upf",
       "path": "cs/gga/pbe/dojo-jth/1.1/paw/cs_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -745,7 +745,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cu",
-      "hash": "0a40eeddff8ab73ab9be1b174c91fc04",
+      "hash": "69e544ce53ba1f79758756dbb2f8fbdd",
       "filename": "cu_pbe_dojo-jth_1.1.upf",
       "path": "cu/gga/pbe/dojo-jth/1.1/paw/cu_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -801,7 +801,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Dy",
-      "hash": "6b484c3947d40a5d021f3db15e67462c",
+      "hash": "cbde68c8a3039fcf97e4dff84e02f6f2",
       "filename": "dy_pbe_dojo-jth_1.1.upf",
       "path": "dy/gga/pbe/dojo-jth/1.1/paw/dy_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -864,7 +864,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Er",
-      "hash": "f986d65072c4e340de91860f4b77541a",
+      "hash": "d19a596ab727453bdf771a6c37fbff42",
       "filename": "er_pbe_dojo-jth_1.1.upf",
       "path": "er/gga/pbe/dojo-jth/1.1/paw/er_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -927,7 +927,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Eu",
-      "hash": "73a18a19531e73a9d40251699ca05d7f",
+      "hash": "c8d451a583af3d5b28994216bfca2838",
       "filename": "eu_pbe_dojo-jth_1.1.upf",
       "path": "eu/gga/pbe/dojo-jth/1.1/paw/eu_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -990,7 +990,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "F",
-      "hash": "d2c83c0e9f42f53487f9f505e0e6c5cc",
+      "hash": "0151f44508c03bd885fb065bddda3838",
       "filename": "f_pbe_dojo-jth_1.1.upf",
       "path": "f/gga/pbe/dojo-jth/1.1/paw/f_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1032,7 +1032,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Fe",
-      "hash": "67b2416391887dd9b61a483e654b930e",
+      "hash": "1f7f7432d2cc5ad0186cca41aea10f94",
       "filename": "fe_pbe_dojo-jth_1.1.upf",
       "path": "fe/gga/pbe/dojo-jth/1.1/paw/fe_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1088,7 +1088,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ga",
-      "hash": "2a0ce01c19d62a2960e011f6ee55a9d1",
+      "hash": "af6db983f026cb9dd985cd4b244cce6a",
       "filename": "ga_pbe_dojo-jth_1.1.upf",
       "path": "ga/gga/pbe/dojo-jth/1.1/paw/ga_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1137,7 +1137,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Gd",
-      "hash": "91aa2a46c7e8b98d97fd33a973cd0167",
+      "hash": "e88164cdda2d15e3db01ad0fe3598cb1",
       "filename": "gd_pbe_dojo-jth_1.1.upf",
       "path": "gd/gga/pbe/dojo-jth/1.1/paw/gd_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1200,7 +1200,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ge",
-      "hash": "965440a3866c1d464a1d97767ff52f6b",
+      "hash": "bc942003d8738c7411b81ec735f00140",
       "filename": "ge_pbe_dojo-jth_1.1.upf",
       "path": "ge/gga/pbe/dojo-jth/1.1/paw/ge_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1249,7 +1249,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "H",
-      "hash": "dd47cfd76f08f31bfff53b775a76e195",
+      "hash": "2dd2e27f7df074376d63d54a4f870ada",
       "filename": "h_pbe_dojo-jth_1.1.upf",
       "path": "h/gga/pbe/dojo-jth/1.1/paw/h_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1284,7 +1284,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "He",
-      "hash": "ffb31b678a873efeea9d418d7253c00f",
+      "hash": "9ec21e8e0c1e0977b27b763c9332148f",
       "filename": "he_pbe_dojo-jth_1.1.upf",
       "path": "he/gga/pbe/dojo-jth/1.1/paw/he_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1319,7 +1319,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Hf",
-      "hash": "23c359db9e6dbaae4c2b8f0042545d2d",
+      "hash": "e6200b5b077eb921b3533ee68d254996",
       "filename": "hf_pbe_dojo-jth_1.1.upf",
       "path": "hf/gga/pbe/dojo-jth/1.1/paw/hf_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -1346,7 +1346,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Hg",
-      "hash": "6def89a9acf3dbf79f8448d55c7246b6",
+      "hash": "60461a640db6e25bc199b26961804e7f",
       "filename": "hg_pbe_dojo-jth_1.1.upf",
       "path": "hg/gga/pbe/dojo-jth/1.1/paw/hg_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -1373,7 +1373,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ho",
-      "hash": "6c1b46b0d38a98669df95fdd390cced0",
+      "hash": "dfeafcca939bb2f5a1f7e79833de0ad7",
       "filename": "ho_pbe_dojo-jth_1.1.upf",
       "path": "ho/gga/pbe/dojo-jth/1.1/paw/ho_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1436,7 +1436,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "I",
-      "hash": "fbc616197da3191496b1c10b28de67bd",
+      "hash": "b0fade673cf192739b0b9090c606ba56",
       "filename": "i_pbe_dojo-jth_1.1.upf",
       "path": "i/gga/pbe/dojo-jth/1.1/paw/i_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1478,7 +1478,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "In",
-      "hash": "ea8176bc7ff2d5e6c6c7a1e82ab8a419",
+      "hash": "6e4e75440a860a534d71f5e3908e01d6",
       "filename": "in_pbe_dojo-jth_1.1.upf",
       "path": "in/gga/pbe/dojo-jth/1.1/paw/in_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1520,7 +1520,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ir",
-      "hash": "a3e5db883161b9c44cacf152af0bc5dc",
+      "hash": "d993327196cfd275e406ea89c4b5a5c0",
       "filename": "ir_pbe_dojo-jth_1.1.upf",
       "path": "ir/gga/pbe/dojo-jth/1.1/paw/ir_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1569,7 +1569,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "K",
-      "hash": "c6562ac95ea2a1b98121ba983c9aa13b",
+      "hash": "9356cfae17991a8ac93a0af773ad5d28",
       "filename": "k_pbe_dojo-jth_1.1.upf",
       "path": "k/gga/pbe/dojo-jth/1.1/paw/k_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -1596,7 +1596,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Kr",
-      "hash": "68cdfe4520c0b98fa66bc8417d86c211",
+      "hash": "be2404d055116ac72f2bccdfeefb65f4",
       "filename": "kr_pbe_dojo-jth_1.1.upf",
       "path": "kr/gga/pbe/dojo-jth/1.1/paw/kr_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1638,7 +1638,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "La",
-      "hash": "8dca694799637be6126fc827603cff16",
+      "hash": "bbc5cfd484834a0f7bbf5d985325581e",
       "filename": "la_pbe_dojo-jth_1.1.upf",
       "path": "la/gga/pbe/dojo-jth/1.1/paw/la_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1701,7 +1701,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Li",
-      "hash": "b71b38bb1bc8dbec63faa2dc96bf3f1e",
+      "hash": "f1e13875f37e13937a26522e4ee75da4",
       "filename": "li_pbe_dojo-jth_1.1.upf",
       "path": "li/gga/pbe/dojo-jth/1.1/paw/li_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -1728,7 +1728,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Lu",
-      "hash": "8e08699556f041007296ba7255063bd3",
+      "hash": "40689289f46d6da5262b9ea5b8d34b1c",
       "filename": "lu_pbe_dojo-jth_1.1.upf",
       "path": "lu/gga/pbe/dojo-jth/1.1/paw/lu_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1791,7 +1791,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mg",
-      "hash": "cb060a06765be64a21d51d1d37c5fc7d",
+      "hash": "b7493be81a397dde43b8879baada7ff0",
       "filename": "mg_pbe_dojo-jth_1.1.upf",
       "path": "mg/gga/pbe/dojo-jth/1.1/paw/mg_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -1818,7 +1818,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mn",
-      "hash": "e4c10d98747b5912c63b91b02afe6fd9",
+      "hash": "bcfef01cf424566a1b1981f62ff5df5c",
       "filename": "mn_pbe_dojo-jth_1.1.upf",
       "path": "mn/gga/pbe/dojo-jth/1.1/paw/mn_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1874,7 +1874,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mo",
-      "hash": "7655557ceaa2bb566da5630d1faf8559",
+      "hash": "5a8523a03e3c79c7098e135eb0befaea",
       "filename": "mo_pbe_dojo-jth_1.1.upf",
       "path": "mo/gga/pbe/dojo-jth/1.1/paw/mo_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1930,7 +1930,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "N",
-      "hash": "8e56984150f08dec4bde8d989c093748",
+      "hash": "b336d065345539ae3c2b59d9f72ffd01",
       "filename": "n_pbe_dojo-jth_1.1.upf",
       "path": "n/gga/pbe/dojo-jth/1.1/paw/n_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -1972,7 +1972,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Na",
-      "hash": "d5d0488248398987e91b34f34545f00e",
+      "hash": "b8e483bdca8edababda73ba53cc0c4c9",
       "filename": "na_pbe_dojo-jth_1.1.upf",
       "path": "na/gga/pbe/dojo-jth/1.1/paw/na_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -1999,7 +1999,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Nb",
-      "hash": "e2ce857604a8ba2835171a30df35331e",
+      "hash": "96c7acd938d757c291647c891e8abe73",
       "filename": "nb_pbe_dojo-jth_1.1.upf",
       "path": "nb/gga/pbe/dojo-jth/1.1/paw/nb_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -2026,7 +2026,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Nd",
-      "hash": "b23ccad38a5674035c3d2cb207c09d81",
+      "hash": "6673fa4cbfdfa4fd3cb4856f0fb30548",
       "filename": "nd_pbe_dojo-jth_1.1.upf",
       "path": "nd/gga/pbe/dojo-jth/1.1/paw/nd_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2089,7 +2089,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ne",
-      "hash": "e90dbac0d6d384a9e307c4a5681316c3",
+      "hash": "918514bcc4af8cf923847a9be90f0d64",
       "filename": "ne_pbe_dojo-jth_1.1.upf",
       "path": "ne/gga/pbe/dojo-jth/1.1/paw/ne_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2131,7 +2131,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ni",
-      "hash": "c8388628dd699937e12198484b92f162",
+      "hash": "85a2a5d9d38f4289a1cc30d5adb66a03",
       "filename": "ni_pbe_dojo-jth_1.1.upf",
       "path": "ni/gga/pbe/dojo-jth/1.1/paw/ni_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2187,7 +2187,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "O",
-      "hash": "fc7ba7301d4436ee678ed4ebf4e0f064",
+      "hash": "45fbb1c0d1f8837f1e386a2947d3aa26",
       "filename": "o_pbe_dojo-jth_1.1.upf",
       "path": "o/gga/pbe/dojo-jth/1.1/paw/o_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2229,7 +2229,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Os",
-      "hash": "a0b95402cfee3ab9850b2ccdde668932",
+      "hash": "772610a3bc554ed2f9477ec1783cc476",
       "filename": "os_pbe_dojo-jth_1.1.upf",
       "path": "os/gga/pbe/dojo-jth/1.1/paw/os_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2271,7 +2271,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "P",
-      "hash": "04ef151f6f0736907814ecf04360d8b6",
+      "hash": "b0ca119f0cc59c175f032736ea568d0b",
       "filename": "p_pbe_dojo-jth_1.1.upf",
       "path": "p/gga/pbe/dojo-jth/1.1/paw/p_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2313,7 +2313,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pb",
-      "hash": "0b5a6eb4eb7e45c81de1893a2b790f92",
+      "hash": "bdcb60bd1a11cfae3409fa18b9c90de4",
       "filename": "pb_pbe_dojo-jth_1.1.upf",
       "path": "pb/gga/pbe/dojo-jth/1.1/paw/pb_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2355,7 +2355,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pd",
-      "hash": "fae56f57ef2e029ec572111d35f0692a",
+      "hash": "f0320054712349b7981f88774ed62860",
       "filename": "pd_pbe_dojo-jth_1.1.upf",
       "path": "pd/gga/pbe/dojo-jth/1.1/paw/pd_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2411,7 +2411,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pm",
-      "hash": "9c3bd64cb1ae54595b38be277c49f611",
+      "hash": "27065a29bd2d48965b5e1580c96eaf6e",
       "filename": "pm_pbe_dojo-jth_1.1.upf",
       "path": "pm/gga/pbe/dojo-jth/1.1/paw/pm_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2474,7 +2474,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Po",
-      "hash": "405461ab739a5f1c9759091accf5f7b8",
+      "hash": "3c8fb3ced26fc98387cea3c3271a73e5",
       "filename": "po_pbe_dojo-jth_1.1.upf",
       "path": "po/gga/pbe/dojo-jth/1.1/paw/po_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2516,7 +2516,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pr",
-      "hash": "7722c6c94e1bab565305f1c18347bde3",
+      "hash": "0175919524892e53508ee3a63c53b085",
       "filename": "pr_pbe_dojo-jth_1.1.upf",
       "path": "pr/gga/pbe/dojo-jth/1.1/paw/pr_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2579,7 +2579,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pt",
-      "hash": "f2ad3983351b3a7eddb6698a916b0dc1",
+      "hash": "cce5409cb482a169546223003e04044f",
       "filename": "pt_pbe_dojo-jth_1.1.upf",
       "path": "pt/gga/pbe/dojo-jth/1.1/paw/pt_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -2606,7 +2606,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rb",
-      "hash": "28e4372c8776c1547abc39ae1a701b25",
+      "hash": "1b338caecaa3dd197afae3940a7403d8",
       "filename": "rb_pbe_dojo-jth_1.1.upf",
       "path": "rb/gga/pbe/dojo-jth/1.1/paw/rb_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2655,7 +2655,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Re",
-      "hash": "2cda79d1dbccc6015c5506b82e48ed8e",
+      "hash": "698ff88819503378c888ae997962cb56",
       "filename": "re_pbe_dojo-jth_1.1.upf",
       "path": "re/gga/pbe/dojo-jth/1.1/paw/re_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -2682,7 +2682,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rh",
-      "hash": "5c34448c04a19964aeb6ca3922e72a11",
+      "hash": "9e47207338f434152a777db4df306c6c",
       "filename": "rh_pbe_dojo-jth_1.1.upf",
       "path": "rh/gga/pbe/dojo-jth/1.1/paw/rh_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2738,7 +2738,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rn",
-      "hash": "3a0fe42b5ddd6048ce11df30bd0db417",
+      "hash": "1882612c1f3a408605b919772610e242",
       "filename": "rn_pbe_dojo-jth_1.1.upf",
       "path": "rn/gga/pbe/dojo-jth/1.1/paw/rn_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2780,7 +2780,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ru",
-      "hash": "91acd4b54c66d0b7b9d09243dea76771",
+      "hash": "db5ab819957527d938a39728f8ca5b9e",
       "filename": "ru_pbe_dojo-jth_1.1.upf",
       "path": "ru/gga/pbe/dojo-jth/1.1/paw/ru_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2836,7 +2836,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "S",
-      "hash": "e84f7cd3defcafba72e61a35d62f281a",
+      "hash": "a2440f81722b2c0d41bee2727fb6ea6f",
       "filename": "s_pbe_dojo-jth_1.1.upf",
       "path": "s/gga/pbe/dojo-jth/1.1/paw/s_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2878,7 +2878,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sb",
-      "hash": "267dbbf26cf4e7b985b7c95186267ac2",
+      "hash": "8ebe14952b9b2d85f7c7b1de4c798f77",
       "filename": "sb_pbe_dojo-jth_1.1.upf",
       "path": "sb/gga/pbe/dojo-jth/1.1/paw/sb_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2920,7 +2920,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sc",
-      "hash": "3d5137442b3d4928264586e5dfaf3f71",
+      "hash": "feb61732b28ffcf447a61ca871efc4d4",
       "filename": "sc_pbe_dojo-jth_1.1.upf",
       "path": "sc/gga/pbe/dojo-jth/1.1/paw/sc_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -2976,7 +2976,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Se",
-      "hash": "91470b33cbcce99013d82d66dea994ed",
+      "hash": "4fdd49239d2fddac6aa84665393c54f9",
       "filename": "se_pbe_dojo-jth_1.1.upf",
       "path": "se/gga/pbe/dojo-jth/1.1/paw/se_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3018,7 +3018,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Si",
-      "hash": "8621b1e56e721feb9ba48381024e82ba",
+      "hash": "67a6ba77574eb28334e223ea967e4229",
       "filename": "si_pbe_dojo-jth_1.1.upf",
       "path": "si/gga/pbe/dojo-jth/1.1/paw/si_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3060,7 +3060,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sm",
-      "hash": "85401f92a36fc251c3ec7d1e02c565b0",
+      "hash": "8bdcba1ad08cab9a7ba6d88a443ad8ba",
       "filename": "sm_pbe_dojo-jth_1.1.upf",
       "path": "sm/gga/pbe/dojo-jth/1.1/paw/sm_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3123,7 +3123,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sn",
-      "hash": "d892beadce1061f574a01bfa8d896640",
+      "hash": "20b17319c47c6b6b52b8967ba09d8a18",
       "filename": "sn_pbe_dojo-jth_1.1.upf",
       "path": "sn/gga/pbe/dojo-jth/1.1/paw/sn_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3165,7 +3165,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sr",
-      "hash": "3467bb9f0b4e01d8c7b07fa0d0962024",
+      "hash": "d103219086136db8ed340d7e9579575a",
       "filename": "sr_pbe_dojo-jth_1.1.upf",
       "path": "sr/gga/pbe/dojo-jth/1.1/paw/sr_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3221,7 +3221,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ta",
-      "hash": "711a1fe6da042b3e7809bf85e9056181",
+      "hash": "d865b2c2c09566b116f2b8decb2c153d",
       "filename": "ta_pbe_dojo-jth_1.1.upf",
       "path": "ta/gga/pbe/dojo-jth/1.1/paw/ta_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -3248,7 +3248,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tb",
-      "hash": "ea0792b9f40f74cb25a570eefa17a122",
+      "hash": "afda12a4e64b5c283010edb99157f7c0",
       "filename": "tb_pbe_dojo-jth_1.1.upf",
       "path": "tb/gga/pbe/dojo-jth/1.1/paw/tb_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3311,7 +3311,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tc",
-      "hash": "115c816f9efd44172974c76a68bddba0",
+      "hash": "a122917be61bf76e4b6379f8f99fd3e0",
       "filename": "tc_pbe_dojo-jth_1.1.upf",
       "path": "tc/gga/pbe/dojo-jth/1.1/paw/tc_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3367,7 +3367,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Te",
-      "hash": "55d50bdcfee3648b64d709aaf04c5de2",
+      "hash": "8d958f193a7511a138982c2e72838810",
       "filename": "te_pbe_dojo-jth_1.1.upf",
       "path": "te/gga/pbe/dojo-jth/1.1/paw/te_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3409,7 +3409,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ti",
-      "hash": "7715a110fe090934347b701de2fd4285",
+      "hash": "9a12dc26207423b82849fe32b3eba2bc",
       "filename": "ti_pbe_dojo-jth_1.1.upf",
       "path": "ti/gga/pbe/dojo-jth/1.1/paw/ti_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3465,7 +3465,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tl",
-      "hash": "635e713fb206f9ac68aa564cb4d72231",
+      "hash": "5777317f2e1ae3731c0fb7d491826e49",
       "filename": "tl_pbe_dojo-jth_1.1.upf",
       "path": "tl/gga/pbe/dojo-jth/1.1/paw/tl_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3514,7 +3514,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tm",
-      "hash": "d5c62c7720dd440ad8d76f19a3013cda",
+      "hash": "2323ca833c15fbba476a2732a009d79b",
       "filename": "tm_pbe_dojo-jth_1.1.upf",
       "path": "tm/gga/pbe/dojo-jth/1.1/paw/tm_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3577,7 +3577,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "V",
-      "hash": "6ed878a9a7672dcc359724671bfb8522",
+      "hash": "7f2f11533c26bed1e4abef38184b9f47",
       "filename": "v_pbe_dojo-jth_1.1.upf",
       "path": "v/gga/pbe/dojo-jth/1.1/paw/v_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3633,7 +3633,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "W",
-      "hash": "2be0d39480e408fd684e6612f0267e30",
+      "hash": "2f0817bb2a154e9fa665197b6acc7465",
       "filename": "w_pbe_dojo-jth_1.1.upf",
       "path": "w/gga/pbe/dojo-jth/1.1/paw/w_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -3660,7 +3660,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Xe",
-      "hash": "40a59e315a71f43bc14316eb66ec8971",
+      "hash": "3c8f7c313686dac61f116c256de75a1f",
       "filename": "xe_pbe_dojo-jth_1.1.upf",
       "path": "xe/gga/pbe/dojo-jth/1.1/paw/xe_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3702,7 +3702,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Y",
-      "hash": "e867a194cb679d5713164edfee6bc5d3",
+      "hash": "25c6d8fa414ad7aff7a661c294ae2d07",
       "filename": "y_pbe_dojo-jth_1.1.upf",
       "path": "y/gga/pbe/dojo-jth/1.1/paw/y_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
@@ -3729,7 +3729,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Yb",
-      "hash": "d911e2b87afbdf84d69b808ddcc0400d",
+      "hash": "32cdd7e10a6f52e2a7384d545e51bc5c",
       "filename": "yb_pbe_dojo-jth_1.1.upf",
       "path": "yb/gga/pbe/dojo-jth/1.1/paw/yb_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3792,7 +3792,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Zn",
-      "hash": "8ff5677032f374014d5c23291002ab02",
+      "hash": "8f0e38d30a10b36336e9648fcb4680eb",
       "filename": "zn_pbe_dojo-jth_1.1.upf",
       "path": "zn/gga/pbe/dojo-jth/1.1/paw/zn_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [
@@ -3834,7 +3834,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Zr",
-      "hash": "8b6a09017f71baadb970bef3830ff22b",
+      "hash": "10be9e9715c592225794718718b87d8f",
       "filename": "zr_pbe_dojo-jth_1.1.upf",
       "path": "zr/gga/pbe/dojo-jth/1.1/paw/zr_pbe_dojo-jth_1.1.upf",
       "valenceConfiguration": [],
