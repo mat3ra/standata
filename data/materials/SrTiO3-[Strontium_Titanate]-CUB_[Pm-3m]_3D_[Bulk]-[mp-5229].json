@@ -78,8 +78,7 @@
         ]
       }
     ],
-    "units": "crystal",
-    "atomic_properties": []
+    "units": "crystal"
   },
   "external": {
     "id": "mp-5229",
