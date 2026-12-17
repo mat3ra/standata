@@ -1,0 +1,24 @@
+"""Fixed-cell relaxation of the structure in q3_scf.yml, with ASE BFGS on q3 forces."""
+
+import os
+
+from q3.binary import ExecutionPolicy
+from q3.workflows.relax import run_relax_workflow
+
+FORCE_THRESHOLD_EV_PER_ANGSTROM = 0.02
+MAXIMUM_STEPS = 100
+
+result = run_relax_workflow(
+    "q3_scf.yml",
+    fmax=FORCE_THRESHOLD_EV_PER_ANGSTROM,
+    steps=MAXIMUM_STEPS,
+    mode="subprocess",
+    execution_policy=ExecutionPolicy(number_of_processes=int(os.environ["PBS_NP"])),
+)
+
+print(f"Converged: {result['converged']}")
+print(f"Steps: {result['steps']}")
+print(f"Final energy, Ry: {result['final_energy_ry']}")
+
+# A job must not finish green on an unrelaxed structure.
+raise SystemExit(0 if result["converged"] else 1)

@@ -532,6 +532,14 @@ entities:
       - fermi_energy
       - q3
       - total_energy
+  - filename: q3/fixed_cell_relaxation.json
+    categories:
+      - atomic_forces
+      - fermi_energy
+      - pressure
+      - q3
+      - stress_tensor
+      - total_energy
   - filename: q3/total_energy.json
     categories:
       - fermi_energy

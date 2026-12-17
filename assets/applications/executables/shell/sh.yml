@@ -51,6 +51,21 @@ flavors:
     applicationName: shell
     executableName: sh
 
+  q3_relax:
+    input:
+      - name: q3_relax.sh
+      - name: relax.py
+    results:
+      - name: total_energy
+      - name: fermi_energy
+      - name: pressure
+      - name: stress_tensor
+      - name: atomic_forces
+    monitors:
+      - name: standard_output
+    applicationName: shell
+    executableName: sh
+
   espresso_link_outdir_save:
     input:
       - name: espresso_link_outdir_save.sh

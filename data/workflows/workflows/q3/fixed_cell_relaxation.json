@@ -1,0 +1,421 @@
+{
+    "_id": "b876c9f1-aaaf-5e66-a9c7-b25a225fb30e",
+    "name": "Fixed-cell Relaxation - Q3",
+    "subworkflows": [
+        {
+            "_id": "def1fa2c-6052-52ef-bd37-df300e931e73",
+            "name": "Total Energy",
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": true,
+                "name": "q3",
+                "runConfig": {
+                    "commandTemplate": "$EXEC_CMD mpirun -np {NP} {EXECUTABLE} {INPUTFILE} > {OUTPUTFILE}"
+                },
+                "shortName": "q3",
+                "summary": "Quantum 3xplorer",
+                "version": "2026.11.26-0",
+                "schemaVersion": "2022.8.16"
+            },
+            "properties": [
+                "fermi_energy",
+                "total_energy"
+            ],
+            "model": {
+                "type": "dft",
+                "subtype": "gga",
+                "method": {
+                    "type": "pseudopotential",
+                    "subtype": "us",
+                    "data": {}
+                },
+                "functional": "pbe"
+            },
+            "units": [
+                {
+                    "name": "io-material",
+                    "type": "io",
+                    "subtype": "input",
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "source": "api",
+                    "flowchartId": "io-material-flowchart-id-q3-scf",
+                    "input": [
+                        {
+                            "type": "api",
+                            "endpoint": "materials",
+                            "endpoint_options": {
+                                "params": {
+                                    "query": "{'_id': MATERIAL_ID}",
+                                    "projection": "{}"
+                                }
+                            },
+                            "name": "DATA"
+                        }
+                    ],
+                    "head": true,
+                    "next": "51e48ac9-872f-5ee3-b4bf-1a4e83ea3e5a",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "name": "assign-material",
+                    "type": "assignment",
+                    "operand": "MATERIAL",
+                    "value": "DATA[0]",
+                    "input": [
+                        {
+                            "name": "DATA",
+                            "scope": "io-material-flowchart-id-q3-scf"
+                        }
+                    ],
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "flowchartId": "51e48ac9-872f-5ee3-b4bf-1a4e83ea3e5a",
+                    "head": false,
+                    "next": "6621ee4a-fc69-592e-a6fd-707001301632",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
+                    "type": "execution",
+                    "name": "q3_scf",
+                    "head": false,
+                    "results": [
+                        {
+                            "name": "total_energy"
+                        },
+                        {
+                            "name": "fermi_energy"
+                        }
+                    ],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "6621ee4a-fc69-592e-a6fd-707001301632",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": true,
+                        "name": "q3",
+                        "runConfig": {
+                            "commandTemplate": "$EXEC_CMD mpirun -np {NP} {EXECUTABLE} {INPUTFILE} > {OUTPUTFILE}"
+                        },
+                        "shortName": "q3",
+                        "summary": "Quantum 3xplorer",
+                        "version": "2026.11.26-0",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "q3",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "name": "q3",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "q3",
+                        "applicationVersion": "*",
+                        "executableName": "q3",
+                        "input": [
+                            {
+                                "name": "q3_scf.yml"
+                            },
+                            {
+                                "name": "material.json"
+                            }
+                        ],
+                        "isDefault": true,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "q3_scf",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [
+                            {
+                                "name": "total_energy"
+                            },
+                            {
+                                "name": "fermi_energy"
+                            }
+                        ],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "q3",
+                                "applicationVersion": "*",
+                                "content": "material: material.json\n\nmethod:\n  type: pseudopotential\n  subtype: ultrasoft\n\n  pseudopotentials:\n{%- for specie in input.ATOMIC_SPECIES %}\n    {{ specie.X }}: {{ specie.PseudoPot_X }}\n{%- endfor %}\n\n  cutoffs:\n    wavefunction: {{ cutoffs.wavefunction }}\n    density: {{ cutoffs.density }}\n\n  scf:\n    convergence_threshold: 1.0e-9\n    max_iterations: 100\n\n    smearing:\n      type: gaussian\n      degauss: 0.02\n\n    mixing:\n      beta: 0.3\n      mode: broyden\n\n    kgrid:\n      dimensions: [{{ kgrid.dimensions | join(', ') }}]\n      shifts: [{{ kgrid.shifts | join(', ') }}]\n\ncontrol:\n  calculation: scf\n  prefix: q3\n  outdir: ./outdir/\n",
+                                "contextProviders": [
+                                    {
+                                        "name": "Q3InputDataManager"
+                                    },
+                                    {
+                                        "name": "KGridFormDataManager"
+                                    },
+                                    {
+                                        "name": "PlanewaveCutoffDataManager"
+                                    }
+                                ],
+                                "executableName": "q3",
+                                "name": "q3_scf.yml",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        },
+                        {
+                            "template": {
+                                "applicationName": "q3",
+                                "applicationVersion": "*",
+                                "content": "{% raw %}{{ MATERIAL | default({}) | tojson }}{% endraw %}\n",
+                                "contextProviders": [],
+                                "executableName": "q3",
+                                "name": "material.json",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                }
+            ],
+            "schemaVersion": "2022.8.16",
+            "isDraft": false
+        },
+        {
+            "_id": "932fa7df-b543-51d5-9db8-b232ee95a6a6",
+            "name": "Fixed-cell Relaxation",
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": false,
+                "name": "shell",
+                "shortName": "sh",
+                "summary": "Shell Script",
+                "version": "5.1.8",
+                "schemaVersion": "2022.8.16"
+            },
+            "properties": [
+                "atomic_forces",
+                "fermi_energy",
+                "pressure",
+                "stress_tensor",
+                "total_energy"
+            ],
+            "model": {
+                "type": "unknown",
+                "subtype": "unknown",
+                "method": {
+                    "type": "unknown",
+                    "subtype": "unknown",
+                    "data": {}
+                }
+            },
+            "units": [
+                {
+                    "type": "execution",
+                    "name": "q3_relax",
+                    "head": true,
+                    "results": [
+                        {
+                            "name": "total_energy"
+                        },
+                        {
+                            "name": "fermi_energy"
+                        },
+                        {
+                            "name": "pressure"
+                        },
+                        {
+                            "name": "stress_tensor"
+                        },
+                        {
+                            "name": "atomic_forces"
+                        }
+                    ],
+                    "monitors": [
+                        {
+                            "name": "standard_output"
+                        }
+                    ],
+                    "flowchartId": "c8f7fa8a-f373-5e04-9d50-53f076cff9f2",
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "application": {
+                        "build": "GNU",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "isDefaultVersion": true,
+                        "isUsingMaterial": false,
+                        "name": "shell",
+                        "shortName": "sh",
+                        "summary": "Shell Script",
+                        "version": "5.1.8",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "executable": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "hasAdvancedComputeOptions": false,
+                        "isDefault": true,
+                        "name": "sh",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "flavor": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "executableName": "sh",
+                        "input": [
+                            {
+                                "name": "q3_relax.sh"
+                            },
+                            {
+                                "name": "relax.py"
+                            }
+                        ],
+                        "isDefault": false,
+                        "monitors": [
+                            {
+                                "name": "standard_output"
+                            }
+                        ],
+                        "name": "q3_relax",
+                        "postProcessors": [],
+                        "preProcessors": [],
+                        "results": [
+                            {
+                                "name": "total_energy"
+                            },
+                            {
+                                "name": "fermi_energy"
+                            },
+                            {
+                                "name": "pressure"
+                            },
+                            {
+                                "name": "stress_tensor"
+                            },
+                            {
+                                "name": "atomic_forces"
+                            }
+                        ],
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "input": [
+                        {
+                            "template": {
+                                "applicationName": "shell",
+                                "applicationVersion": "*",
+                                "content": "#!/bin/bash\n\n# ---------------------------------------------------------------- #\n#                                                                  #\n#  Fixed-cell relaxation with Quantum 3xplorer (q3)                #\n#                                                                  #\n#  Relaxes the ionic positions of the structure the preceding q3   #\n#  unit ran, in q3_scf.yml, with ASE BFGS on q3 forces (q3.        #\n#  workflows.relax.run_relax_workflow). Runs inside the q3         #\n#  container, which ships the q3 Python package.                   #\n#                                                                  #\n#  Edit FORCE_THRESHOLD_EV_PER_ANGSTROM and MAXIMUM_STEPS in       #\n#  relax.py to tune the convergence.                               #\n#                                                                  #\n# ---------------------------------------------------------------- #\n\n# sets EXEC_CMD to the q3 container execution command\nmodule load q3\n\n# run the relaxation (relax.py, the second input of this unit)\n# inside the q3 container\n$EXEC_CMD python relax.py\n",
+                                "contextProviders": [],
+                                "executableName": "sh",
+                                "name": "q3_relax.sh",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        },
+                        {
+                            "template": {
+                                "applicationName": "shell",
+                                "applicationVersion": "*",
+                                "content": "\"\"\"Fixed-cell relaxation of the structure in q3_scf.yml, with ASE BFGS on q3 forces.\"\"\"\n\nimport os\n\nfrom q3.binary import ExecutionPolicy\nfrom q3.workflows.relax import run_relax_workflow\n\nFORCE_THRESHOLD_EV_PER_ANGSTROM = 0.02\nMAXIMUM_STEPS = 100\n\nresult = run_relax_workflow(\n    \"q3_scf.yml\",\n    fmax=FORCE_THRESHOLD_EV_PER_ANGSTROM,\n    steps=MAXIMUM_STEPS,\n    mode=\"subprocess\",\n    execution_policy=ExecutionPolicy(number_of_processes=int(os.environ[\"PBS_NP\"])),\n)\n\nprint(f\"Converged: {result['converged']}\")\nprint(f\"Steps: {result['steps']}\")\nprint(f\"Final energy, Ry: {result['final_energy_ry']}\")\n\n# A job must not finish green on an unrelaxed structure.\nraise SystemExit(0 if result[\"converged\"] else 1)\n",
+                                "contextProviders": [],
+                                "executableName": "sh",
+                                "name": "relax.py",
+                                "schemaVersion": "2022.8.16"
+                            },
+                            "rendered": "",
+                            "isManuallyChanged": false
+                        }
+                    ],
+                    "context": [],
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                }
+            ],
+            "schemaVersion": "2022.8.16",
+            "isDraft": false
+        }
+    ],
+    "units": [
+        {
+            "type": "subworkflow",
+            "name": "Total Energy",
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "_id": "def1fa2c-6052-52ef-bd37-df300e931e73",
+            "flowchartId": "6059d61a-6a92-5657-9130-02208639aff8",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "type": "subworkflow",
+            "name": "Fixed-cell Relaxation",
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "_id": "932fa7df-b543-51d5-9db8-b232ee95a6a6",
+            "flowchartId": "0de8c4c8-b722-5cd2-ae68-b484262e0a01",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "properties": [
+        "fermi_energy",
+        "total_energy",
+        "atomic_forces",
+        "pressure",
+        "stress_tensor"
+    ],
+    "workflows": [],
+    "schemaVersion": "2022.8.16",
+    "application": {
+        "name": "q3"
+    }
+}

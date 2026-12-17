@@ -39,6 +39,19 @@ describe("Q3 Workflows", () => {
         ]);
     });
 
+    it("runs the Total Energy subworkflow, then the relaxation in a shell subworkflow", () => {
+        const relaxationWorkflow = new WorkflowStandata().findByApplicationAndName(
+            "q3",
+            "Fixed-cell Relaxation - Q3",
+        ) as unknown as { subworkflows: SubworkflowWithMethod[] };
+        const [totalEnergySubworkflow, relaxationSubworkflow] = relaxationWorkflow.subworkflows;
+
+        expect(totalEnergySubworkflow.name).to.equal("Total Energy");
+        expect(relaxationSubworkflow.name).to.equal("Fixed-cell Relaxation");
+        expect(relaxationSubworkflow.application.name).to.equal("shell");
+        expect(relaxationSubworkflow.units.map((unit) => unit.name)).to.deep.equal(["q3_relax"]);
+    });
+
     // Job creation fills pseudopotentials only into subworkflows whose method is "pseudopotential";
     // any other type leaves the q3 input with an empty pseudopotential path.
     it("gives the q3 subworkflow of the DOS workflow a pseudopotential method", () => {
