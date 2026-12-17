@@ -5,11 +5,14 @@ import os
 from q3.binary import ExecutionPolicy
 from q3.workflows.relax import run_relax_workflow
 
+# The input the preceding q3_scf unit rendered in the job folder.
+SCF_INPUT_PATH = "q3_scf.yml"
+# The relaxation stops when the largest force on any atom is below this.
 FORCE_THRESHOLD_EV_PER_ANGSTROM = 0.02
 MAXIMUM_STEPS = 100
 
 result = run_relax_workflow(
-    "q3_scf.yml",
+    SCF_INPUT_PATH,
     fmax=FORCE_THRESHOLD_EV_PER_ANGSTROM,
     steps=MAXIMUM_STEPS,
     mode="subprocess",
