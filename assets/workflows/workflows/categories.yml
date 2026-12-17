@@ -5,6 +5,7 @@ categories:
     - band_gaps
     - band_structure
     - charge_density_profile
+    - convergence_ionic
     - defect_formation_energy
     - density_of_states
     - dielectric_tensor
@@ -535,7 +536,9 @@ entities:
   - filename: q3/fixed_cell_relaxation.json
     categories:
       - atomic_forces
+      - convergence_ionic
       - fermi_energy
+      - final_structure
       - pressure
       - q3
       - stress_tensor

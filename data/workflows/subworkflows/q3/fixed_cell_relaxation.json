@@ -6,7 +6,9 @@
     },
     "properties": [
         "atomic_forces",
+        "convergence_ionic",
         "fermi_energy",
+        "final_structure",
         "pressure",
         "stress_tensor",
         "total_energy"
@@ -40,6 +42,12 @@
                 },
                 {
                     "name": "atomic_forces"
+                },
+                {
+                    "name": "final_structure"
+                },
+                {
+                    "name": "convergence_ionic"
                 }
             ],
             "monitors": [
@@ -109,6 +117,12 @@
                     },
                     {
                         "name": "atomic_forces"
+                    },
+                    {
+                        "name": "final_structure"
+                    },
+                    {
+                        "name": "convergence_ionic"
                     }
                 ],
                 "schemaVersion": "2022.8.16"

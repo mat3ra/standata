@@ -61,6 +61,8 @@ flavors:
       - name: pressure
       - name: stress_tensor
       - name: atomic_forces
+      - name: final_structure
+      - name: convergence_ionic
     monitors:
       - name: standard_output
     applicationName: shell
