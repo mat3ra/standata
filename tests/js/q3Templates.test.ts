@@ -93,6 +93,17 @@ describe("Q3 Template Rendering", () => {
         expect(renderedScript).to.include('PREFIX = "q3"');
     });
 
+    it("renders the relaxation Python script verbatim", () => {
+        const templateName = "relax.inp";
+        const rawScript = fs.readFileSync(path.join(templateDirectory, templateName), "utf8");
+        const renderedScript = environment.getTemplate(templateName).render({});
+
+        expect(renderedScript.trim()).to.equal(rawScript.trim());
+        expect(renderedScript).to.include("from q3.workflows.relax import run_relax_workflow");
+        expect(renderedScript).to.include("FORCE_THRESHOLD_EV_PER_ANGSTROM = 0.02");
+        expect(renderedScript).to.include("MAXIMUM_STEPS = 100");
+    });
+
     it("adds the DOS to the results file of the NSCF run it reads", () => {
         const nonSelfConsistentInput = fs.readFileSync(
             path.join(templateDirectory, "nscf.inp"),
@@ -124,6 +135,13 @@ describe("Q3 Template Rendering", () => {
             expect(renderedScript.trim()).to.equal(rawScript.trim());
             expect(renderedScript).to.include("module load q3");
             expect(renderedScript).to.include("$EXEC_CMD python extract_dos.py");
+        });
+
+        it("renders the relaxation shell script verbatim", () => {
+            const { rawScript, renderedScript } = renderScript("bash_q3_relax.j2.sh");
+            expect(renderedScript.trim()).to.equal(rawScript.trim());
+            expect(renderedScript).to.include("module load q3");
+            expect(renderedScript).to.include("$EXEC_CMD python relax.py");
         });
     });
 });

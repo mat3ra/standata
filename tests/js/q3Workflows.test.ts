@@ -7,7 +7,11 @@ type SubworkflowWithMethod = {
     name: string;
     application: { name: string };
     model: { method: { type: string } };
-    units: { name: string }[];
+    units: {
+        name: string;
+        input: { template: { name: string } }[];
+        results: { name: string }[];
+    }[];
 };
 
 describe("Q3 Workflows", () => {
@@ -37,6 +41,25 @@ describe("Q3 Workflows", () => {
             "q3_scf",
             "q3_nscf",
         ]);
+    });
+
+    it("runs the Total Energy subworkflow, then the relaxation in a shell subworkflow", () => {
+        const relaxationWorkflow = new WorkflowStandata().findByApplicationAndName(
+            "q3",
+            "Fixed-cell Relaxation - Q3",
+        ) as unknown as { subworkflows: SubworkflowWithMethod[] };
+        const [totalEnergySubworkflow, relaxationSubworkflow] = relaxationWorkflow.subworkflows;
+
+        expect(
+            relaxationWorkflow.subworkflows.map((subworkflow) => subworkflow.name),
+        ).to.deep.equal(["Total Energy", "Fixed-cell Relaxation"]);
+        const scfUnit = totalEnergySubworkflow.units.find((unit) => unit.name === "q3_scf");
+        expect(scfUnit?.input.map((input) => input.template.name)).to.include("q3_scf.yml");
+        expect(relaxationSubworkflow.application.name).to.equal("shell");
+        expect(relaxationSubworkflow.units.map((unit) => unit.name)).to.deep.equal(["q3_relax"]);
+        expect(
+            relaxationSubworkflow.units[0].results.map((result) => result.name),
+        ).to.include.members(["final_structure", "convergence_ionic"]);
     });
 
     // Job creation fills pseudopotentials only into subworkflows whose method is "pseudopotential";

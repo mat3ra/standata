@@ -1,0 +1,14 @@
+application:
+  name: shell
+  version: 5.1.8
+method:
+  name: UnknownMethod
+model:
+  name: UnknownModel
+name: Fixed-cell Relaxation
+units:
+  - config:
+      execName: sh
+      flavorName: q3_relax
+      name: q3_relax
+    type: executionBuilder

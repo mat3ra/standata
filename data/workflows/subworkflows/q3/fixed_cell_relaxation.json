@@ -1,0 +1,165 @@
+{
+    "_id": "932fa7df-b543-51d5-9db8-b232ee95a6a6",
+    "name": "Fixed-cell Relaxation",
+    "application": {
+        "name": "q3"
+    },
+    "properties": [
+        "atomic_forces",
+        "convergence_ionic",
+        "fermi_energy",
+        "final_structure",
+        "pressure",
+        "stress_tensor",
+        "total_energy"
+    ],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "type": "execution",
+            "name": "q3_relax",
+            "head": true,
+            "results": [
+                {
+                    "name": "total_energy"
+                },
+                {
+                    "name": "fermi_energy"
+                },
+                {
+                    "name": "pressure"
+                },
+                {
+                    "name": "stress_tensor"
+                },
+                {
+                    "name": "atomic_forces"
+                },
+                {
+                    "name": "final_structure"
+                },
+                {
+                    "name": "convergence_ionic"
+                }
+            ],
+            "monitors": [
+                {
+                    "name": "standard_output"
+                }
+            ],
+            "flowchartId": "c8f7fa8a-f373-5e04-9d50-53f076cff9f2",
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": false,
+                "name": "shell",
+                "shortName": "sh",
+                "summary": "Shell Script",
+                "version": "5.1.8",
+                "schemaVersion": "2022.8.16"
+            },
+            "executable": {
+                "applicationName": "shell",
+                "applicationVersion": "*",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "name": "sh",
+                "schemaVersion": "2022.8.16"
+            },
+            "flavor": {
+                "applicationName": "shell",
+                "applicationVersion": "*",
+                "executableName": "sh",
+                "input": [
+                    {
+                        "name": "q3_relax.sh"
+                    },
+                    {
+                        "name": "relax.py"
+                    }
+                ],
+                "isDefault": false,
+                "monitors": [
+                    {
+                        "name": "standard_output"
+                    }
+                ],
+                "name": "q3_relax",
+                "postProcessors": [],
+                "preProcessors": [],
+                "results": [
+                    {
+                        "name": "total_energy"
+                    },
+                    {
+                        "name": "fermi_energy"
+                    },
+                    {
+                        "name": "pressure"
+                    },
+                    {
+                        "name": "stress_tensor"
+                    },
+                    {
+                        "name": "atomic_forces"
+                    },
+                    {
+                        "name": "final_structure"
+                    },
+                    {
+                        "name": "convergence_ionic"
+                    }
+                ],
+                "schemaVersion": "2022.8.16"
+            },
+            "input": [
+                {
+                    "template": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "content": "#!/bin/bash\n\n# ---------------------------------------------------------------- #\n#                                                                  #\n#  Fixed-cell relaxation with Quantum 3xplorer (q3)                #\n#                                                                  #\n#  Relaxes the ionic positions of the structure the preceding q3   #\n#  unit ran, in q3_scf.yml, with ASE BFGS on q3 forces (q3.        #\n#  workflows.relax.run_relax_workflow). Runs inside the q3         #\n#  container, which ships the q3 Python package.                   #\n#                                                                  #\n#  Edit FORCE_THRESHOLD_EV_PER_ANGSTROM and MAXIMUM_STEPS in       #\n#  relax.py to tune the convergence.                               #\n#                                                                  #\n# ---------------------------------------------------------------- #\n\n# sets EXEC_CMD to the q3 container execution command\nmodule load q3\n\n# run the relaxation (relax.py, the second input of this unit)\n# inside the q3 container\n$EXEC_CMD python relax.py\n",
+                        "contextProviders": [],
+                        "executableName": "sh",
+                        "name": "q3_relax.sh",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                },
+                {
+                    "template": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "content": "\"\"\"Fixed-cell relaxation of the structure in q3_scf.yml, with ASE BFGS on q3 forces.\"\"\"\n\nimport os\n\nfrom q3.binary import ExecutionPolicy\nfrom q3.workflows.relax import run_relax_workflow\n\n# The input the preceding q3_scf unit rendered in the job folder.\nSCF_INPUT_PATH = \"q3_scf.yml\"\n# The relaxation stops when the largest force on any atom is below this.\nFORCE_THRESHOLD_EV_PER_ANGSTROM = 0.02\nMAXIMUM_STEPS = 100\n\nresult = run_relax_workflow(\n    SCF_INPUT_PATH,\n    fmax=FORCE_THRESHOLD_EV_PER_ANGSTROM,\n    steps=MAXIMUM_STEPS,\n    mode=\"subprocess\",\n    execution_policy=ExecutionPolicy(number_of_processes=int(os.environ[\"PBS_NP\"])),\n)\n\nprint(f\"Converged: {result['converged']}\")\nprint(f\"Steps: {result['steps']}\")\nprint(f\"Final energy, Ry: {result['final_energy_ry']}\")\n\n# A job must not finish green on an unrelaxed structure.\nraise SystemExit(0 if result[\"converged\"] else 1)\n",
+                        "contextProviders": [],
+                        "executableName": "sh",
+                        "name": "relax.py",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                }
+            ],
+            "context": [],
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}
