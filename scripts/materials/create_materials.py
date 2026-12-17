@@ -53,7 +53,6 @@ def read_manifest(manifest_path: str):
 def convert_to_esse(poscar: str, is_non_periodic: bool = False) -> Dict:
     material_dict = from_poscar_molecule(poscar) if is_non_periodic else from_poscar(poscar)
     material = Material.create(material_dict)
-    material_dict['basis'] = material.basis.to_dict()
     
     # Round lattice values for human-readable JSON output
     for key in ['a', 'b', 'c']:
