@@ -351,7 +351,7 @@ sources:
 
   - filename: mp-492.poscar
     common_name: Titanium Nitride
-    lattice_type: FCC
+    lattice_type: CUB
     space_group: Fm-3m
     dimensionality: 3D
     form_factor: Bulk
@@ -373,7 +373,7 @@ sources:
 
   - filename: mp-126.poscar
     common_name: Platinum
-    lattice_type: FCC
+    lattice_type: CUB
     space_group: Fm-3m
     dimensionality: 3D
     form_factor: Bulk
@@ -476,7 +476,7 @@ sources:
 
   - filename: mp-550893.poscar
     common_name: Hafnium IV Oxide
-    lattice_type: FCC
+    lattice_type: CUB
     space_group: Fm-3m
     dimensionality: 3D
     form_factor: Bulk
@@ -747,7 +747,7 @@ sources:
       - elemental
   - filename: mp-19.poscar
     common_name: Tellurium
-    lattice_type: RHL
+    lattice_type: HEX
     space_group: P3_121
     dimensionality: 3D
     form_factor: Bulk

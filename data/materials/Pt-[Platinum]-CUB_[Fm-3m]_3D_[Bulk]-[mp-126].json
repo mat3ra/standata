@@ -1,5 +1,5 @@
 {
-  "name": "Pt, Platinum, FCC (Fm-3m) 3D (Bulk), mp-126",
+  "name": "Pt, Platinum, CUB (Fm-3m) 3D (Bulk), mp-126",
   "lattice": {
     "a": 3.94315,
     "b": 3.94315,
@@ -11,7 +11,7 @@
       "length": "angstrom",
       "angle": "degree"
     },
-    "type": "FCC"
+    "type": "CUB"
   },
   "basis": {
     "elements": [
