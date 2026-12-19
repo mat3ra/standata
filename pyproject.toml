@@ -41,7 +41,8 @@ tests = [
     "pydantic",
     "mat3ra-esse",
     "mat3ra-utils",
-    "jinja2"
+    "jinja2",
+    "spglib"
 ]
 all = [
     "mat3ra-standata[tests]",

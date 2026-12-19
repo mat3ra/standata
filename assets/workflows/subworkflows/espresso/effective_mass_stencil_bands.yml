@@ -1,0 +1,25 @@
+# Note: this subworkflow is assumed to be used as part of the Contact Resistivity workflow, after
+# effective_mass_stencil, and is thus NOT self-sufficient! It reads KPOINTS from the global context.
+application:
+  name: espresso
+  version: "6.3"
+method:
+  name: PseudopotentialMethod
+  setSearchText: nc-fr
+  config:
+    type: pseudopotential
+    subtype: nc-fr
+model:
+  name: DFTModel
+name: Effective Mass Stencil Bands
+units:
+  - config:
+      name: Set Material Index
+      operand: MATERIAL_INDEX
+      value: 0
+    type: assignment
+  - config:
+      execName: pw.x
+      flavorName: pw_bands_soc_kpoints
+      name: pw_bands_soc_kpoints
+    type: executionBuilder

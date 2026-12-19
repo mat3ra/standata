@@ -1,0 +1,54 @@
+# Note: this subworkflow is assumed to be used as part of the Contact Resistivity workflow, followed by
+# effective_mass_stencil, effective_mass_stencil_bands and effective_mass_tensor, and is thus NOT self-sufficient!
+# Spin-orbit coupling splits the degenerate valence band edge: the method uses fully relativistic pseudopotentials.
+# The band gap goes to BULK_BAND_GAP_INDIRECT: BAND_GAP_INDIRECT is the Schottky semiconductor's.
+application:
+  name: espresso
+  version: "6.3"
+method:
+  name: PseudopotentialMethod
+  setSearchText: nc-fr
+  config:
+    type: pseudopotential
+    subtype: nc-fr
+model:
+  name: DFTModel
+name: Effective Mass Band Gap
+units:
+  - config:
+      name: Set Material Index
+      operand: MATERIAL_INDEX
+      value: 0
+    type: assignment
+  - config:
+      execName: pw.x
+      flavorName: pw_scf_soc
+      name: pw_scf_soc
+    type: executionBuilder
+  - config:
+      execName: pw.x
+      flavorName: pw_bands_soc
+      name: pw_bands_soc
+      flowchartId: pw-bands-soc-effective-mass
+    type: executionBuilder
+    attributes:
+      results:
+        - name: band_gaps
+  - config:
+      name: Select Bulk Indirect Band Gap
+      operand: BULK_BAND_GAP_INDIRECT
+      value: "[bandgap for bandgap in band_gaps['values'] if bandgap['type'] == 'indirect'][0]"
+      input:
+        - name: band_gaps
+          scope: pw-bands-soc-effective-mass
+    type: assignment
+  - config:
+      name: Set Stencil Step
+      operand: STENCIL_STEP
+      value: "0.01"
+    type: assignment
+  - config:
+      name: Set Interface Miller Indices
+      operand: INTERFACE_MILLER_INDICES
+      value: "[0, 0, 1]"
+    type: assignment

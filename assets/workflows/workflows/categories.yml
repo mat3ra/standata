@@ -8,6 +8,7 @@ categories:
     - defect_formation_energy
     - density_of_states
     - dielectric_tensor
+    - effective_mass
     - fermi_energy
     - file_content
     - final_structure
@@ -25,6 +26,8 @@ categories:
     - reaction_energy_profile
     - schottky_barrier_height_n
     - schottky_barrier_height_p
+    - specific_contact_resistivity_n
+    - specific_contact_resistivity_p
     - stress_tensor
     - surface_energy
     - thermal_correction_to_energy
@@ -152,6 +155,23 @@ entities:
       - espresso
       - fermi_energy
       - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
+  - filename: espresso/contact_resistivity.json
+    categories:
+      - atomic_forces
+      - average_potential_profile
+      - band_gaps
+      - effective_mass
+      - espresso
+      - fermi_energy
+      - pressure
+      - schottky_barrier_height_n
+      - schottky_barrier_height_p
+      - specific_contact_resistivity_n
+      - specific_contact_resistivity_p
       - stress_tensor
       - total_energy
       - total_energy_contributions

@@ -1,0 +1,99 @@
+# Specific contact resistivity of a metal/semiconductor interface in the thermionic-emission model:
+# the Schottky Barrier Height (Potential Minima) units, then the effective masses and Richardson constants
+# of the bulk semiconductor (spin-orbit, fully relativistic pseudopotentials), then rho_c for p and n.
+# The workflow assumes 3 structures being present:
+#   - Interface - the metal/semiconductor interface
+#   - Semiconductor - the semiconductor part of the interface
+#   - Bulk Semiconductor - the primitive cell of the semiconductor, whose conventional cell sets the interface
+#     Miller indices
+#
+# Relevant references:
+#   - http://dx.doi.org/10.1103/PhysRevLett.61.734
+#   - http://dx.doi.org/10.1088/0953-8984/19/21/213203
+
+name: Contact Resistivity
+config:
+  attributes:
+    isMultiMaterial: true
+units:
+  # interface-related subworkflows
+  - name: average_electrostatic_potential
+    type: subworkflow
+    config:
+      attributes:
+        name: Avg ESP (Interface)
+    unitConfigs:
+      - index: 1
+        type: executionBuilder
+        config:
+          attributes:
+            flowchartId: pw-scf-interface
+  - name: average_electrostatic_potential_find_minima
+    type: subworkflow
+    config:
+      attributes:
+        name: Find ESP Values (Interface)
+    unitConfigs:
+      - index: 1
+        type: assignment
+        config:
+          attributes:
+            operand: AVG_ESP_INTERFACE
+
+  # semiconductor-related subworkflows
+  - name: average_electrostatic_potential_via_band_structure
+    type: subworkflow
+    uniqueFlowchartIds: true
+    config:
+      attributes:
+        name: BS + Avg ESP (Semiconductor)
+    unitConfigs:
+      - index: 0
+        type: assignment
+        config:
+          attributes:
+            name: Set Material Index (Semiconductor)
+            value: "1"
+  - name: average_electrostatic_potential_find_minima
+    type: subworkflow
+    uniqueFlowchartIds: true
+    config:
+      attributes:
+        name: Find ESP Values (Semiconductor)
+    unitConfigs:
+      - index: 1
+        type: assignment
+        config:
+          attributes:
+            operand: AVG_ESP_SEMICONDUCTOR
+
+  # bulk semiconductor effective masses
+  - name: effective_mass
+    type: subworkflow
+    unitConfigs:
+      - index: 0
+        type: assignment
+        config:
+          attributes:
+            name: Set Material Index (Bulk Semiconductor)
+            value: "2"
+  - name: effective_mass_stencil
+    type: subworkflow
+  - name: effective_mass_stencil_bands
+    type: subworkflow
+    uniqueFlowchartIds: true
+    unitConfigs:
+      - index: 0
+        type: assignment
+        config:
+          attributes:
+            name: Set Material Index (Bulk Semiconductor)
+            value: "2"
+  - name: effective_mass_tensor
+    type: subworkflow
+
+  # final subworkflows to calculate Schottky barrier heights and contact resistivities
+  - name: schottky_barrier
+    type: subworkflow
+  - name: contact_resistivity
+    type: subworkflow

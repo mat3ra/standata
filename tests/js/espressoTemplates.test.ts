@@ -27,7 +27,9 @@ describe("Espresso Template Rendering", () => {
     const templateNames = fs
         .readdirSync(templatePath)
         .filter(
-            (fileName) => fileName.endsWith(".j2.in") && fileName !== "pw_scf_volume_scaled.j2.in",
+            (fileName) =>
+                fileName.endsWith(".j2.in") &&
+                !["pw_scf_volume_scaled.j2.in", "pw_bands_soc_kpoints.j2.in"].includes(fileName),
         )
         .map((fileName) => fileName.replace(/\.j2\.in$/, ""))
         .sort();
@@ -102,6 +104,13 @@ describe("Espresso Template Rendering", () => {
             expect(normalizeOutput(output)).to.equal(
                 getRenderedTemplateFile(context.name, "pw_scf").content,
             );
+        });
+        it(`renders pw_bands_soc_kpoints as pw_bands_soc with runtime KPOINTS left for rupy with ${context.name} context`, () => {
+            const baseline = getRenderedTemplateFile(context.name, "pw_bands_soc").content;
+            const output = env.getTemplate("pw_bands_soc_kpoints.j2.in").render(context.context);
+            const [input, kpointsCard] = normalizeOutput(output).split("K_POINTS crystal\n");
+            expect(input).to.equal(baseline.split("K_POINTS crystal_b\n")[0]);
+            expect(kpointsCard).to.match(/^{{ KPOINTS\|length }}\n{% for point in KPOINTS -%}/);
         });
         templateNames.forEach((templateName) => {
             it(`should correctly render ${templateName} with ${context.name} context and match expected output`, () => {

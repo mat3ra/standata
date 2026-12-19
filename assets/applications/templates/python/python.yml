@@ -58,6 +58,24 @@
   applicationName: python
   executableName: python
 
+- content: !readFile 'input_files_templates/python/generic/effective_mass_stencil.pyi'
+  name: effective_mass_stencil.py
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
+- content: !readFile 'input_files_templates/python/generic/effective_mass_tensor.pyi'
+  name: effective_mass_tensor.py
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
+- content: !readFile 'input_files_templates/python/generic/requirements_effective_mass.j2.txt'
+  name: requirements_effective_mass.txt
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
 - content: !readFile 'input_files_templates/python/generic/requirements.j2.txt'
   name: processing_requirements.txt
   contextProviders: []
