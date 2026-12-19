@@ -1,0 +1,126 @@
+{
+    "_id": "97171562-237b-5eb6-a0a1-2a84baaef3ca",
+    "name": "Calculate Contact Resistivity",
+    "application": {
+        "name": "espresso"
+    },
+    "properties": [
+        "specific_contact_resistivity_n",
+        "specific_contact_resistivity_p"
+    ],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "name": "Set Temperature",
+            "type": "assignment",
+            "operand": "TEMPERATURE",
+            "value": "300",
+            "input": [],
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "flowchartId": "0e028618-ddc8-5fae-86de-7d3ffb6affa5",
+            "head": true,
+            "next": "a5a5a075-9188-5d7e-8f5e-05839030abe9",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "name": "Set Boltzmann Constant (eV/K)",
+            "type": "assignment",
+            "operand": "BOLTZMANN_CONSTANT_EV",
+            "value": "8.617333262e-5",
+            "input": [],
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "flowchartId": "a5a5a075-9188-5d7e-8f5e-05839030abe9",
+            "head": false,
+            "next": "7f91ee5c-83ec-56d6-95fc-ac24f8ba4947",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "name": "Set Free-Electron Richardson Constant (A/(cm^2 K^2))",
+            "type": "assignment",
+            "operand": "RICHARDSON_CONSTANT_FREE_ELECTRON",
+            "value": "120.17",
+            "input": [],
+            "results": [],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "flowchartId": "7f91ee5c-83ec-56d6-95fc-ac24f8ba4947",
+            "head": false,
+            "next": "b3c5fba2-79e0-5a08-9643-4566eaa5bb02",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "name": "p-type Specific Contact Resistivity",
+            "type": "assignment",
+            "operand": "SPECIFIC_CONTACT_RESISTIVITY_P",
+            "value": "BOLTZMANN_CONSTANT_EV / (RICHARDSON_CONSTANT_P * RICHARDSON_CONSTANT_FREE_ELECTRON * TEMPERATURE) * np.exp(SCHOTTKY_BARRIER_P / (BOLTZMANN_CONSTANT_EV * TEMPERATURE))",
+            "input": [],
+            "results": [
+                {
+                    "name": "specific_contact_resistivity_p"
+                }
+            ],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "flowchartId": "b3c5fba2-79e0-5a08-9643-4566eaa5bb02",
+            "head": false,
+            "next": "da521c83-d06e-5f1c-98ef-a705790c337b",
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        },
+        {
+            "name": "n-type Specific Contact Resistivity",
+            "type": "assignment",
+            "operand": "SPECIFIC_CONTACT_RESISTIVITY_N",
+            "value": "BOLTZMANN_CONSTANT_EV / (RICHARDSON_CONSTANT_N * RICHARDSON_CONSTANT_FREE_ELECTRON * TEMPERATURE) * np.exp(SCHOTTKY_BARRIER_N / (BOLTZMANN_CONSTANT_EV * TEMPERATURE))",
+            "input": [],
+            "results": [
+                {
+                    "name": "specific_contact_resistivity_n"
+                }
+            ],
+            "monitors": [],
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "flowchartId": "da521c83-d06e-5f1c-98ef-a705790c337b",
+            "head": false,
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}

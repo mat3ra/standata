@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!-- pw.x data-file-schema.xml of job 4WwPCYZh3SfacxsNi (Standata Si, spin-orbit): only the elements the effective-mass scripts read -->
+<espresso>
+  <output>
+    <atomic_structure nat="2" alat="7.307525602728e0">
+      <atomic_positions>
+        <atom name="Si" index="1">7.383252802563788e0 5.220747110615844e0 1.278816732400724e1</atom>
+        <atom name="Si" index="2">1.054750400366256e0 7.458210158022634e-1 1.826881046286749e0</atom>
+      </atomic_positions>
+      <cell>
+        <a1>6.328502810850810e0 0.000000000000000e0 3.653762801220797e0</a1>
+        <a2>2.109500392079235e0 5.966568126418108e0 3.653761856357730e0</a2>
+        <a3>0.000000000000000e0 0.000000000000000e0 7.307523712715460e0</a3>
+      </cell>
+    </atomic_structure>
+    <band_structure>
+      <noncolin>true</noncolin>
+      <nelec>8.000000000000000e0</nelec>
+    </band_structure>
+  </output>
+</espresso>

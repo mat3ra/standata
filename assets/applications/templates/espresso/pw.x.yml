@@ -391,6 +391,15 @@
   applicationName: espresso
   executableName: pw.x
 
+- content: !readFile 'input_files_templates/espresso/pw_bands_soc_kpoints.j2.in'
+  name: pw_bands_soc_kpoints.in
+  contextProviders:
+    - name: QEPWXInputDataManager
+    - name: PlanewaveCutoffDataManager
+    - name: NonCollinearMagnetizationDataManager
+  applicationName: espresso
+  executableName: pw.x
+
 - content: !readFile 'input_files_templates/espresso/pw_bands_dft_u_soc_legacy.j2.in'
   name: pw_bands_dft_u_soc_legacy.in
   contextProviders:

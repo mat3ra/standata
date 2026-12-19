@@ -34,6 +34,26 @@ flavors:
     applicationName: python
     executableName: python
 
+  espresso_effective_mass_stencil:
+    input:
+      - name: espresso_effective_mass_stencil.py
+      - name: requirements.txt
+        templateName: requirements_effective_mass.txt
+    monitors:
+      - name: standard_output
+    applicationName: python
+    executableName: python
+
+  espresso_effective_mass_tensor:
+    input:
+      - name: espresso_effective_mass_tensor.py
+      - name: requirements.txt
+        templateName: requirements_effective_mass.txt
+    monitors:
+      - name: standard_output
+    applicationName: python
+    executableName: python
+
   plot_wavefunction:
     input:
       - name: script.py

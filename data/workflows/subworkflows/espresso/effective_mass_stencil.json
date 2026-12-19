@@ -1,0 +1,114 @@
+{
+    "_id": "1e610db8-52ca-57e8-acb0-9e987b34386e",
+    "name": "Effective Mass Stencil",
+    "application": {
+        "name": "espresso"
+    },
+    "properties": [],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "type": "execution",
+            "name": "Effective Mass Stencil",
+            "head": true,
+            "results": [],
+            "monitors": [
+                {
+                    "name": "standard_output"
+                }
+            ],
+            "flowchartId": "48f7b72f-2b01-5156-89be-6f0fcead7011",
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": false,
+                "isUsingMaterial": true,
+                "name": "python",
+                "shortName": "py",
+                "summary": "Python Script",
+                "version": "3.10.13",
+                "schemaVersion": "2022.8.16"
+            },
+            "executable": {
+                "applicationName": "python",
+                "applicationVersion": "*",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "name": "python",
+                "schemaVersion": "2022.8.16"
+            },
+            "flavor": {
+                "applicationName": "python",
+                "applicationVersion": "*",
+                "executableName": "python",
+                "input": [
+                    {
+                        "name": "espresso_effective_mass_stencil.py"
+                    },
+                    {
+                        "name": "requirements.txt",
+                        "templateName": "requirements_effective_mass.txt"
+                    }
+                ],
+                "isDefault": false,
+                "monitors": [
+                    {
+                        "name": "standard_output"
+                    }
+                ],
+                "name": "espresso_effective_mass_stencil",
+                "postProcessors": [],
+                "preProcessors": [],
+                "results": [],
+                "schemaVersion": "2022.8.16"
+            },
+            "input": [
+                {
+                    "template": {
+                        "applicationName": "python",
+                        "applicationVersion": "*",
+                        "content": "# ------------------------------------------------------------------ #\n# This script writes the k-points of a 27-point cube stencil around  #\n# the valence and conduction band edges, in crystal coordinates,      #\n# with STENCIL_STEP (1/bohr) along the axes of the bulk's             #\n# conventional cell, for the effective-mass tensor script.            #\n# Note: This template expects STENCIL_STEP and BULK_BAND_GAP_INDIRECT #\n# to be defined in the context, and the pw.x data file in outdir.     #\n# ------------------------------------------------------------------ #\nimport itertools\nimport json\nimport xml.etree.ElementTree as ElementTree\n\nimport numpy as np\nimport spglib\n\n# Data From Context\n# -----------------\n# STENCIL_STEP: the stencil step in 1/bohr.\n# BULK_BAND_GAP_INDIRECT: the indirect band gap, whose kpointValence and kpointConduction are the stencil centres.\n{% raw %}STENCIL_STEP = {{ STENCIL_STEP }}\nBAND_GAP = json.loads(r\"\"\"{{ BULK_BAND_GAP_INDIRECT | tojson }}\"\"\"){% endraw %}\n\nstructure = ElementTree.parse(\"outdir/__prefix__.save/data-file-schema.xml\").find(\".//atomic_structure\")\nlattice = np.array([structure.find(f\"cell/a{index}\").text.split() for index in (1, 2, 3)], dtype=float)\natoms = structure.findall(\"atomic_positions/atom\")\npositions = np.array([atom.text.split() for atom in atoms], dtype=float) @ np.linalg.inv(lattice)\nspecies = np.unique([atom.get(\"name\") for atom in atoms], return_inverse=True)[1]\ndataset = spglib.get_symmetry_dataset((lattice, positions, species), symprec=1e-3)\nconventional_lattice = np.linalg.inv(dataset.transformation_matrix).T @ lattice\naxes = conventional_lattice / np.linalg.norm(conventional_lattice, axis=1)[:, None]\nreciprocal = 2 * np.pi * np.linalg.inv(lattice).T\n\nkpoints = []\nfor kpoint_key in (\"kpointValence\", \"kpointConduction\"):\n    center = np.array(BAND_GAP[kpoint_key], dtype=float) @ reciprocal\n    for offset in itertools.product((-1, 0, 1), repeat=3):\n        coordinates = (center + STENCIL_STEP * np.array(offset) @ axes) @ lattice.T / (2 * np.pi)\n        kpoints.append({\"coordinates\": coordinates.tolist(), \"weight\": 1.0})\n\n# print final values to standard output (STDOUT),\n# so that they are put into the context for subsequent units\nprint(json.dumps({\"name\": \"KPOINTS\", \"value\": kpoints, \"scope\": \"global\"}, indent=4))\n",
+                        "contextProviders": [],
+                        "executableName": "python",
+                        "name": "espresso_effective_mass_stencil.py",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                },
+                {
+                    "template": {
+                        "applicationName": "python",
+                        "applicationVersion": "*",
+                        "content": "# ------------------------------------------------------------------ #\n#                                                                    #\n#  Python package requirements for the effective mass units          #\n#                                                                    #\n# ------------------------------------------------------------------ #\n\nnumpy\nspglib>=2.5\n",
+                        "contextProviders": [],
+                        "executableName": "python",
+                        "name": "requirements.txt",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                }
+            ],
+            "context": [],
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}

@@ -1,0 +1,44 @@
+# Note: this subworkflow is assumed to be used as part of the Contact Resistivity workflow, after
+# effective_mass_stencil_bands, and is thus NOT self-sufficient!
+# Richardson constants are in units of the free-electron one, 120.17 A/(cm^2 K^2).
+application:
+  name: python
+  version: 3.10.13
+method:
+  name: UnknownMethod
+model:
+  name: UnknownModel
+name: Effective Mass Tensor
+units:
+  - config:
+      name: Effective Mass Tensor
+      execName: python
+      flavorName: espresso_effective_mass_tensor
+      flowchartId: python-effective-mass-tensor
+    type: executionBuilder
+  - config:
+      name: Effective Mass
+      operand: EFFECTIVE_MASS
+      value: "json.loads(STDOUT)['effective_mass']"
+      input:
+        - name: STDOUT
+          scope: python-effective-mass-tensor
+      results:
+        - name: effective_mass
+    type: assignment
+  - config:
+      name: n-type Richardson Constant
+      operand: RICHARDSON_CONSTANT_N
+      value: "json.loads(STDOUT)['richardson_constants']['conduction']"
+      input:
+        - name: STDOUT
+          scope: python-effective-mass-tensor
+    type: assignment
+  - config:
+      name: p-type Richardson Constant
+      operand: RICHARDSON_CONSTANT_P
+      value: "json.loads(STDOUT)['richardson_constants']['valence']"
+      input:
+        - name: STDOUT
+          scope: python-effective-mass-tensor
+    type: assignment
