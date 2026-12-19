@@ -13,7 +13,7 @@ units:
   - config:
       name: Effective Mass Tensor
       execName: python
-      flavorName: effective_mass_tensor
+      flavorName: espresso_effective_mass_tensor
       flowchartId: python-effective-mass-tensor
     type: executionBuilder
   - config:

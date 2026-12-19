@@ -46,6 +46,24 @@
   applicationName: python
   executableName: python
 
+- content: !readFile 'input_files_templates/python/espresso_effective_mass_stencil.pyi'
+  name: espresso_effective_mass_stencil.py
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
+- content: !readFile 'input_files_templates/python/espresso_effective_mass_tensor.pyi'
+  name: espresso_effective_mass_tensor.py
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
+- content: !readFile 'input_files_templates/python/requirements_effective_mass.j2.txt'
+  name: requirements_effective_mass.txt
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
 - content: !readFile 'input_files_templates/python/generic/processing:find_extrema.pyi'
   name: find_extrema.py
   contextProviders: []
@@ -54,24 +72,6 @@
 
 - content: !readFile 'input_files_templates/python/generic/processing:find_block_averages.pyi'
   name: find_block_averages.py
-  contextProviders: []
-  applicationName: python
-  executableName: python
-
-- content: !readFile 'input_files_templates/python/generic/effective_mass_stencil.pyi'
-  name: effective_mass_stencil.py
-  contextProviders: []
-  applicationName: python
-  executableName: python
-
-- content: !readFile 'input_files_templates/python/generic/effective_mass_tensor.pyi'
-  name: effective_mass_tensor.py
-  contextProviders: []
-  applicationName: python
-  executableName: python
-
-- content: !readFile 'input_files_templates/python/generic/requirements_effective_mass.j2.txt'
-  name: requirements_effective_mass.txt
   contextProviders: []
   applicationName: python
   executableName: python

@@ -12,5 +12,5 @@ units:
   - config:
       name: Effective Mass Stencil
       execName: python
-      flavorName: effective_mass_stencil
+      flavorName: espresso_effective_mass_stencil
     type: executionBuilder
