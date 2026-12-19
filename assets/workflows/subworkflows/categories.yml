@@ -227,6 +227,17 @@ entities:
       - total_energy
       - total_energy_contributions
       - total_force
+  - filename: espresso/effective_mass_band_gap.json
+    categories:
+      - atomic_forces
+      - band_gaps
+      - espresso
+      - fermi_energy
+      - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
   - filename: espresso/effective_mass_stencil_bands.json
     categories:
       - espresso
@@ -239,17 +250,6 @@ entities:
       - effective_mass
       - espresso
       - python
-  - filename: espresso/effective_mass.json
-    categories:
-      - atomic_forces
-      - band_gaps
-      - espresso
-      - fermi_energy
-      - pressure
-      - stress_tensor
-      - total_energy
-      - total_energy_contributions
-      - total_force
   - filename: espresso/electronic_density_mesh.json
     categories:
       - atomic_forces

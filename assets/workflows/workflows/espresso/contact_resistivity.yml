@@ -71,7 +71,7 @@ units:
             operand: AVG_ESP_SEMICONDUCTOR
 
   # bulk semiconductor effective masses
-  - name: effective_mass
+  - name: effective_mass_band_gap
     type: subworkflow
     unitConfigs:
       - index: 0
