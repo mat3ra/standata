@@ -20,6 +20,7 @@ import spglib
 DEGENERACY_TOLERANCE = 1e-3 / 27.211386  # Hartree
 SYMMETRY_TOLERANCE = 1e-3
 LEBEDEV_WEIGHTS = (1 / 21, 4 / 105, 27 / 840)  # by the number of nonzero components of a direction
+# the Lebedev nodes are on orthogonal axes: the conventional cell of a cubic-like lattice
 
 # Data From Context
 # -----------------
@@ -93,7 +94,7 @@ for band_type, kpoint_key, edge_band_index, carrier_sign in (
 
     richardson_constant = 0
     for band_index in degenerate_bands:
-        entry = {"type": band_type, "bandIndex": int(band_index) + 1, "kpoint": BAND_GAP[kpoint_key]}
+        entry = {"type": band_type, "bandIndex": int(band_index) * states_per_band + 1, "kpoint": BAND_GAP[kpoint_key]}
         if len(degenerate_bands) > 1:
             masses = np.array([
                 (STENCIL_STEP * np.linalg.norm(np.array(direction) @ axes)) ** 2 / second_differences[direction][band_index]
@@ -104,10 +105,10 @@ for band_type, kpoint_key, edge_band_index, carrier_sign in (
             richardson_constant += density_of_states_mass * len(star_rotations)
         else:
             hessian = np.diag([second_differences[unit_vector][band_index] for unit_vector in unit_vectors])
-            for i, j in itertools.combinations(range(3), 2):
-                plus = tuple(np.add(unit_vectors[i], unit_vectors[j]))
-                minus = tuple(np.subtract(unit_vectors[i], unit_vectors[j]))
-                hessian[i, j] = hessian[j, i] = (second_differences[plus][band_index] - second_differences[minus][band_index]) / 4
+            for row_index, column_index in itertools.combinations(range(3), 2):
+                plus = tuple(np.add(unit_vectors[row_index], unit_vectors[column_index]))
+                minus = tuple(np.subtract(unit_vectors[row_index], unit_vectors[column_index]))
+                hessian[row_index, column_index] = hessian[column_index, row_index] = (second_differences[plus][band_index] - second_differences[minus][band_index]) / 4
             inverse_mass = np.linalg.inv(axes) @ (hessian / STENCIL_STEP**2) @ np.linalg.inv(axes).T
             inverse_masses, principal_directions = np.linalg.eigh(inverse_mass)
             entry["masses"] = (1 / inverse_masses).tolist()

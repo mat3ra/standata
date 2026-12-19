@@ -1,7 +1,7 @@
 # Note: this subworkflow is assumed to be used as part of the Contact Resistivity workflow and is thus NOT
 # self-sufficient! It expects SCHOTTKY_BARRIER_P, SCHOTTKY_BARRIER_N (eV) and RICHARDSON_CONSTANT_P,
-# RICHARDSON_CONSTANT_N (in units of 120.17 A/(cm^2 K^2)) in the global context.
-# Thermionic emission: rho_c = k_B / (q A* T) exp(phi_B / (k_B T)), k_B = 8.617333262e-5 eV/K, in Ohm cm^2.
+# RICHARDSON_CONSTANT_N (in units of the free-electron Richardson constant) in the global context.
+# Thermionic emission: rho_c = k_B / (q A* T) exp(phi_B / (k_B T)), in Ohm cm^2.
 application:
   name: python
   version: 3.10.13
@@ -17,11 +17,21 @@ units:
       value: "300"
     type: assignment
   - config:
+      name: Set Boltzmann Constant (eV/K)
+      operand: BOLTZMANN_CONSTANT_EV
+      value: "8.617333262e-5"
+    type: assignment
+  - config:
+      name: Set Free-Electron Richardson Constant (A/(cm^2 K^2))
+      operand: RICHARDSON_CONSTANT_FREE_ELECTRON
+      value: "120.17"
+    type: assignment
+  - config:
       name: p-type Specific Contact Resistivity
       operand: SPECIFIC_CONTACT_RESISTIVITY_P
       value: >-
-        8.617333262e-5 / (RICHARDSON_CONSTANT_P * 120.17 * TEMPERATURE)
-        * np.exp(SCHOTTKY_BARRIER_P / (8.617333262e-5 * TEMPERATURE))
+        BOLTZMANN_CONSTANT_EV / (RICHARDSON_CONSTANT_P * RICHARDSON_CONSTANT_FREE_ELECTRON * TEMPERATURE)
+        * np.exp(SCHOTTKY_BARRIER_P / (BOLTZMANN_CONSTANT_EV * TEMPERATURE))
       results:
         - name: specific_contact_resistivity_p
     type: assignment
@@ -29,8 +39,8 @@ units:
       name: n-type Specific Contact Resistivity
       operand: SPECIFIC_CONTACT_RESISTIVITY_N
       value: >-
-        8.617333262e-5 / (RICHARDSON_CONSTANT_N * 120.17 * TEMPERATURE)
-        * np.exp(SCHOTTKY_BARRIER_N / (8.617333262e-5 * TEMPERATURE))
+        BOLTZMANN_CONSTANT_EV / (RICHARDSON_CONSTANT_N * RICHARDSON_CONSTANT_FREE_ELECTRON * TEMPERATURE)
+        * np.exp(SCHOTTKY_BARRIER_N / (BOLTZMANN_CONSTANT_EV * TEMPERATURE))
       results:
         - name: specific_contact_resistivity_n
     type: assignment
