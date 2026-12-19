@@ -1,8 +1,8 @@
 # Specific contact resistivity of a metal/semiconductor interface in the thermionic-emission model:
 # the Schottky Barrier Height (Potential Minima) units, then the effective masses and Richardson constants
 # of the bulk semiconductor (spin-orbit, fully relativistic pseudopotentials), then rho_c for p and n.
-# The barrier comes from the Schottky part without spin-orbit while A* includes it, so for heavy semiconductors
-# rho_c,p is overestimated.
+# The barrier comes from the Schottky part without spin-orbit while A* includes it, so rho_c,p is overestimated
+# (≈ ×2 for Si at 300 K, more for heavier semiconductors).
 # The workflow assumes 3 structures being present:
 #   - Interface - the metal/semiconductor interface
 #   - Semiconductor - the semiconductor part of the interface

@@ -135,6 +135,7 @@ def test_tensor_masses_and_richardson_constants(tmp_path, states_per_band):
     for band_type, expected_masses in EXPECTED_MASSES_BY_TYPE.items():
         assert np.array(masses_by_type[band_type]) == pytest.approx(np.array(expected_masses), rel=1e-4)
     assert result["richardson_constants"] == pytest.approx(EXPECTED_RICHARDSON_CONSTANTS, abs=1e-4)
+    assert [entry["bandIndex"] for entry in result["effective_mass"]] == {1: [3, 4, 5], 2: [5, 7, 9]}[states_per_band]
 
 
 @pytest.mark.parametrize("temperature, expected", CONTACT_RESISTIVITIES_BY_TEMPERATURE.items())
