@@ -98,7 +98,7 @@ def test_calc_subworkflow_result(workflow_scope_name_and_basis_units, expected):
     local_scope_operands, calc_subworkflow_name, result_operands = CHAIN_BY_WORKFLOW[workflow_name]
     units_by_subworkflow = _get_units_by_subworkflow(workflow_name)
     scope, local_scope = _get_scope_with_local_data(units_by_subworkflow, local_scope_operands, scope_name, basis_units)
-    find_unit, averages_unit = units_by_subworkflow["Find ESP Block Averages"]
+    find_unit, averages_unit = units_by_subworkflow["Find ESP Bulk Averages"]
     local_scope[find_unit["flowchartId"]] = {"STDOUT": _run_template(find_unit, scope)}
     scope[averages_unit["operand"]] = _evaluate(averages_unit, scope, local_scope)
     for unit in units_by_subworkflow[calc_subworkflow_name]:
@@ -118,7 +118,7 @@ def test_calc_subworkflow_publishes_result_properties(workflow_name_and_operand,
     "right_bulk_is_left_bulk, left_bulk_c_factor, message",
     [(True, 1, "same elements"), (False, 10, r"BULK_LEFT cell .* inside \(0, 1\)")],
 )
-def test_find_block_averages_rejects_bulks_it_cannot_place(right_bulk_is_left_bulk, left_bulk_c_factor, message):
+def test_find_bulk_averages_rejects_bulks_it_cannot_place(right_bulk_is_left_bulk, left_bulk_c_factor, message):
     units_by_subworkflow = _get_units_by_subworkflow("valence_band_offset_bulk")
     scope, _ = _get_scope_with_local_data(
         units_by_subworkflow, ["array_from_context"], MONOCLINIC_HAFNIA_SCOPE_NAME, "crystal"
@@ -127,4 +127,4 @@ def test_find_block_averages_rejects_bulks_it_cannot_place(right_bulk_is_left_bu
         scope["BULK_RIGHT"] = scope["BULK_LEFT"]
     scope["BULK_LEFT"]["lattice"]["c"] *= left_bulk_c_factor
     with pytest.raises(ValueError, match=message):
-        _run_template(units_by_subworkflow["Find ESP Block Averages"][0], scope)
+        _run_template(units_by_subworkflow["Find ESP Bulk Averages"][0], scope)

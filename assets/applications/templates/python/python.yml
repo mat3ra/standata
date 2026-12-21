@@ -52,8 +52,8 @@
   applicationName: python
   executableName: python
 
-- content: !readFile 'input_files_templates/python/generic/processing:find_block_averages.pyi'
-  name: find_block_averages.py
+- content: !readFile 'input_files_templates/python/generic/processing:find_bulk_averages.pyi'
+  name: find_bulk_averages.py
   contextProviders: []
   applicationName: python
   executableName: python
