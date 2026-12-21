@@ -1,7 +1,7 @@
 # ----------------------------------------------------------- #
-# This script averages an array along c over each bulk block  #
-# of an interface, in a window as tall as that bulk's cell,   #
-# centred on the block's own atoms; with none, in the widest  #
+# This script averages an array along c over each layer of an #
+# interface, in a window as tall as that layer's bulk cell,   #
+# centred on the layer's own atoms; with none, in the widest  #
 # gap between atoms of elements only the other bulk holds.    #
 # Note: This template expects the array and the materials to  #
 # be defined in the context (see details below).              #
@@ -24,8 +24,8 @@ def get_cell_height(lattice):
     return lattice["c"] * np.sqrt(1 - cosines @ cosines + 2 * cosines.prod()) / np.sqrt(1 - cosines[2] ** 2)
 
 
-# Find Block Averages
-# -------------------
+# Find Bulk Averages
+# ------------------
 interface_elements, left_elements, right_elements = [
     np.array([element["value"] for element in material["basis"]["elements"]])
     for material in (INTERFACE, BULK_LEFT, BULK_RIGHT)
@@ -43,11 +43,11 @@ for bulk_name, bulk, own_elements, other_elements in (
     own_only_elements = np.setdiff1d(own_elements, other_elements)
     marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)
     if marker_elements.size == 0:
-        raise ValueError("The two bulks hold the same elements: their blocks cannot be told apart.")
-    block_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])
-    # centre: the middle of the block's atoms (half a cell from their widest gap's), or of the other's widest gap
-    gaps = np.diff(block_heights, append=block_heights[0] + 1)
-    center = (block_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1
+        raise ValueError("The two bulks hold the same elements: their layers cannot be told apart.")
+    layer_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])
+    # centre: the middle of the layer's atoms (half a cell from their widest gap's), or of the other's widest gap
+    gaps = np.diff(layer_heights, append=layer_heights[0] + 1)
+    center = (layer_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1
     window = get_cell_height(bulk["lattice"]) / get_cell_height(INTERFACE["lattice"])
     in_window = np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2
     if not 0 < window < 1 or not in_window.any():

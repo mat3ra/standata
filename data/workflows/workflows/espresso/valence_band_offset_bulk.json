@@ -1,6 +1,6 @@
 {
     "_id": "48c72fc7-dfa5-5cbd-b755-9644db9b10d5",
-    "name": "Valence Band Offset (Block Average)",
+    "name": "Valence Band Offset (Bulk Average)",
     "subworkflows": [
         {
             "_id": "86c3fd14-fa43-530a-bc81-bb5c8e3eecc5",
@@ -2052,8 +2052,8 @@
             "isDraft": false
         },
         {
-            "_id": "059f5c20-b683-59b8-b6ce-ba0673c6e7f9",
-            "name": "Find ESP Block Averages",
+            "_id": "fc444d79-9bb5-5794-b62b-8500dbc4fe77",
+            "name": "Find ESP Bulk Averages",
             "application": {
                 "build": "GNU",
                 "hasAdvancedComputeOptions": false,
@@ -2079,7 +2079,7 @@
             "units": [
                 {
                     "type": "execution",
-                    "name": "Find Block Averages",
+                    "name": "Find Bulk Averages",
                     "head": true,
                     "results": [],
                     "monitors": [
@@ -2087,7 +2087,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "python-find-block-averages",
+                    "flowchartId": "python-find-bulk-averages",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -2119,8 +2119,8 @@
                         "executableName": "python",
                         "input": [
                             {
-                                "name": "find_block_averages.py",
-                                "templateName": "find_block_averages.py"
+                                "name": "find_bulk_averages.py",
+                                "templateName": "find_bulk_averages.py"
                             },
                             {
                                 "name": "requirements.txt",
@@ -2133,7 +2133,7 @@
                                 "name": "standard_output"
                             }
                         ],
-                        "name": "generic:processing:find_block_averages:numpy",
+                        "name": "generic:processing:find_bulk_averages:numpy",
                         "postProcessors": [],
                         "preProcessors": [],
                         "results": [],
@@ -2144,10 +2144,10 @@
                             "template": {
                                 "applicationName": "python",
                                 "applicationVersion": "*",
-                                "content": "# ----------------------------------------------------------- #\n# This script averages an array along c over each bulk block  #\n# of an interface, in a window as tall as that bulk's cell,   #\n# centred on the block's own atoms; with none, in the widest  #\n# gap between atoms of elements only the other bulk holds.    #\n# Note: This template expects the array and the materials to  #\n# be defined in the context (see details below).              #\n# ----------------------------------------------------------- #\nimport json\n\nimport numpy as np\n\n# Data From Context\n# -----------------\n# 'array_from_context': the profile along c of the interface, a 1D list sampled over its cell.\n# INTERFACE, BULK_LEFT, BULK_RIGHT: the materials assigned by preceding units.\n{% raw %}profile = np.array({{array_from_context}})\nINTERFACE, BULK_LEFT, BULK_RIGHT = json.loads(r\"\"\"{{ [INTERFACE, BULK_LEFT, BULK_RIGHT] | tojson }}\"\"\"){% endraw %}\n\n\ndef get_cell_height(lattice):\n    \"\"\"Cell height normal to a, b (Å): V / |a x b| from the lattice parameters.\"\"\"\n    cosines = np.cos(np.radians([lattice[\"alpha\"], lattice[\"beta\"], lattice[\"gamma\"]]))\n    return lattice[\"c\"] * np.sqrt(1 - cosines @ cosines + 2 * cosines.prod()) / np.sqrt(1 - cosines[2] ** 2)\n\n\n# Find Block Averages\n# -------------------\ninterface_elements, left_elements, right_elements = [\n    np.array([element[\"value\"] for element in material[\"basis\"][\"elements\"]])\n    for material in (INTERFACE, BULK_LEFT, BULK_RIGHT)\n]\ncoordinates = np.array([coordinate[\"value\"] for coordinate in INTERFACE[\"basis\"][\"coordinates\"]])\nif INTERFACE[\"basis\"][\"units\"] == \"cartesian\":\n    coordinates = coordinates @ np.linalg.inv([INTERFACE[\"lattice\"][\"vectors\"][axis] for axis in \"abc\"])\nheights = coordinates[:, 2] % 1\npositions = np.arange(len(profile)) / len(profile)\naverages = []\nfor bulk_name, bulk, own_elements, other_elements in (\n    (\"BULK_LEFT\", BULK_LEFT, left_elements, right_elements),\n    (\"BULK_RIGHT\", BULK_RIGHT, right_elements, left_elements),\n):\n    own_only_elements = np.setdiff1d(own_elements, other_elements)\n    marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)\n    if marker_elements.size == 0:\n        raise ValueError(\"The two bulks hold the same elements: their blocks cannot be told apart.\")\n    block_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])\n    # centre: the middle of the block's atoms (half a cell from their widest gap's), or of the other's widest gap\n    gaps = np.diff(block_heights, append=block_heights[0] + 1)\n    center = (block_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1\n    window = get_cell_height(bulk[\"lattice\"]) / get_cell_height(INTERFACE[\"lattice\"])\n    in_window = np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2\n    if not 0 < window < 1 or not in_window.any():\n        raise ValueError(\n            f\"{bulk_name} cell of {window:.3f} interface heights: must be inside (0, 1) and hold a sample.\"\n        )\n    averages.append(profile[in_window].mean())\n\n# print final values to standard output (STDOUT),\n# so that they can be read by a subsequent assignment unit (using value=STDOUT)\nprint(json.dumps({\"averages\": averages}, indent=4))\n",
+                                "content": "# ----------------------------------------------------------- #\n# This script averages an array along c over each layer of an #\n# interface, in a window as tall as that layer's bulk cell,   #\n# centred on the layer's own atoms; with none, in the widest  #\n# gap between atoms of elements only the other bulk holds.    #\n# Note: This template expects the array and the materials to  #\n# be defined in the context (see details below).              #\n# ----------------------------------------------------------- #\nimport json\n\nimport numpy as np\n\n# Data From Context\n# -----------------\n# 'array_from_context': the profile along c of the interface, a 1D list sampled over its cell.\n# INTERFACE, BULK_LEFT, BULK_RIGHT: the materials assigned by preceding units.\n{% raw %}profile = np.array({{array_from_context}})\nINTERFACE, BULK_LEFT, BULK_RIGHT = json.loads(r\"\"\"{{ [INTERFACE, BULK_LEFT, BULK_RIGHT] | tojson }}\"\"\"){% endraw %}\n\n\ndef get_cell_height(lattice):\n    \"\"\"Cell height normal to a, b (Å): V / |a x b| from the lattice parameters.\"\"\"\n    cosines = np.cos(np.radians([lattice[\"alpha\"], lattice[\"beta\"], lattice[\"gamma\"]]))\n    return lattice[\"c\"] * np.sqrt(1 - cosines @ cosines + 2 * cosines.prod()) / np.sqrt(1 - cosines[2] ** 2)\n\n\n# Find Bulk Averages\n# ------------------\ninterface_elements, left_elements, right_elements = [\n    np.array([element[\"value\"] for element in material[\"basis\"][\"elements\"]])\n    for material in (INTERFACE, BULK_LEFT, BULK_RIGHT)\n]\ncoordinates = np.array([coordinate[\"value\"] for coordinate in INTERFACE[\"basis\"][\"coordinates\"]])\nif INTERFACE[\"basis\"][\"units\"] == \"cartesian\":\n    coordinates = coordinates @ np.linalg.inv([INTERFACE[\"lattice\"][\"vectors\"][axis] for axis in \"abc\"])\nheights = coordinates[:, 2] % 1\npositions = np.arange(len(profile)) / len(profile)\naverages = []\nfor bulk_name, bulk, own_elements, other_elements in (\n    (\"BULK_LEFT\", BULK_LEFT, left_elements, right_elements),\n    (\"BULK_RIGHT\", BULK_RIGHT, right_elements, left_elements),\n):\n    own_only_elements = np.setdiff1d(own_elements, other_elements)\n    marker_elements = own_only_elements if own_only_elements.size else np.setdiff1d(other_elements, own_elements)\n    if marker_elements.size == 0:\n        raise ValueError(\"The two bulks hold the same elements: their layers cannot be told apart.\")\n    layer_heights = np.sort(heights[np.isin(interface_elements, marker_elements)])\n    # centre: the middle of the layer's atoms (half a cell from their widest gap's), or of the other's widest gap\n    gaps = np.diff(layer_heights, append=layer_heights[0] + 1)\n    center = (layer_heights[np.argmax(gaps)] + gaps.max() / 2 + (0.5 if own_only_elements.size else 0)) % 1\n    window = get_cell_height(bulk[\"lattice\"]) / get_cell_height(INTERFACE[\"lattice\"])\n    in_window = np.abs((positions - center + 0.5) % 1 - 0.5) <= window / 2\n    if not 0 < window < 1 or not in_window.any():\n        raise ValueError(\n            f\"{bulk_name} cell of {window:.3f} interface heights: must be inside (0, 1) and hold a sample.\"\n        )\n    averages.append(profile[in_window].mean())\n\n# print final values to standard output (STDOUT),\n# so that they can be read by a subsequent assignment unit (using value=STDOUT)\nprint(json.dumps({\"averages\": averages}, indent=4))\n",
                                 "contextProviders": [],
                                 "executableName": "python",
-                                "name": "find_block_averages.py",
+                                "name": "find_bulk_averages.py",
                                 "schemaVersion": "2022.8.16"
                             },
                             "rendered": "",
@@ -2180,7 +2180,7 @@
                     "input": [
                         {
                             "name": "STDOUT",
-                            "scope": "python-find-block-averages"
+                            "scope": "python-find-bulk-averages"
                         }
                     ],
                     "results": [],
@@ -2404,7 +2404,7 @@
         },
         {
             "type": "subworkflow",
-            "name": "Find ESP Block Averages",
+            "name": "Find ESP Bulk Averages",
             "results": [],
             "monitors": [],
             "preProcessors": [],
@@ -2412,8 +2412,8 @@
             "status": "idle",
             "statusTrack": [],
             "tags": [],
-            "_id": "059f5c20-b683-59b8-b6ce-ba0673c6e7f9",
-            "flowchartId": "6183b37d-d549-5408-bc7b-e6214d857192",
+            "_id": "fc444d79-9bb5-5794-b62b-8500dbc4fe77",
+            "flowchartId": "31310856-74df-5645-b5cc-c15e8f3dc181",
             "schemaVersion": "2022.8.16",
             "isDefault": false
         },
