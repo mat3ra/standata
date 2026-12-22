@@ -32,8 +32,6 @@ describe("Q3 Workflows", () => {
         const [scfNscfSubworkflow] = densityOfStatesWorkflow.subworkflows;
         expect(scfNscfSubworkflow.application.name).to.equal("q3");
         expect(scfNscfSubworkflow.units.map((unit) => unit.name)).to.deep.equal([
-            "io-material",
-            "assign-material",
             "q3_scf",
             "q3_nscf",
         ]);

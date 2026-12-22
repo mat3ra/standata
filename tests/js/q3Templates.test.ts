@@ -54,6 +54,30 @@ describe("Q3 Template Rendering", () => {
         });
     });
 
+    it("renders the job's material into material.json at workflow render time", () => {
+        const materialDocument = {
+            name: "Si",
+            lattice: { a: 3.867, b: 3.867, c: 3.867, alpha: 60, beta: 60, gamma: 60, type: "FCC" },
+            basis: {
+                units: "crystal",
+                elements: [
+                    { id: 0, value: "Si" },
+                    { id: 1, value: "Si" },
+                ],
+                coordinates: [
+                    { id: 0, value: [0, 0, 0] },
+                    { id: 1, value: [0.25, 0.25, 0.25] },
+                ],
+            },
+        };
+        // Job.render passes a made Material instance; dump serializes it through toJSON.
+        const material = { toJSON: () => materialDocument };
+
+        const renderedInput = environment.getTemplate("material.inp").render({ material });
+
+        expect(JSON.parse(renderedInput)).to.deep.equal(materialDocument);
+    });
+
     it("renders the full Monkhorst-Pack grid as the NSCF k-point list", () => {
         const template = environment.getTemplate("nscf.inp");
         const renderedInput = template.render({
