@@ -21,7 +21,7 @@
             "name": "Work Function",
             "type": "assignment",
             "operand": "WORK_FUNCTION",
-            "value": "max(array_from_context) - fermi_energy",
+            "value": "max(averaged_electrostatic_potential) - fermi_energy",
             "input": [
                 {
                     "name": "fermi_energy",

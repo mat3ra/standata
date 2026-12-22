@@ -16,5 +16,10 @@ units:
         config:
           attributes:
             flowchartId: pw-scf
+      - index: 4
+        type: assignment
+        config:
+          attributes:
+            operand: averaged_electrostatic_potential
   - name: work_function
     type: subworkflow
