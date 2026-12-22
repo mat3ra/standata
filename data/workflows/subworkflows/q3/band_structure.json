@@ -180,7 +180,7 @@
                     "template": {
                         "applicationName": "q3",
                         "applicationVersion": "*",
-                        "content": "{% raw %}{{ MATERIAL | default({}) | tojson }}{% endraw %}\n",
+                        "content": "{{ material | dump | safe }}\n",
                         "contextProviders": [],
                         "executableName": "q3",
                         "name": "material.json",
@@ -294,7 +294,7 @@
                     "template": {
                         "applicationName": "q3",
                         "applicationVersion": "*",
-                        "content": "{% raw %}{{ MATERIAL | default({}) | tojson }}{% endraw %}\n",
+                        "content": "{{ material | dump | safe }}\n",
                         "contextProviders": [],
                         "executableName": "q3",
                         "name": "material.json",
