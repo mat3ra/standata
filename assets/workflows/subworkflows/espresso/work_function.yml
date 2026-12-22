@@ -1,5 +1,6 @@
 # Note: this subworkflow is NOT self-sufficient!
-# It expects averaged_electrostatic_potential (macroscopically averaged ESP, eV) and reads fermi_energy from the pw-scf unit.
+# It expects averaged_electrostatic_potential (macroscopically averaged ESP, eV)
+# and reads fermi_energy from the pw-scf unit.
 application:
   name: python
   version: 3.10.13
