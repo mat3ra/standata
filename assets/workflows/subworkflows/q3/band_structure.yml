@@ -1,0 +1,19 @@
+application:
+  name: q3
+  version: '2026.11.26-0'
+method:
+  name: PseudopotentialMethod
+model:
+  name: DFTModel
+name: Band Structure
+units:
+  - config:
+      execName: q3
+      flavorName: q3_scf
+      name: q3_scf
+    type: executionBuilder
+  - config:
+      execName: q3
+      flavorName: q3_bands
+      name: q3_bands
+    type: executionBuilder

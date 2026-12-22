@@ -16,6 +16,15 @@
   applicationName: q3
   executableName: q3
 
+- content: !readFile "input_files_templates/q3/bands.inp"
+  name: q3_bands.yml
+  contextProviders:
+    - name: Q3InputDataManager
+    - name: KPathFormDataManager
+    - name: PlanewaveCutoffDataManager
+  applicationName: q3
+  executableName: q3
+
 - content: !readFile "input_files_templates/q3/material.inp"
   name: material.json
   contextProviders: []

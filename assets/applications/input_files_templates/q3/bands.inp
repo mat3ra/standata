@@ -1,0 +1,60 @@
+{#- Band structure: a non-self-consistent run along a high-symmetry path, on the effective potential
+    of a preceding q3 SCF run (same prefix and outdir, so the engine finds
+    <outdir>/<prefix>.save/effective-potential.q3cp).
+    The path comes from the unit's k-path (KPathFormDataManager): each vertex carries its label, its
+    crystal coordinates, and `steps`, the number of points on the segment that starts there (as in
+    pw.x's K_POINTS crystal_b). The q3 engine generates no k-points for an NSCF run, so the path is
+    laid out here as control.kpoints_list: each segment's start vertex and the steps toward the next
+    vertex, never the next vertex itself, then the final vertex once. control.band_path and
+    control.band_path_points_per_segment describe the same path, one count per segment, so the
+    engine knows where each segment starts and does not carry wavefunctions across a corner.
+    Every point weighs 1: a path traces lines through the zone rather than sampling it. #}
+material: material.json
+
+method:
+  type: pseudopotential
+  subtype: ultrasoft
+
+  pseudopotentials:
+{%- for specie in input.ATOMIC_SPECIES %}
+    {{ specie.X }}: {{ specie.PseudoPot_X }}
+{%- endfor %}
+
+  cutoffs:
+    wavefunction: {{ cutoffs.wavefunction }}
+    density: {{ cutoffs.density }}
+
+  scf:
+    convergence_threshold: 1.0e-9
+    max_iterations: 100
+
+    smearing:
+      type: gaussian
+      degauss: 0.02
+
+    mixing:
+      beta: 0.3
+      mode: broyden
+
+control:
+  calculation: nscf
+  prefix: q3
+  outdir: ./outdir/
+  band_path:
+{%- for vertex in kpath %}
+    - label: "{{ vertex.point }}"
+      coordinates: [{{ vertex.coordinates[0] | sprintf("%.9f") }}, {{ vertex.coordinates[1] | sprintf("%.9f") }}, {{ vertex.coordinates[2] | sprintf("%.9f") }}]
+{%- endfor %}
+  band_path_points_per_segment: [{% for vertex in kpath %}{% if not loop.last %}{{ vertex.steps }}{% if loop.revindex > 2 %}, {% endif %}{% endif %}{% endfor %}]
+  kpoints_list:
+{%- for vertex in kpath %}
+{%- if not loop.last %}
+{%- set next_vertex = kpath[loop.index] %}
+{%- for step in range(vertex.steps) %}
+{%- set fraction = step / vertex.steps %}
+    - [{{ (vertex.coordinates[0] + fraction * (next_vertex.coordinates[0] - vertex.coordinates[0])) | sprintf("%.9f") }}, {{ (vertex.coordinates[1] + fraction * (next_vertex.coordinates[1] - vertex.coordinates[1])) | sprintf("%.9f") }}, {{ (vertex.coordinates[2] + fraction * (next_vertex.coordinates[2] - vertex.coordinates[2])) | sprintf("%.9f") }}, 1.0]
+{%- endfor %}
+{%- else %}
+    - [{{ vertex.coordinates[0] | sprintf("%.9f") }}, {{ vertex.coordinates[1] | sprintf("%.9f") }}, {{ vertex.coordinates[2] | sprintf("%.9f") }}, 1.0]
+{%- endif %}
+{%- endfor %}
