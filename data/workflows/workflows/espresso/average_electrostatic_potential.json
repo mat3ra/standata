@@ -39,9 +39,28 @@
             },
             "units": [
                 {
+                    "name": "Set Material Index",
+                    "type": "assignment",
+                    "operand": "MATERIAL_INDEX",
+                    "value": 0,
+                    "input": [],
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "flowchartId": "2d360607-c739-54ad-97a0-8a83f0971f2c",
+                    "head": true,
+                    "next": "9fc7a088-5533-5f70-bb33-f676ec65f565",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
                     "type": "execution",
                     "name": "pw_scf",
-                    "head": true,
+                    "head": false,
                     "results": [
                         {
                             "name": "atomic_forces"

@@ -5,6 +5,7 @@
 # and reads fermi_energy from the interface pw_scf unit (pw-scf-interface).
 # SEMICONDUCTOR_ESP_MINIMUM_INDEX selects the same semiconductor plane in both ESP profiles:
 # -1 (outermost minimum) when the semiconductor is the film, 0 when it is the substrate.
+# The Block Average workflow (schottky_barrier_bulk) replaces units 0, 2 and 3 by index: keep their order.
 application:
   name: python
   version: 3.10.13
