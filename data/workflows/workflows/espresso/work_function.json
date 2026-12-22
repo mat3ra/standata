@@ -359,7 +359,7 @@
                 {
                     "name": "Set Macroscopically Averaged ESP Data",
                     "type": "assignment",
-                    "operand": "averaged_electrostatic_potential",
+                    "operand": "array_from_context",
                     "value": "average_potential_profile['yDataSeries'][1]",
                     "input": [
                         {
@@ -415,11 +415,15 @@
                     "name": "Work Function",
                     "type": "assignment",
                     "operand": "WORK_FUNCTION",
-                    "value": "max(averaged_electrostatic_potential) - fermi_energy",
+                    "value": "max(average_potential_profile['yDataSeries'][1]) - fermi_energy",
                     "input": [
                         {
                             "name": "fermi_energy",
                             "scope": "pw-scf"
+                        },
+                        {
+                            "name": "average_potential_profile",
+                            "scope": "average-electrostatic-potential"
                         }
                     ],
                     "results": [

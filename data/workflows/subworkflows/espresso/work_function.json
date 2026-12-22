@@ -21,11 +21,15 @@
             "name": "Work Function",
             "type": "assignment",
             "operand": "WORK_FUNCTION",
-            "value": "max(averaged_electrostatic_potential) - fermi_energy",
+            "value": "max(average_potential_profile['yDataSeries'][1]) - fermi_energy",
             "input": [
                 {
                     "name": "fermi_energy",
                     "scope": "pw-scf"
+                },
+                {
+                    "name": "average_potential_profile",
+                    "scope": "average-electrostatic-potential"
                 }
             ],
             "results": [
