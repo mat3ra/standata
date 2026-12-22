@@ -57,11 +57,6 @@ describe("Q3 Workflows", () => {
         expect(subworkflow.name).to.equal("Band Structure");
         expect(subworkflow.application.name).to.equal("q3");
         expect(subworkflow.model.method.type).to.equal("pseudopotential");
-        expect(subworkflow.units.map((unit) => unit.name)).to.deep.equal([
-            "io-material",
-            "assign-material",
-            "q3_scf",
-            "q3_bands",
-        ]);
+        expect(subworkflow.units.map((unit) => unit.name)).to.deep.equal(["q3_scf", "q3_bands"]);
     });
 });
