@@ -238,7 +238,7 @@ entities:
       - non-magnetic
       - nitride
       - ceramic
-  - filename: TiN-[Titanium_Nitride]-CUB_[Fm-3m]_3D_[Bulk]-[mp-492].json
+  - filename: TiN-[Titanium_Nitride]-FCC_[Fm-3m]_3D_[Bulk]-[mp-492].json
     categories:
       - 3D
       - bulk
@@ -252,7 +252,7 @@ entities:
       - bulk
       - insulator
       - non-magnetic
-  - filename: Pt-[Platinum]-CUB_[Fm-3m]_3D_[Bulk]-[mp-126].json
+  - filename: Pt-[Platinum]-FCC_[Fm-3m]_3D_[Bulk]-[mp-126].json
     categories:
       - 3D
       - bulk
@@ -313,7 +313,7 @@ entities:
       - insulator
       - non-magnetic
       - oxide
-  - filename: HfO2-[Hafnium_IV_Oxide]-CUB_[Fm-3m]_3D_[Bulk]-[mp-550893].json
+  - filename: HfO2-[Hafnium_IV_Oxide]-FCC_[Fm-3m]_3D_[Bulk]-[mp-550893].json
     categories:
       - 3D
       - bulk
