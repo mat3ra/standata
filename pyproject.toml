@@ -20,6 +20,7 @@ dependencies = [
     "pandas",
     "typer",
     "pydantic",
+    "mat3ra-utils",
 ]
 
 [project.optional-dependencies]
@@ -40,7 +41,6 @@ tests = [
     "gradio",
     "pydantic",
     "mat3ra-esse",
-    "mat3ra-utils",
     "jinja2"
 ]
 all = [
