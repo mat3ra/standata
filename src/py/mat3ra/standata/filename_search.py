@@ -1,56 +1,69 @@
 import re
 from pathlib import Path
 from typing import List, Optional, Tuple
+from urllib.parse import unquote
 
-NON_ALPHANUMERIC = re.compile(r"[\W_]+")
+WORD_PATTERN = re.compile(r"[^\W_]+")
 
 
-def canonicalize(text: str) -> str:
+def _split_into_words(text: str) -> List[str]:
     """
-    Returns ``text`` lowercased with every run of non-alphanumeric characters collapsed to a
-    single underscore.
-
-    This equates case and separator variants ("Band Gap", "band-gap", "band_gap"). Unicode letters and digits are
-    preserved as content; only punctuation and whitespace act as separators.
+    Returns the words of ``text``: runs of letters and digits, split at anything else
+    ("TiN-[Titanium_Nitride]" -> ["TiN", "Titanium", "Nitride"]).
     """
-    return NON_ALPHANUMERIC.sub("_", text.casefold()).strip("_")
+    return WORD_PATTERN.findall(text)
 
 
-def _match_sort_key(canonical_query: str, filename: str) -> Optional[Tuple[int, int, str]]:
+def _has_capital_letter(word: str) -> bool:
+    return any(character.isupper() for character in word)
+
+
+def _words_match(query_word: str, name_word: str) -> bool:
     """
-    Returns a sort key ranking ``filename`` against a canonicalized query, or ``None`` when the
-    query is absent from the filename.
+    Returns whether a query word equals a word of a name.
 
-    Matches are ordered by decreasing strength: an exact name match (0), a whole-token match (1),
-    then a bare substring match (2). Within a rank, shorter names sort first, then filenames
-    alphabetically, giving a deterministic order.
+    Letter case counts only when both words contain capitals ("smart case"): chemical formulas are
+    case-sensitive, so "TiN" never matches "Tin" (Sn) and "Co" never matches "CO", while "silicon"
+    still matches "Silicon" and "Band Gap" matches "band_gap".
     """
-    name = canonicalize(Path(filename).stem)
-    if canonical_query == name:
-        rank = 0
-    elif f"_{canonical_query}_" in f"_{name}_":  # underscore padding restricts this to whole tokens
-        rank = 1
-    elif canonical_query in name:
-        rank = 2
-    else:
+    if _has_capital_letter(query_word) and _has_capital_letter(name_word):
+        return query_word == name_word
+    return query_word.casefold() == name_word.casefold()
+
+
+def _match_sort_key(query_words: List[str], filename: str) -> Optional[Tuple[int, int, str]]:
+    """
+    Returns a sort key ranking ``filename`` against the query words, or ``None`` unless every query
+    word equals a word of the filename, its directory and extension included.
+
+    Names with fewer words beyond the query rank first, so an exact name wins ("band_gap" before
+    "band_gap_dos_hse"). Then shorter names, then filenames alphabetically, giving a deterministic order.
+    """
+    filename_words = _split_into_words(unquote(filename))
+    if not all(any(_words_match(query_word, word) for word in filename_words) for query_word in query_words):
         return None
-    return rank, len(name), filename
+    name = unquote(Path(filename).stem)
+    unmatched_word_count = sum(
+        not any(_words_match(query_word, word) for query_word in query_words) for word in _split_into_words(name)
+    )
+    return unmatched_word_count, len(name), filename
 
 
 def rank_filenames(query: str, filenames: List[str]) -> List[str]:
     """
-    Returns ``filenames`` ordered by descending relevance to ``query``, best match first.
+    Returns the filenames matching ``query``, best match first.
 
-    Non-matching filenames are omitted, and an empty or separator-only query yields an empty list.
-    The ordering is deterministic, so a caller that keeps only the first result gets a stable,
-    intent-aligned match instead of one that depends on catalog order.
+    A filename matches when every word of the query equals one of its words, in any order. Words are
+    whole, never substrings ("O2" does not find "SiO2", "Ge" does not find "SiGe"), and punctuation only
+    separates them, so "HfO2 MCL", "MCL, HfO2" and "HfO2.*MCL" are the same query. Letter case counts when
+    both words have capitals (see ``_words_match``). Encoded characters in filenames are decoded first,
+    so "P2_1/c" finds "P2_1%2Fc".
 
-    A trailing file extension in the query is ignored so that filename-style queries
-    ("formation_energy.json") and bare-name queries ("formation_energy") behave identically:
-    candidates are ranked on ``Path(filename).stem``, so the query is stemmed the same way.
+    A file extension is a word like any other: "band_gap.json" and "band_gap" find the same files in the
+    same order. An empty or punctuation-only query matches nothing.
     """
-    canonical_query = canonicalize(Path(query).stem)
-    if not canonical_query:
+    query_words = _split_into_words(query)
+    if not query_words:
         return []
-    matches = (_match_sort_key(canonical_query, filename) for filename in filenames)
+    matches = (_match_sort_key(query_words, filename) for filename in filenames)
     return [filename for *_, filename in sorted(match for match in matches if match is not None)]
