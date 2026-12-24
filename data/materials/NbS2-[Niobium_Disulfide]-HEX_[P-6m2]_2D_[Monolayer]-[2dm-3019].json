@@ -54,9 +54,7 @@
         ]
       }
     ],
-    "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "units": "crystal"
   },
   "external": {
     "id": "2dm-3019",

@@ -1,6 +1,6 @@
 {
     "_id": "48c72fc7-dfa5-5cbd-b755-9644db9b10d5",
-    "name": "Schottky Barrier Height",
+    "name": "Schottky Barrier Height (Potential Minima)",
     "subworkflows": [
         {
             "_id": "86c3fd14-fa43-530a-bc81-bb5c8e3eecc5",
@@ -39,9 +39,28 @@
             },
             "units": [
                 {
+                    "name": "Set Material Index",
+                    "type": "assignment",
+                    "operand": "MATERIAL_INDEX",
+                    "value": 0,
+                    "input": [],
+                    "results": [],
+                    "monitors": [],
+                    "preProcessors": [],
+                    "postProcessors": [],
+                    "status": "idle",
+                    "statusTrack": [],
+                    "tags": [],
+                    "flowchartId": "2d360607-c739-54ad-97a0-8a83f0971f2c",
+                    "head": true,
+                    "next": "pw-scf-interface",
+                    "schemaVersion": "2022.8.16",
+                    "isDefault": false
+                },
+                {
                     "type": "execution",
                     "name": "pw_scf",
-                    "head": true,
+                    "head": false,
                     "results": [
                         {
                             "name": "atomic_forces"
@@ -248,7 +267,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "average-electrostatic-potential-interface",
+                    "next": "average-electrostatic-potential",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -266,7 +285,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "average-electrostatic-potential-interface",
+                    "flowchartId": "average-electrostatic-potential",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -345,7 +364,7 @@
                     "input": [
                         {
                             "name": "average_potential_profile",
-                            "scope": "average-electrostatic-potential-interface"
+                            "scope": "average-electrostatic-potential"
                         }
                     ],
                     "results": [],
@@ -562,9 +581,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "23dd6295-604a-59ed-a141-c146ee82fcaa",
+                    "flowchartId": "8489d851-3090-5fe1-a30e-83285621416d",
                     "head": true,
-                    "next": "9fc7a088-5533-5f70-bb33-f676ec65f565",
+                    "next": "64062be6-2e1b-54ff-84e0-eb6710cfc839",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -603,7 +622,7 @@
                             "name": "convergence_electronic"
                         }
                     ],
-                    "flowchartId": "9fc7a088-5533-5f70-bb33-f676ec65f565",
+                    "flowchartId": "64062be6-2e1b-54ff-84e0-eb6710cfc839",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -701,7 +720,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "pw-bands-calculate-band-gap",
+                    "next": "69937401-8be4-5a5b-b989-eaf474a4389b",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -719,7 +738,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "pw-bands-calculate-band-gap",
+                    "flowchartId": "69937401-8be4-5a5b-b989-eaf474a4389b",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -796,7 +815,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "next": "bb86c522-7035-5832-a719-63d4299afc70",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -808,7 +827,7 @@
                     "input": [
                         {
                             "name": "band_gaps",
-                            "scope": "pw-bands-calculate-band-gap"
+                            "scope": "69937401-8be4-5a5b-b989-eaf474a4389b"
                         }
                     ],
                     "results": [],
@@ -818,9 +837,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "a667d9fd-35d5-5897-be0e-fa0247233649",
+                    "flowchartId": "bb86c522-7035-5832-a719-63d4299afc70",
                     "head": false,
-                    "next": "08819369-b541-5b51-8a40-0ee135039482",
+                    "next": "844e737f-263f-5e74-bc7e-24cac1233674",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -837,9 +856,9 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "08819369-b541-5b51-8a40-0ee135039482",
+                    "flowchartId": "844e737f-263f-5e74-bc7e-24cac1233674",
                     "head": false,
-                    "next": "771fbb40-ea80-5ba4-ae3f-6cd9a56c26e2",
+                    "next": "5de1f0b0-cc7b-5d90-8208-cc154fdd32e1",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -853,7 +872,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "771fbb40-ea80-5ba4-ae3f-6cd9a56c26e2",
+                    "flowchartId": "5de1f0b0-cc7b-5d90-8208-cc154fdd32e1",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -916,7 +935,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "b1bb2b3e-3197-5bcd-85b0-959cc357c8d3",
+                    "next": "0a5c43b1-052b-59dc-a2b4-33677f788b14",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -930,7 +949,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "b1bb2b3e-3197-5bcd-85b0-959cc357c8d3",
+                    "flowchartId": "0a5c43b1-052b-59dc-a2b4-33677f788b14",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -993,7 +1012,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "average-electrostatic-potential",
+                    "next": "29b18125-930f-5691-927c-10a8abc52856",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1011,7 +1030,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "average-electrostatic-potential",
+                    "flowchartId": "29b18125-930f-5691-927c-10a8abc52856",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1078,7 +1097,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "c6c11873-91d7-5422-8302-3dcc1ce971e9",
+                    "next": "aebc3dd7-99a1-5812-8196-67abc07a453b",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1090,7 +1109,7 @@
                     "input": [
                         {
                             "name": "average_potential_profile",
-                            "scope": "average-electrostatic-potential"
+                            "scope": "29b18125-930f-5691-927c-10a8abc52856"
                         }
                     ],
                     "results": [],
@@ -1100,7 +1119,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "c6c11873-91d7-5422-8302-3dcc1ce971e9",
+                    "flowchartId": "aebc3dd7-99a1-5812-8196-67abc07a453b",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
@@ -1145,7 +1164,7 @@
                             "name": "standard_output"
                         }
                     ],
-                    "flowchartId": "python-find-extrema-semiconductor",
+                    "flowchartId": "f3de63bc-e772-5b59-a4d4-9b765bca0a40",
                     "preProcessors": [],
                     "postProcessors": [],
                     "status": "idle",
@@ -1226,7 +1245,7 @@
                         }
                     ],
                     "context": [],
-                    "next": "8fce780b-5555-5b73-b3d1-1bb24a4c759d",
+                    "next": "6fe5bbf5-8294-548c-bcf0-9df547ad5a4c",
                     "schemaVersion": "2022.8.16",
                     "isDefault": false
                 },
@@ -1238,7 +1257,7 @@
                     "input": [
                         {
                             "name": "STDOUT",
-                            "scope": "python-find-extrema-semiconductor"
+                            "scope": "f3de63bc-e772-5b59-a4d4-9b765bca0a40"
                         }
                     ],
                     "results": [],
@@ -1248,7 +1267,7 @@
                     "status": "idle",
                     "statusTrack": [],
                     "tags": [],
-                    "flowchartId": "8fce780b-5555-5b73-b3d1-1bb24a4c759d",
+                    "flowchartId": "6fe5bbf5-8294-548c-bcf0-9df547ad5a4c",
                     "head": false,
                     "schemaVersion": "2022.8.16",
                     "isDefault": false

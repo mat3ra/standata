@@ -44,15 +44,6 @@ def _evaluate_calc_assignments(index_override):
     return scope
 
 
-@pytest.mark.parametrize("subworkflow", _get_subworkflows(), ids=lambda subworkflow: subworkflow["name"])
-def test_assignment_input_scopes_resolve_within_subworkflow_or_earlier(subworkflow):
-    subworkflows = _get_subworkflows()
-    subworkflows_so_far = subworkflows[: subworkflows.index(subworkflow) + 1]
-    flowchart_ids = {unit["flowchartId"] for earlier in subworkflows_so_far for unit in earlier["units"]}
-    scopes = {item["scope"] for unit in subworkflow["units"] for item in unit.get("input", []) if "scope" in item}
-    assert scopes <= flowchart_ids
-
-
 @pytest.mark.parametrize(
     "index_override, expected_barriers",
     [

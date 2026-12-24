@@ -8,6 +8,11 @@ model:
 name: Average Electrostatic Potential
 units:
   - config:
+      name: Set Material Index
+      operand: MATERIAL_INDEX
+      value: 0
+    type: assignment
+  - config:
       execName: pw.x
       flavorName: pw_scf
       name: pw_scf

@@ -90,9 +90,7 @@
         ]
       }
     ],
-    "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "units": "crystal"
   },
   "external": {
     "id": "mp-2657",

@@ -498,9 +498,7 @@
         ]
       }
     ],
-    "units": "crystal",
-    "constraints": [],
-    "labels": []
+    "units": "crystal"
   },
   "external": {
     "id": "mp-1559",

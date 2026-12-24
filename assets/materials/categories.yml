@@ -274,6 +274,14 @@ entities:
       - non-magnetic
       - oxide
       - glass
+  - filename: SiO2-[Beta_Cristobalite]-FCC_[Fd-3m]_3D_[Bulk]-[mp-8352].json
+    categories:
+      - 3D
+      - bulk
+      - insulator
+      - non-magnetic
+      - oxide
+      - glass
   - filename: Si-[Silicon_(100)_surface_(reconstructed)]-TRI_[P1]_2D_[Surface]-[mavrl-si-100-r].json
     categories:
       - 2D
@@ -409,7 +417,7 @@ entities:
       - metal
       - non-magnetic
       - metals & alloys
-  - filename: N2-[Nitrogen]-FCC_[P2_13]_3D_[Bulk]-[mp-154].json
+  - filename: N2-[Nitrogen]-CUB_[P2_13]_3D_[Bulk]-[mp-154].json
     categories:
       - 3D
       - bulk
@@ -461,7 +469,7 @@ entities:
       - metal
       - non-magnetic
       - metals & alloys
-  - filename: Te-[Tellurium]-RHL_[P3_121]_3D_[Bulk]-[mp-19].json
+  - filename: Te-[Tellurium]-HEX_[P3_121]_3D_[Bulk]-[mp-19].json
     categories:
       - 3D
       - bulk
