@@ -34,6 +34,7 @@ categories:
     - total_force
     - valence_band_offset
     - wavefunction_amplitude
+    - work_function
     - workflow:pyml_predict
     - zero_point_energy
   tags:
@@ -454,6 +455,18 @@ entities:
       - wavefunction_amplitude
       - wfn
       - wfn_plot
+  - filename: espresso/work_function.json
+    categories:
+      - atomic_forces
+      - average_potential_profile
+      - espresso
+      - fermi_energy
+      - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
+      - work_function
   - filename: espresso/zero_point_energy.json
     categories:
       - atomic_forces
