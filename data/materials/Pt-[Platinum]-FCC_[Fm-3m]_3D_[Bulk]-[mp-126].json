@@ -1,0 +1,49 @@
+{
+  "name": "Pt, Platinum, FCC (Fm-3m) 3D (Bulk), mp-126",
+  "lattice": {
+    "a": 2.788228,
+    "b": 2.788228,
+    "c": 2.788228,
+    "alpha": 60.0,
+    "beta": 60.0,
+    "gamma": 60.0,
+    "units": {
+      "length": "angstrom",
+      "angle": "degree"
+    },
+    "type": "FCC"
+  },
+  "basis": {
+    "elements": [
+      {
+        "id": 0,
+        "value": "Pt"
+      }
+    ],
+    "coordinates": [
+      {
+        "id": 0,
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "units": "crystal"
+  },
+  "external": {
+    "id": "mp-126",
+    "source": "MaterialsProject",
+    "doi": "10.17188/1204433",
+    "url": "https://next-gen.materialsproject.org/materials/mp-126",
+    "origin": true
+  },
+  "isNonPeriodic": false,
+  "metadata": {
+    "element": "Pt"
+  },
+  "tags": [
+    "elemental"
+  ]
+}

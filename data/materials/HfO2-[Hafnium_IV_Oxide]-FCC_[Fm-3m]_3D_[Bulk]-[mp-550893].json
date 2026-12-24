@@ -1,0 +1,67 @@
+{
+  "name": "HfO2, Hafnium IV Oxide, FCC (Fm-3m) 3D (Bulk), mp-550893",
+  "lattice": {
+    "a": 3.558274,
+    "b": 3.558274,
+    "c": 3.558274,
+    "alpha": 60.0,
+    "beta": 60.0,
+    "gamma": 60.0,
+    "units": {
+      "length": "angstrom",
+      "angle": "degree"
+    },
+    "type": "FCC"
+  },
+  "basis": {
+    "elements": [
+      {
+        "id": 0,
+        "value": "Hf"
+      },
+      {
+        "id": 1,
+        "value": "O"
+      },
+      {
+        "id": 2,
+        "value": "O"
+      }
+    ],
+    "coordinates": [
+      {
+        "id": 0,
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": 1,
+        "value": [
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "id": 2,
+        "value": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      }
+    ],
+    "units": "crystal"
+  },
+  "external": {
+    "id": "mp-550893",
+    "source": "MaterialsProject",
+    "doi": "10.17188/1267443",
+    "url": "https://next-gen.materialsproject.org/materials/mp-550893",
+    "origin": true
+  },
+  "isNonPeriodic": false
+}
