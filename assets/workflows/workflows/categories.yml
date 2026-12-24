@@ -34,6 +34,7 @@ categories:
     - total_force
     - valence_band_offset
     - wavefunction_amplitude
+    - work_function
     - workflow:pyml_predict
     - zero_point_energy
   tags:
@@ -354,6 +355,20 @@ entities:
     categories:
       - band_structure
       - espresso
+  - filename: espresso/schottky_barrier_bulk.json
+    categories:
+      - atomic_forces
+      - average_potential_profile
+      - band_gaps
+      - espresso
+      - fermi_energy
+      - pressure
+      - schottky_barrier_height_n
+      - schottky_barrier_height_p
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
   - filename: espresso/schottky_barrier.json
     categories:
       - atomic_forces
@@ -390,6 +405,19 @@ entities:
       - total_energy
       - total_energy_contributions
       - total_force
+  - filename: espresso/valence_band_offset_bulk.json
+    categories:
+      - atomic_forces
+      - average_potential_profile
+      - band_gaps
+      - espresso
+      - fermi_energy
+      - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
+      - valence_band_offset
   - filename: espresso/valence_band_offset.json
     categories:
       - atomic_forces
@@ -429,6 +457,18 @@ entities:
       - wavefunction_amplitude
       - wfn
       - wfn_plot
+  - filename: espresso/work_function.json
+    categories:
+      - atomic_forces
+      - average_potential_profile
+      - espresso
+      - fermi_energy
+      - pressure
+      - stress_tensor
+      - total_energy
+      - total_energy_contributions
+      - total_force
+      - work_function
   - filename: espresso/zero_point_energy.json
     categories:
       - atomic_forces
