@@ -11,28 +11,28 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 0.9999,
           "orbitalIndex": 4
         }
       ],
@@ -79,14 +79,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -133,14 +133,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -187,21 +187,21 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         }
       ],
@@ -248,29 +248,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 4
+          "occupation": 11.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -316,14 +309,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -370,14 +363,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -424,28 +417,28 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 4
         }
       ],
@@ -492,29 +485,36 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 7,
+          "occupation": 5.0,
           "orbitalIndex": 4
+        },
+        {
+          "orbitalName": "6D",
+          "principalNumber": 6,
+          "angularMomentum": 2,
+          "occupation": 2.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -560,14 +560,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -614,14 +614,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -668,14 +668,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -722,21 +722,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 3
         }
       ],
@@ -783,14 +783,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -837,35 +837,35 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 5
         }
       ],
@@ -912,21 +912,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 3
         }
       ],
@@ -973,14 +973,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -1024,32 +1024,39 @@
       "path": "at/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 5,
-          "orbitalIndex": 4
+          "occupation": 5.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -1095,14 +1102,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -1149,14 +1156,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -1200,24 +1207,24 @@
       "path": "au/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 11.0,
           "orbitalIndex": 3
         }
       ],
@@ -1264,14 +1271,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -1318,14 +1325,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -1372,14 +1379,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -1426,14 +1433,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -1480,21 +1487,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "5D",
+          "principalNumber": 5,
+          "angularMomentum": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -1541,21 +1548,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.999,
           "orbitalIndex": 3
         }
       ],
@@ -1602,7 +1609,7 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.9999,
           "orbitalIndex": 1
         }
       ],
@@ -1649,7 +1656,7 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.9999,
           "orbitalIndex": 1
         }
       ],
@@ -1696,14 +1703,14 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "2S",
+          "orbitalName": "2P",
           "principalNumber": 2,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "angularMomentum": 1,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -1750,14 +1757,14 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.9999,
           "orbitalIndex": 2
         }
       ],
@@ -1804,14 +1811,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -1855,31 +1862,31 @@
       "path": "bi/lda/pz/vasp/5.4/paw/d/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 4
         }
       ],
@@ -1926,21 +1933,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 3
         }
       ],
@@ -1987,14 +1994,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -2038,32 +2045,39 @@
       "path": "bi/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 3,
-          "orbitalIndex": 4
+          "occupation": 3.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -2109,14 +2123,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -2163,14 +2177,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -2217,35 +2231,35 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 5
         }
       ],
@@ -2292,14 +2306,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2346,14 +2360,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2400,14 +2414,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2454,14 +2468,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2508,14 +2522,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2562,14 +2576,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2616,14 +2630,14 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -2670,21 +2684,21 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "3D",
+          "principalNumber": 3,
+          "angularMomentum": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -2731,21 +2745,21 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -2792,14 +2806,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -2846,14 +2860,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -2900,28 +2914,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         }
       ],
@@ -2968,35 +2982,35 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4F",
           "principalNumber": 4,
           "angularMomentum": 3,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 5
         }
       ],
@@ -3043,35 +3057,35 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4F",
           "principalNumber": 4,
           "angularMomentum": 3,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 5
         }
       ],
@@ -3118,35 +3132,35 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4F",
           "principalNumber": 4,
           "angularMomentum": 3,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 5
         }
       ],
@@ -3193,14 +3207,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -3247,14 +3261,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -3301,14 +3315,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -3355,35 +3369,35 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 7,
+          "occupation": 6.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -3430,14 +3444,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 8.0,
           "orbitalIndex": 2
         }
       ],
@@ -3484,14 +3498,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 8.0,
           "orbitalIndex": 2
         }
       ],
@@ -3538,21 +3552,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 8.0,
           "orbitalIndex": 3
         }
       ],
@@ -3599,29 +3613,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 7,
-          "orbitalIndex": 4
+          "occupation": 9.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -3667,28 +3674,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 8.0,
           "orbitalIndex": 4
         }
       ],
@@ -3735,14 +3742,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -3789,21 +3796,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 3
         }
       ],
@@ -3850,29 +3857,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
-          "orbitalIndex": 4
+          "occupation": 6.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -3918,28 +3918,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 4
         }
       ],
@@ -3986,21 +3986,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "orbitalName": "5D",
+          "principalNumber": 5,
+          "angularMomentum": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -4047,21 +4047,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -4108,14 +4108,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -4162,14 +4162,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -4216,21 +4216,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         }
       ],
@@ -4277,28 +4277,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         }
       ],
@@ -4345,14 +4345,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -4399,14 +4399,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -4453,14 +4453,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -4507,14 +4507,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -4561,14 +4561,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -4615,14 +4615,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -4669,14 +4669,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 7.0,
           "orbitalIndex": 2
         }
       ],
@@ -4723,14 +4723,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 7.0,
           "orbitalIndex": 2
         }
       ],
@@ -4777,21 +4777,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 7.0,
           "orbitalIndex": 3
         }
       ],
@@ -4838,29 +4838,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 6,
-          "orbitalIndex": 4
+          "occupation": 8.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -4906,28 +4899,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 7.0,
           "orbitalIndex": 4
         }
       ],
@@ -4974,21 +4967,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -5035,14 +5028,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -5089,21 +5082,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -5150,21 +5143,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -5211,14 +5204,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -5265,21 +5258,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -5326,35 +5319,35 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 5
         }
       ],
@@ -5401,14 +5394,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -5455,21 +5448,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -5516,21 +5509,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -5577,14 +5570,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -5631,21 +5624,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -5692,35 +5685,35 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -5762,7 +5755,15 @@
       "hash": "f30f9cbb4782220ea7fea11f83df2b24",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.25/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.25,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -5801,7 +5802,15 @@
       "hash": "25ec8a3c23a31cf1202bc27f17ad620a",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.33/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.33,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -5840,7 +5849,15 @@
       "hash": "ae63d43a205c291c6842ae3b471f6462",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.42/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.42,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -5879,7 +5896,15 @@
       "hash": "c2b5a5d3914e04ba5be99423fe26238b",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.5/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.5,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -5918,7 +5943,15 @@
       "hash": "cc0f1f7ef658e7ac5362b7ddc25cda9d",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.58/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.58,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -5957,7 +5990,15 @@
       "hash": "f59b5500f5f23e26bf935feccffa1993",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.66/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.66,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -5996,7 +6037,15 @@
       "hash": "ee555ebe50b84ec4d141750a2c22c185",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/.75/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 0.75,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6035,7 +6084,15 @@
       "hash": "e319e9eafed25762e60737f09ab4cf4e",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/1.25/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 1.25,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6074,7 +6131,15 @@
       "hash": "1b02500f5e8c7e2d712361660936aef7",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/1.33/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 1.33,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6113,7 +6178,15 @@
       "hash": "ba5d287aa53c0c5dcbe6daf3a8fbcd90",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/1.5/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 1.5,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6152,7 +6225,15 @@
       "hash": "da3c6943d58e17e7f179687fae2b942d",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/1.66/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 1.66,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6191,7 +6272,15 @@
       "hash": "ef1dc11259405f68611d65cadc336821",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/1.75/POTCAR",
-      "valenceConfiguration": [],
+      "valenceConfiguration": [
+        {
+          "orbitalName": "1S",
+          "principalNumber": 1,
+          "angularMomentum": 0,
+          "occupation": 1.75,
+          "orbitalIndex": 1
+        }
+      ],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6230,15 +6319,7 @@
       "hash": "20b051c9a9bf146e22720858e09c465d",
       "filename": "POTCAR",
       "path": "h/lda/pz/vasp/5.4/paw/AE/POTCAR",
-      "valenceConfiguration": [
-        {
-          "orbitalName": "1S",
-          "principalNumber": 1,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 1
-        }
-      ],
+      "valenceConfiguration": [],
       "cutoffs": {
         "wavefunction": [
           {
@@ -6282,7 +6363,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -6329,7 +6410,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -6376,7 +6457,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -6423,7 +6504,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -6470,7 +6551,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -6517,7 +6598,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         }
       ],
@@ -6564,7 +6645,7 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         }
       ],
@@ -6611,14 +6692,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -6662,24 +6743,24 @@
       "path": "hf/lda/pz/vasp/5.4/paw/pv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 3.0,
           "orbitalIndex": 3
         }
       ],
@@ -6723,24 +6804,24 @@
       "path": "hf/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 4.0,
           "orbitalIndex": 3
         }
       ],
@@ -6784,24 +6865,24 @@
       "path": "hf/lda/pz/vasp/5.4/paw/sv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 4.0,
           "orbitalIndex": 3
         }
       ],
@@ -6848,14 +6929,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -6899,25 +6980,32 @@
       "path": "hg/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         }
       ],
       "cutoffs": {
@@ -6963,14 +7051,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -7017,14 +7105,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -7071,35 +7159,35 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 5
         }
       ],
@@ -7146,21 +7234,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -7207,21 +7295,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -7268,14 +7356,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -7322,35 +7410,35 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 5
         }
       ],
@@ -7397,14 +7485,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 8.0,
           "orbitalIndex": 2
         }
       ],
@@ -7448,24 +7536,24 @@
       "path": "ir/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 9.0,
           "orbitalIndex": 3
         }
       ],
@@ -7512,14 +7600,14 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -7566,21 +7654,21 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "orbitalName": "3D",
+          "principalNumber": 3,
+          "angularMomentum": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -7627,21 +7715,21 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -7688,14 +7776,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -7742,14 +7830,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -7796,29 +7884,36 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
+        },
+        {
+          "orbitalName": "4F",
+          "principalNumber": 4,
+          "angularMomentum": 3,
+          "occupation": 0.2,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 1,
-          "orbitalIndex": 4
+          "occupation": 0.8,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -7864,28 +7959,28 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 0.9999,
           "orbitalIndex": 4
         }
       ],
@@ -7932,21 +8027,21 @@
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 0.9999,
           "orbitalIndex": 3
         }
       ],
@@ -7993,14 +8088,14 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "2S",
+          "orbitalName": "2P",
           "principalNumber": 2,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "angularMomentum": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -8047,7 +8142,7 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -8094,7 +8189,7 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -8141,14 +8236,14 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "2S",
+          "orbitalName": "2P",
           "principalNumber": 2,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "angularMomentum": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -8195,14 +8290,14 @@
           "orbitalName": "1S",
           "principalNumber": 1,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -8249,7 +8344,7 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         }
       ],
@@ -8296,7 +8391,7 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.999,
           "orbitalIndex": 1
         }
       ],
@@ -8343,14 +8438,14 @@
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -8397,14 +8492,14 @@
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -8451,21 +8546,21 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "3S",
+          "orbitalName": "3D",
           "principalNumber": 3,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "angularMomentum": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -8512,21 +8607,21 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -8573,14 +8668,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -8627,14 +8722,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -8681,21 +8776,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 3
         }
       ],
@@ -8742,29 +8837,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
-          "orbitalIndex": 4
+          "occupation": 7.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -8810,28 +8898,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 4
         }
       ],
@@ -8878,14 +8966,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -8932,21 +9020,21 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 3
         }
       ],
@@ -8993,29 +9081,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
-          "orbitalIndex": 4
+          "occupation": 6.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -9061,28 +9142,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 5.0,
           "orbitalIndex": 4
         }
       ],
@@ -9129,14 +9210,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9183,14 +9264,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9237,14 +9318,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9291,14 +9372,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9345,14 +9426,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9399,14 +9480,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9453,14 +9534,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -9507,7 +9588,7 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         }
       ],
@@ -9554,14 +9635,14 @@
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -9608,21 +9689,21 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "3S",
+          "orbitalName": "3P",
           "principalNumber": 3,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "angularMomentum": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -9669,21 +9750,21 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -9730,21 +9811,21 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 3
         }
       ],
@@ -9791,29 +9872,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 4,
-          "orbitalIndex": 4
+          "occupation": 5.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -9859,28 +9933,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 4
         }
       ],
@@ -9927,14 +10001,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -9981,14 +10055,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -10035,14 +10109,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -10089,14 +10163,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 8,
+          "occupation": 9.0,
           "orbitalIndex": 2
         }
       ],
@@ -10143,14 +10217,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 8,
+          "occupation": 9.0,
           "orbitalIndex": 2
         }
       ],
@@ -10197,21 +10271,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 8,
+          "occupation": 9.0,
           "orbitalIndex": 3
         }
       ],
@@ -10258,29 +10332,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 8,
-          "orbitalIndex": 4
+          "occupation": 10.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -10326,35 +10393,35 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 4,
+          "occupation": 3.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -10401,35 +10468,35 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 4,
+          "occupation": 3.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -10476,14 +10543,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10530,14 +10597,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10584,14 +10651,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10638,14 +10705,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10692,14 +10759,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10746,14 +10813,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10800,14 +10867,14 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -10854,14 +10921,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 7.0,
           "orbitalIndex": 2
         }
       ],
@@ -10905,24 +10972,24 @@
       "path": "os/lda/pz/vasp/5.4/paw/pv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 7.0,
           "orbitalIndex": 3
         }
       ],
@@ -10966,24 +11033,24 @@
       "path": "os/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 6,
+          "occupation": 8.0,
           "orbitalIndex": 3
         }
       ],
@@ -11030,14 +11097,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -11084,14 +11151,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -11138,14 +11205,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -11192,35 +11259,35 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -11267,28 +11334,28 @@
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 4
         }
       ],
@@ -11332,31 +11399,31 @@
       "path": "pb/lda/pz/vasp/5.4/paw/d/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 4
         }
       ],
@@ -11403,21 +11470,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -11464,14 +11531,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -11515,32 +11582,39 @@
       "path": "pb/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 2,
-          "orbitalIndex": 4
+          "occupation": 2.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -11583,11 +11657,18 @@
       "path": "pd/lda/pz/vasp/5.4/paw/GW/POTCAR",
       "valenceConfiguration": [
         {
+          "orbitalName": "5S",
+          "principalNumber": 5,
+          "angularMomentum": 0,
+          "occupation": 1.0,
+          "orbitalIndex": 1
+        },
+        {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 1
+          "occupation": 9.0,
+          "orbitalIndex": 2
         }
       ],
       "cutoffs": {
@@ -11630,11 +11711,18 @@
       "path": "pd/lda/pz/vasp/5.4/paw/default/POTCAR",
       "valenceConfiguration": [
         {
+          "orbitalName": "5S",
+          "principalNumber": 5,
+          "angularMomentum": 0,
+          "occupation": 1.0,
+          "orbitalIndex": 1
+        },
+        {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 1
+          "occupation": 9.0,
+          "orbitalIndex": 2
         }
       ],
       "cutoffs": {
@@ -11680,15 +11768,22 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
+        },
+        {
+          "orbitalName": "5S",
+          "principalNumber": 5,
+          "angularMomentum": 0,
+          "occupation": 1.0,
+          "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 2
+          "occupation": 9.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -11734,21 +11829,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         }
       ],
@@ -11792,31 +11887,31 @@
       "path": "po/lda/pz/vasp/5.4/paw/d/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 4
         }
       ],
@@ -11863,21 +11958,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 3
         }
       ],
@@ -11924,14 +12019,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -11975,32 +12070,39 @@
       "path": "po/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 4,
-          "orbitalIndex": 4
+          "occupation": 4.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -12046,14 +12148,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 9,
+          "occupation": 9.0,
           "orbitalIndex": 2
         }
       ],
@@ -12100,14 +12202,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 9,
+          "occupation": 9.0,
           "orbitalIndex": 2
         }
       ],
@@ -12151,24 +12253,24 @@
       "path": "pt/lda/pz/vasp/5.4/paw/pv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 9,
+          "occupation": 9.0,
           "orbitalIndex": 3
         }
       ],
@@ -12212,24 +12314,24 @@
       "path": "pt/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 9,
+          "occupation": 10.0,
           "orbitalIndex": 3
         }
       ],
@@ -12276,29 +12378,36 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 6,
+          "occupation": 4.0,
           "orbitalIndex": 4
+        },
+        {
+          "orbitalName": "6D",
+          "principalNumber": 6,
+          "angularMomentum": 2,
+          "occupation": 2.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -12344,29 +12453,36 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 6,
+          "occupation": 4.0,
           "orbitalIndex": 4
+        },
+        {
+          "orbitalName": "6D",
+          "principalNumber": 6,
+          "angularMomentum": 2,
+          "occupation": 2.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -12412,21 +12528,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -12473,14 +12589,14 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 0.999,
           "orbitalIndex": 2
         }
       ],
@@ -12527,21 +12643,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 1,
+          "orbitalName": "4D",
+          "principalNumber": 4,
+          "angularMomentum": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -12588,21 +12704,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 0.999,
           "orbitalIndex": 3
         }
       ],
@@ -12649,14 +12765,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -12700,24 +12816,24 @@
       "path": "re/lda/pz/vasp/5.4/paw/pv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 3
         }
       ],
@@ -12761,24 +12877,24 @@
       "path": "re/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 7.0,
           "orbitalIndex": 3
         }
       ],
@@ -12825,14 +12941,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 8,
+          "occupation": 8.0,
           "orbitalIndex": 2
         }
       ],
@@ -12879,14 +12995,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 8,
+          "occupation": 8.0,
           "orbitalIndex": 2
         }
       ],
@@ -12933,21 +13049,21 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 8,
+          "occupation": 8.0,
           "orbitalIndex": 3
         }
       ],
@@ -12994,29 +13110,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 8,
-          "orbitalIndex": 4
+          "occupation": 9.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -13062,21 +13171,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 3
         }
       ],
@@ -13123,14 +13232,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -13174,32 +13283,39 @@
       "path": "rn/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
-          "orbitalIndex": 4
+          "occupation": 6.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -13245,14 +13361,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 7.0,
           "orbitalIndex": 2
         }
       ],
@@ -13299,21 +13415,21 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 7.0,
           "orbitalIndex": 3
         }
       ],
@@ -13360,29 +13476,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 1,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 7,
-          "orbitalIndex": 4
+          "occupation": 8.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -13428,28 +13537,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 7,
+          "occupation": 7.0,
           "orbitalIndex": 4
         }
       ],
@@ -13496,14 +13605,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -13550,14 +13659,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -13604,14 +13713,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -13658,14 +13767,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -13712,21 +13821,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 3
         }
       ],
@@ -13773,14 +13882,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -13827,35 +13936,35 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 3,
+          "occupation": 3.0,
           "orbitalIndex": 5
         }
       ],
@@ -13902,14 +14011,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -13956,29 +14065,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 1,
-          "orbitalIndex": 4
+          "occupation": 3.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -14024,28 +14126,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 4
         }
       ],
@@ -14092,14 +14194,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -14146,14 +14248,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -14200,35 +14302,35 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 5
         }
       ],
@@ -14275,14 +14377,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -14329,14 +14431,14 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -14383,28 +14485,28 @@
           "orbitalName": "2S",
           "principalNumber": 2,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "2P",
           "principalNumber": 2,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 4
         }
       ],
@@ -14451,21 +14553,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -14512,21 +14614,21 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -14573,14 +14675,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
         }
       ],
@@ -14627,35 +14729,35 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -14702,21 +14804,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "4D",
+          "principalNumber": 4,
+          "angularMomentum": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         }
       ],
@@ -14763,21 +14865,21 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.999,
           "orbitalIndex": 3
         }
       ],
@@ -14824,14 +14926,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 3,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -14875,24 +14977,24 @@
       "path": "ta/lda/pz/vasp/5.4/paw/pv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
-          "angularMomentum": 0,
-          "occupation": 2,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 3,
+          "occupation": 4.0,
           "orbitalIndex": 3
         }
       ],
@@ -14936,24 +15038,24 @@
       "path": "ta/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 3,
+          "occupation": 5.0,
           "orbitalIndex": 3
         }
       ],
@@ -15000,14 +15102,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -15054,21 +15156,21 @@
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 3
         }
       ],
@@ -15115,29 +15217,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
-          "orbitalIndex": 4
+          "occupation": 7.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -15183,28 +15278,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 5,
+          "occupation": 6.0,
           "orbitalIndex": 4
         }
       ],
@@ -15251,14 +15346,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -15305,14 +15400,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -15359,35 +15454,35 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 4,
+          "occupation": 4.0,
           "orbitalIndex": 5
         }
       ],
@@ -15434,29 +15529,36 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
+        },
+        {
+          "orbitalName": "5F",
+          "principalNumber": 5,
+          "angularMomentum": 3,
+          "occupation": 1.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 2,
-          "orbitalIndex": 4
+          "occupation": 1.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -15502,22 +15604,29 @@
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "5F",
+          "principalNumber": 5,
+          "angularMomentum": 3,
+          "occupation": 1.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 2,
-          "orbitalIndex": 3
+          "occupation": 1.0,
+          "orbitalIndex": 4
         }
       ],
       "cutoffs": {
@@ -15563,14 +15672,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 3.0,
           "orbitalIndex": 2
         }
       ],
@@ -15617,21 +15726,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 3.0,
           "orbitalIndex": 3
         }
       ],
@@ -15678,29 +15787,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 2,
-          "orbitalIndex": 4
+          "occupation": 4.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -15746,28 +15848,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 3.0,
           "orbitalIndex": 4
         }
       ],
@@ -15811,31 +15913,31 @@
       "path": "tl/lda/pz/vasp/5.4/paw/d/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 4
         }
       ],
@@ -15882,21 +15984,21 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 3
         }
       ],
@@ -15943,14 +16045,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 1,
+          "occupation": 1.0,
           "orbitalIndex": 2
         }
       ],
@@ -15994,32 +16096,39 @@
       "path": "tl/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 2.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 10,
-          "orbitalIndex": 3
+          "occupation": 10.0,
+          "orbitalIndex": 4
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 1,
-          "orbitalIndex": 4
+          "occupation": 1.0,
+          "orbitalIndex": 5
         }
       ],
       "cutoffs": {
@@ -16065,35 +16174,35 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 3,
+          "occupation": 2.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -16140,35 +16249,35 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "6P",
           "principalNumber": 6,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "7S",
           "principalNumber": 7,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "5F",
           "principalNumber": 5,
           "angularMomentum": 3,
-          "occupation": 3,
+          "occupation": 2.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "6D",
           "principalNumber": 6,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 5
         }
       ],
@@ -16215,14 +16324,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 3,
+          "occupation": 4.0,
           "orbitalIndex": 2
         }
       ],
@@ -16269,21 +16378,21 @@
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 3,
+          "occupation": 4.0,
           "orbitalIndex": 3
         }
       ],
@@ -16330,29 +16439,22 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "4S",
-          "principalNumber": 4,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 3,
-          "orbitalIndex": 4
+          "occupation": 5.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -16398,28 +16500,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 3,
+          "occupation": 4.0,
           "orbitalIndex": 4
         }
       ],
@@ -16466,14 +16568,14 @@
           "orbitalName": "6S",
           "principalNumber": 6,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 4,
+          "occupation": 5.0,
           "orbitalIndex": 2
         }
       ],
@@ -16517,24 +16619,24 @@
       "path": "w/lda/pz/vasp/5.4/paw/sv/GW/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 4,
+          "occupation": 6.0,
           "orbitalIndex": 3
         }
       ],
@@ -16578,25 +16680,32 @@
       "path": "w/lda/pz/vasp/5.4/paw/sv/POTCAR",
       "valenceConfiguration": [
         {
-          "orbitalName": "6S",
-          "principalNumber": 6,
+          "orbitalName": "5S",
+          "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
-          "orbitalName": "4F",
-          "principalNumber": 4,
-          "angularMomentum": 3,
-          "occupation": 14,
+          "orbitalName": "5P",
+          "principalNumber": 5,
+          "angularMomentum": 1,
+          "occupation": 6.0,
           "orbitalIndex": 2
+        },
+        {
+          "orbitalName": "6S",
+          "principalNumber": 6,
+          "angularMomentum": 0,
+          "occupation": 1.0,
+          "orbitalIndex": 3
         },
         {
           "orbitalName": "5D",
           "principalNumber": 5,
           "angularMomentum": 2,
-          "occupation": 4,
-          "orbitalIndex": 3
+          "occupation": 5.0,
+          "orbitalIndex": 4
         }
       ],
       "cutoffs": {
@@ -16642,14 +16751,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -16696,14 +16805,14 @@
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         }
       ],
@@ -16750,35 +16859,35 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         },
         {
           "orbitalName": "5P",
           "principalNumber": 5,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 5
         }
       ],
@@ -16825,29 +16934,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 1,
-          "orbitalIndex": 4
+          "occupation": 3.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -16893,28 +16995,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 1,
+          "occupation": 2.0,
           "orbitalIndex": 4
         }
       ],
@@ -16961,14 +17063,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -17015,14 +17117,14 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 2
         }
       ],
@@ -17069,28 +17171,28 @@
           "orbitalName": "3S",
           "principalNumber": 3,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "3P",
           "principalNumber": 3,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "3D",
           "principalNumber": 3,
           "angularMomentum": 2,
-          "occupation": 10,
+          "occupation": 10.0,
           "orbitalIndex": 4
         }
       ],
@@ -17137,29 +17239,22 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
-        },
-        {
-          "orbitalName": "5S",
-          "principalNumber": 5,
-          "angularMomentum": 0,
-          "occupation": 2,
-          "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 2,
-          "orbitalIndex": 4
+          "occupation": 4.0,
+          "orbitalIndex": 3
         }
       ],
       "cutoffs": {
@@ -17205,28 +17300,28 @@
           "orbitalName": "4S",
           "principalNumber": 4,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 2.0,
           "orbitalIndex": 1
         },
         {
           "orbitalName": "4P",
           "principalNumber": 4,
           "angularMomentum": 1,
-          "occupation": 6,
+          "occupation": 6.0,
           "orbitalIndex": 2
         },
         {
           "orbitalName": "5S",
           "principalNumber": 5,
           "angularMomentum": 0,
-          "occupation": 2,
+          "occupation": 1.0,
           "orbitalIndex": 3
         },
         {
           "orbitalName": "4D",
           "principalNumber": 4,
           "angularMomentum": 2,
-          "occupation": 2,
+          "occupation": 3.0,
           "orbitalIndex": 4
         }
       ],

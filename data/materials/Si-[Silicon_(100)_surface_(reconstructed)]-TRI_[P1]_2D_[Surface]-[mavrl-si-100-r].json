@@ -210,8 +210,7 @@
         ]
       }
     ],
-    "units": "crystal",
-    "atomic_properties": []
+    "units": "crystal"
   },
   "external": {
     "id": "mavrl-si-100-r",

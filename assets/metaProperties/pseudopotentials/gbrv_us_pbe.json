@@ -3,7 +3,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ag",
-      "hash": "4ddcca2395fa3b0141b4af353ae8a34c",
+      "hash": "d66d668201baa78d5eb5b04ef7011058",
       "filename": "ag_pbe_gbrv_1.4.upf",
       "path": "ag/gga/pbe/gbrv/1.4/us/ag_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -66,7 +66,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Al",
-      "hash": "3b1d126fb1e66ab2efe8bd44990cb083",
+      "hash": "0a6289f5291fc8f409219462bc851e1f",
       "filename": "al_pbe_gbrv_1.0.upf",
       "path": "al/gga/pbe/gbrv/1.0/us/al_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -108,7 +108,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "As",
-      "hash": "679d209d388a0bfebb386e16dc1a6f28",
+      "hash": "a55e54db9b6ff5e275ac1f228f32106c",
       "filename": "as_pbe_gbrv_1.0.upf",
       "path": "as/gga/pbe/gbrv/1.0/us/as_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -150,7 +150,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Au",
-      "hash": "40c10030ac949aa605172b67388715bf",
+      "hash": "9d7f43293ad2c663164586bc4b293ffc",
       "filename": "au_pbe_gbrv_1.0.upf",
       "path": "au/gga/pbe/gbrv/1.0/us/au_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -199,7 +199,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "B",
-      "hash": "bf83610ec9a22d90f81c3b2fb595ac5a",
+      "hash": "cc6de2960df11db49a60e589f9ebb39b",
       "filename": "b_pbe_gbrv_1.4.upf",
       "path": "b/gga/pbe/gbrv/1.4/us/b_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -241,7 +241,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ba",
-      "hash": "6cb606f5a16512cc71761e603099dfc9",
+      "hash": "3380f63c22b3abf76d74aa74136bb909",
       "filename": "ba_pbe_gbrv_1.0.upf",
       "path": "ba/gga/pbe/gbrv/1.0/us/ba_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -304,7 +304,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Be",
-      "hash": "40a858d6b49980e931786be2c8d0974b",
+      "hash": "5ecff1440924c7c98ad504bef30f5264",
       "filename": "be_pbe_gbrv_1.4.upf",
       "path": "be/gga/pbe/gbrv/1.4/us/be_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -353,7 +353,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Bi",
-      "hash": "db86f56060eaeabef54aa5c1a5fa91c1",
+      "hash": "cceb9f28ec65b6d7ff33140f5b0b1758",
       "filename": "bi_pbe_gbrv_1.0.upf",
       "path": "bi/gga/pbe/gbrv/1.0/us/bi_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -402,7 +402,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Br",
-      "hash": "5fe538d8dab130b29776692c39480c9b",
+      "hash": "d3ffb7b29f6225aa16fe06858fb2a80b",
       "filename": "br_pbe_gbrv_1.4.upf",
       "path": "br/gga/pbe/gbrv/1.4/us/br_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -444,7 +444,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "C",
-      "hash": "7e0bbbe6b1aa8942eaa711895fe2c0bb",
+      "hash": "d1aef80898a10debaa0f26306b886e00",
       "filename": "c_pbe_gbrv_1.2.upf",
       "path": "c/gga/pbe/gbrv/1.2/us/c_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -486,7 +486,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ca",
-      "hash": "6f9ba965e37b92ea8bfc1c724c78786f",
+      "hash": "403a4c14b9e4d4dfdc3024c9a3812218",
       "filename": "ca_pbe_gbrv_1.0.upf",
       "path": "ca/gga/pbe/gbrv/1.0/us/ca_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -542,7 +542,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cd",
-      "hash": "e0639ad07d5cb868a1e25eba8e91083c",
+      "hash": "17164a7926edb8e0dc231208abae86a6",
       "filename": "cd_pbe_gbrv_1.0.upf",
       "path": "cd/gga/pbe/gbrv/1.0/us/cd_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -591,7 +591,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cl",
-      "hash": "0470ca36744f41d5e970a7c8d629485e",
+      "hash": "fc6f6913ecf08c9257cb748ef0700058",
       "filename": "cl_pbe_gbrv_1.4.upf",
       "path": "cl/gga/pbe/gbrv/1.4/us/cl_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -633,7 +633,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Co",
-      "hash": "1272e15f2a65ee8d3688cf1a7e89e6aa",
+      "hash": "5f91765df6ddd3222702df6e7b74a16d",
       "filename": "co_pbe_gbrv_1.2.upf",
       "path": "co/gga/pbe/gbrv/1.2/us/co_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -696,7 +696,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cr",
-      "hash": "3226ae20c25452fad7a8908d56ad79c0",
+      "hash": "0d52af634a40206e4dee301ad30da4bf",
       "filename": "cr_pbe_gbrv_1.5.upf",
       "path": "cr/gga/pbe/gbrv/1.5/us/cr_pbe_gbrv_1.5.upf",
       "valenceConfiguration": [
@@ -752,7 +752,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cs",
-      "hash": "839545954dab5eb50d021b128108d162",
+      "hash": "3476d69cb178dfad3ffaa59df4e07ca4",
       "filename": "cs_pbe_gbrv_1.0.upf",
       "path": "cs/gga/pbe/gbrv/1.0/us/cs_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -815,7 +815,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Cu",
-      "hash": "0e489722316d7ada0cdb7c42f6250241",
+      "hash": "6e991ff952a84172a2a52a1c1e996048",
       "filename": "cu_pbe_gbrv_1.2.upf",
       "path": "cu/gga/pbe/gbrv/1.2/us/cu_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -878,7 +878,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "F",
-      "hash": "9d65eadb30004481209d7c0449fc5057",
+      "hash": "4c38b6a325caf53ec0e86aed9459de46",
       "filename": "f_pbe_gbrv_1.4.upf",
       "path": "f/gga/pbe/gbrv/1.4/us/f_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -920,7 +920,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Fe",
-      "hash": "e19cf6e789eab0f3be2aeecffc4f4f02",
+      "hash": "a130daea23fe5165f5d574ae7f82ed95",
       "filename": "fe_pbe_gbrv_1.5.upf",
       "path": "fe/gga/pbe/gbrv/1.5/us/fe_pbe_gbrv_1.5.upf",
       "valenceConfiguration": [
@@ -983,7 +983,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ga",
-      "hash": "2b8ae0e6a970d79cfd87cf7dd181fe2c",
+      "hash": "ccd671392a58a050fbb373893b4fcd66",
       "filename": "ga_pbe_gbrv_1.4.upf",
       "path": "ga/gga/pbe/gbrv/1.4/us/ga_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1039,7 +1039,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ge",
-      "hash": "59d0ecddc603a33bb353df5aed9c18fd",
+      "hash": "9c9eaa91e581c3f09632fb3098b2c6b2",
       "filename": "ge_pbe_gbrv_1.4.upf",
       "path": "ge/gga/pbe/gbrv/1.4/us/ge_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1088,7 +1088,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "H",
-      "hash": "431f4da4dff935860b7788b5be02a8bc",
+      "hash": "761ae9a214b05c3daf00ab9f6b793d6f",
       "filename": "h_pbe_gbrv_1.4.upf",
       "path": "h/gga/pbe/gbrv/1.4/us/h_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1123,7 +1123,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Hf",
-      "hash": "98a51c043fdac90dc918d2362da6537d",
+      "hash": "8ee9378dfe14276e333edf04c5e4aa26",
       "filename": "hf_pbe_gbrv_1.0.upf",
       "path": "hf/gga/pbe/gbrv/1.0/us/hf_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -1186,7 +1186,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Hg",
-      "hash": "330964cdf49e1951813d67723e9bd506",
+      "hash": "8f42caffe07f7fd9c0a564347f8c5498",
       "filename": "hg_pbe_gbrv_1.0.upf",
       "path": "hg/gga/pbe/gbrv/1.0/us/hg_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -1235,7 +1235,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "I",
-      "hash": "675e36bc6880705e624869337b2e675f",
+      "hash": "51366c2fb896752a147e77acbb9f6bcb",
       "filename": "i_pbe_gbrv_1.0.upf",
       "path": "i/gga/pbe/gbrv/1.0/us/i_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -1277,7 +1277,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "In",
-      "hash": "f6a756a4a9a9ecc8624fa0657586a684",
+      "hash": "90777abd96fbb83f2e67db2a40c566b9",
       "filename": "in_pbe_gbrv_1.4.upf",
       "path": "in/gga/pbe/gbrv/1.4/us/in_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1326,7 +1326,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ir",
-      "hash": "4275452c4c786107e8ac2bdeac71bc5f",
+      "hash": "8836f839c3459d2b385c504ce6d91f2c",
       "filename": "ir_pbe_gbrv_1.2.upf",
       "path": "ir/gga/pbe/gbrv/1.2/us/ir_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -1382,7 +1382,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "K",
-      "hash": "fdeb5c714e0731e5a52805a8bbd39764",
+      "hash": "1ceb858e892f5994eff9464b1c857b4b",
       "filename": "k_pbe_gbrv_1.4.upf",
       "path": "k/gga/pbe/gbrv/1.4/us/k_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1438,7 +1438,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "La",
-      "hash": "a8ef9227d4e235055579edaccae7f89d",
+      "hash": "5937b0c7494ba0601a847275249473aa",
       "filename": "la_pbe_gbrv_1.0.upf",
       "path": "la/gga/pbe/gbrv/1.0/us/la_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -1508,7 +1508,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Li",
-      "hash": "851a726508a7645657a2fade18e76701",
+      "hash": "e912e257baa3777c20ea3d68f190483c",
       "filename": "li_pbe_gbrv_1.4.upf",
       "path": "li/gga/pbe/gbrv/1.4/us/li_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1557,7 +1557,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mg",
-      "hash": "c324e59be7555d09c1d83889e1d61703",
+      "hash": "8ffbd8f729fef71095aac5bd8316fb1f",
       "filename": "mg_pbe_gbrv_1.4.upf",
       "path": "mg/gga/pbe/gbrv/1.4/us/mg_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1606,7 +1606,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mn",
-      "hash": "b33cfa94beeb5e7225c70410fbbda189",
+      "hash": "82ef2b46521d7a7d9e736dc3972e4928",
       "filename": "mn_pbe_gbrv_1.5.upf",
       "path": "mn/gga/pbe/gbrv/1.5/us/mn_pbe_gbrv_1.5.upf",
       "valenceConfiguration": [
@@ -1669,7 +1669,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Mo",
-      "hash": "52b57517e4ef946da06214684f4436c0",
+      "hash": "30c4dcd161f5d35cd49bb5239c51a633",
       "filename": "mo_pbe_gbrv_1.0.upf",
       "path": "mo/gga/pbe/gbrv/1.0/us/mo_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -1732,7 +1732,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "N",
-      "hash": "5422f14f3cc5842b82f41a4799b5dcc1",
+      "hash": "95339753478d7afb44899504a8723017",
       "filename": "n_pbe_gbrv_1.2.upf",
       "path": "n/gga/pbe/gbrv/1.2/us/n_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -1774,7 +1774,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Na",
-      "hash": "d703788946214b15359a245c3e0ceab8",
+      "hash": "44600605ef58000f06b90626533354dc",
       "filename": "na_pbe_gbrv_1.5.upf",
       "path": "na/gga/pbe/gbrv/1.5/us/na_pbe_gbrv_1.5.upf",
       "valenceConfiguration": [
@@ -1823,7 +1823,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Nb",
-      "hash": "123946fd83994d93c98527073eda74d7",
+      "hash": "573aab8a2fa660278ed4a62cd769473f",
       "filename": "nb_pbe_gbrv_1.0.upf",
       "path": "nb/gga/pbe/gbrv/1.0/us/nb_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -1886,7 +1886,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ni",
-      "hash": "01b4c1f30d401f30ae68ef37d44540e0",
+      "hash": "1ee80287db30b12d2bc1f57a5b5d6409",
       "filename": "ni_pbe_gbrv_1.4.upf",
       "path": "ni/gga/pbe/gbrv/1.4/us/ni_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -1949,7 +1949,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "O",
-      "hash": "92360fef2b41936ac20dff99359df6bb",
+      "hash": "734c27235a0248c51dbae37a1fbe46ec",
       "filename": "o_pbe_gbrv_1.2.upf",
       "path": "o/gga/pbe/gbrv/1.2/us/o_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -1991,7 +1991,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Os",
-      "hash": "0ece9898689623823b3491ab6f25411d",
+      "hash": "a3fb40a04f0c37c25c34bbc47164c9a8",
       "filename": "os_pbe_gbrv_1.2.upf",
       "path": "os/gga/pbe/gbrv/1.2/us/os_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -2054,7 +2054,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "P",
-      "hash": "d763265d0b5d148b1e7bf6337a80fbb8",
+      "hash": "eb82b2c351da08c5f5f8709277dc7ee5",
       "filename": "p_pbe_gbrv_1.5.upf",
       "path": "p/gga/pbe/gbrv/1.5/us/p_pbe_gbrv_1.5.upf",
       "valenceConfiguration": [
@@ -2096,7 +2096,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pb",
-      "hash": "8eaa4d50722defc51ef0f70d67e61a45",
+      "hash": "3d1c1779aa92214d1e8f3a7db79003e2",
       "filename": "pb_pbe_gbrv_1.0.upf",
       "path": "pb/gga/pbe/gbrv/1.0/us/pb_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2145,7 +2145,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pd",
-      "hash": "96fd2ebc9751e2f1aa97e052553563f4",
+      "hash": "2d733d2bc2cbfd217af676df1668a4bc",
       "filename": "pd_pbe_gbrv_1.4.upf",
       "path": "pd/gga/pbe/gbrv/1.4/us/pd_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -2201,7 +2201,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Pt",
-      "hash": "324ed432ad13b0b155bc309d5acb0a4d",
+      "hash": "f09d6de1a584b5a045c4fc126da2d0c4",
       "filename": "pt_pbe_gbrv_1.4.upf",
       "path": "pt/gga/pbe/gbrv/1.4/us/pt_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -2257,7 +2257,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rb",
-      "hash": "fa0290c61b38a00f7154203f389163a7",
+      "hash": "0c01a527ac5d8c8c3a2fe7070cf2c1fe",
       "filename": "rb_pbe_gbrv_1.0.upf",
       "path": "rb/gga/pbe/gbrv/1.0/us/rb_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2313,7 +2313,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Re",
-      "hash": "e686deb1d39d976bd6a9b44d6bb69011",
+      "hash": "85f993410f3e006da9d71c142b4ad953",
       "filename": "re_pbe_gbrv_1.2.upf",
       "path": "re/gga/pbe/gbrv/1.2/us/re_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -2376,7 +2376,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Rh",
-      "hash": "46f327322e1db43e5efe6010db29a5fc",
+      "hash": "761627e959a2e3a1f56b0b5fe687810e",
       "filename": "rh_pbe_gbrv_1.4.upf",
       "path": "rh/gga/pbe/gbrv/1.4/us/rh_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -2432,7 +2432,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ru",
-      "hash": "73facd8d5e8ee937ad663e221e611b49",
+      "hash": "7158a806dd851261a58e6920c40ebe78",
       "filename": "ru_pbe_gbrv_1.2.upf",
       "path": "ru/gga/pbe/gbrv/1.2/us/ru_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -2495,7 +2495,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "S",
-      "hash": "60fa883c9d1537afb5c486d587b042f0",
+      "hash": "88d86576ff6df21479756cfb9bdac1df",
       "filename": "s_pbe_gbrv_1.4.upf",
       "path": "s/gga/pbe/gbrv/1.4/us/s_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -2537,7 +2537,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sb",
-      "hash": "7231a637b94fd60b2deca43b514a86e7",
+      "hash": "9bc50dfb53373b713f5709b9110fe27f",
       "filename": "sb_pbe_gbrv_1.4.upf",
       "path": "sb/gga/pbe/gbrv/1.4/us/sb_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -2586,7 +2586,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sc",
-      "hash": "f2175d739c60246d77caf346e8ff4bad",
+      "hash": "db30a2753ba66ef00f23801d899b7e7f",
       "filename": "sc_pbe_gbrv_1.0.upf",
       "path": "sc/gga/pbe/gbrv/1.0/us/sc_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2649,7 +2649,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Se",
-      "hash": "3bf93c64b8669416aeccf20681a64f24",
+      "hash": "1b3568f3a8ae88f9a2a0ad0698632c85",
       "filename": "se_pbe_gbrv_1.0.upf",
       "path": "se/gga/pbe/gbrv/1.0/us/se_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2691,7 +2691,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Si",
-      "hash": "9d3353ad597f4669d598900a4a25d674",
+      "hash": "a056efeee980c13900f22a371efd63c1",
       "filename": "si_pbe_gbrv_1.0.upf",
       "path": "si/gga/pbe/gbrv/1.0/us/si_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2733,7 +2733,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sn",
-      "hash": "2d25b91e0e7fbda164d5811ce241fd75",
+      "hash": "469debedee59599fedebd795477fea03",
       "filename": "sn_pbe_gbrv_1.4.upf",
       "path": "sn/gga/pbe/gbrv/1.4/us/sn_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -2782,7 +2782,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Sr",
-      "hash": "f08bd66cb129dec05529392a5b469f54",
+      "hash": "6b418c05fbe9db5448babca5e47b7a5b",
       "filename": "sr_pbe_gbrv_1.0.upf",
       "path": "sr/gga/pbe/gbrv/1.0/us/sr_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2845,7 +2845,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ta",
-      "hash": "597c374535470b939d3b4c1665f19b6b",
+      "hash": "f8bbe9446314a3b8ea5d9f3e3836c939",
       "filename": "ta_pbe_gbrv_1.0.upf",
       "path": "ta/gga/pbe/gbrv/1.0/us/ta_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2908,7 +2908,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tc",
-      "hash": "f0c4c3a5d03bf75b607d84013c642d34",
+      "hash": "9eb49e5b028550b2339a02317eb7b844",
       "filename": "tc_pbe_gbrv_1.0.upf",
       "path": "tc/gga/pbe/gbrv/1.0/us/tc_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -2971,7 +2971,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Te",
-      "hash": "381fe2b598690cfcd15ef862dcc6cb7f",
+      "hash": "c319670d6894cc26e93307826a071b75",
       "filename": "te_pbe_gbrv_1.0.upf",
       "path": "te/gga/pbe/gbrv/1.0/us/te_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -3013,7 +3013,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Ti",
-      "hash": "e27fad1fc1a0921cb5980e447dd9c075",
+      "hash": "88a00a6731bd790ddea75d31a80cb452",
       "filename": "ti_pbe_gbrv_1.4.upf",
       "path": "ti/gga/pbe/gbrv/1.4/us/ti_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -3069,7 +3069,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Tl",
-      "hash": "23d6c1cdf5c4a2f6adb07cbe31a00d0d",
+      "hash": "b76cf1f7e72655a2b2c53cf6385d7059",
       "filename": "tl_pbe_gbrv_1.2.upf",
       "path": "tl/gga/pbe/gbrv/1.2/us/tl_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -3118,7 +3118,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "V",
-      "hash": "733fb6b58db8634a764c8a1e904a8e6f",
+      "hash": "22b79981416ebb76fdaf5b1b8640f6fb",
       "filename": "v_pbe_gbrv_1.4.upf",
       "path": "v/gga/pbe/gbrv/1.4/us/v_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -3174,7 +3174,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "W",
-      "hash": "af87b394be8b1c9b5f697cc716b9fd24",
+      "hash": "9c083fa34c2a2ea0f02f1f893e16e1c8",
       "filename": "w_pbe_gbrv_1.2.upf",
       "path": "w/gga/pbe/gbrv/1.2/us/w_pbe_gbrv_1.2.upf",
       "valenceConfiguration": [
@@ -3237,7 +3237,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Y",
-      "hash": "8d1172477d0b5fa6f3f8a9cc43ab3fe8",
+      "hash": "d034151ed7554c50b6e82763ed42c788",
       "filename": "y_pbe_gbrv_1.4.upf",
       "path": "y/gga/pbe/gbrv/1.4/us/y_pbe_gbrv_1.4.upf",
       "valenceConfiguration": [
@@ -3300,7 +3300,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Zn",
-      "hash": "ab83168ce2c1740baeca3f136b5207e0",
+      "hash": "df62231357ef9e81f77b2b3087fa5675",
       "filename": "zn_pbe_gbrv_1.0.upf",
       "path": "zn/gga/pbe/gbrv/1.0/us/zn_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
@@ -3363,7 +3363,7 @@
     "slug": "pseudopotential",
     "data": {
       "element": "Zr",
-      "hash": "f0a4cf960b61c9d9ca10b395dea3d881",
+      "hash": "5db81b1e868ab7776c4564c113de050b",
       "filename": "zr_pbe_gbrv_1.0.upf",
       "path": "zr/gga/pbe/gbrv/1.0/us/zr_pbe_gbrv_1.0.upf",
       "valenceConfiguration": [
