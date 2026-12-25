@@ -4,3 +4,9 @@ units:
     type: subworkflow
   - name: gw
     type: subworkflow
+  - name: inteqp_inputs
+    type: subworkflow
+  - name: inteqp
+    type: subworkflow
+  - name: plot_band_structure
+    type: subworkflow

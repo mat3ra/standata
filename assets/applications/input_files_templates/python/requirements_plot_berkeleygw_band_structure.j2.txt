@@ -1,0 +1,13 @@
+# ------------------------------------------------------------------ #
+#                                                                    #
+#  Python package requirements for plot_berkeleygw_band_structure    #
+#                                                                    #
+#  mat3ra-notebooks-utils is pinned to a commit of api-examples      #
+#  until a release with the band structure utilities is on PyPI.     #
+#  The auxilary extra installs matplotlib; ipython is needed by      #
+#  save_matplotlib_figure_as_png, whose module imports IPython.      #
+#                                                                    #
+# ------------------------------------------------------------------ #
+
+mat3ra-notebooks-utils[auxilary] @ git+https://github.com/mat3ra/api-examples.git@d83465732ff58e54c98fa940aff2da3f58d6f3ab
+ipython

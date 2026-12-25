@@ -1,0 +1,19 @@
+{#- Inteqp interpolates the Sigma quasiparticle corrections from the coarse k-grid onto the fine
+    k-path and writes the mean-field and quasiparticle band structure to bandstructure.dat.
+    It reads WFN_co (the coarse WFN_inner bands Sigma used) and eqp_co.dat (Sigma's eqp1.dat), both
+    linked by berkeleygw_link_inteqp_inputs.sh, and WFN_fi (k-path, see pw2bgw_wfn_fi.in).
+    Bands are counted from the lowest band: valence + conduction bands on the coarse grid must lie
+    within band_index_min..band_index_max of sigma.inp, the only bands present in eqp_co.dat, and
+    the fine bands must not exceed nbnd in WFN_fi (see pw_bands_bgw_wfn_fi.in). -#}
+# Number of occupied bands of the material (4 for silicon: 8 valence electrons, 2 per band)
+number_val_bands_coarse 4
+number_val_bands_fine 4
+
+# Number of unoccupied bands to interpolate
+number_cond_bands_coarse 10
+number_cond_bands_fine 10
+
+# Unfold the coarse grid with the crystal symmetries (WFN_co already holds the full grid, so this
+# only adds equivalent points); use every point of the k-path as given, without unfolding
+use_symmetries_coarse_grid
+no_symmetries_fine_grid

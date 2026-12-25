@@ -40,6 +40,18 @@
   applicationName: python
   executableName: python
 
+- content: !readFile 'input_files_templates/python/plot_berkeleygw_band_structure.pyi'
+  name: plot_berkeleygw_band_structure.py
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
+- content: !readFile 'input_files_templates/python/requirements_plot_berkeleygw_band_structure.j2.txt'
+  name: requirements_plot_berkeleygw_band_structure.txt
+  contextProviders: []
+  applicationName: python
+  executableName: python
+
 - content: !readFile 'input_files_templates/python/espresso_extract_kpoints.pyi'
   name: espresso_extract_kpoints.py
   contextProviders: []

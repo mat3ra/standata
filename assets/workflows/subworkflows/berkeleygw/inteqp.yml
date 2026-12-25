@@ -1,0 +1,15 @@
+# Interpolates the Sigma quasiparticle corrections onto the k-path of the mean-field band structure.
+application:
+  name: berkeleygw
+  version: "4.0"
+method:
+  name: UnknownMethod
+model:
+  name: UnknownModel
+name: GW band structure (BerkeleyGW)
+units:
+  - config:
+      execName: inteqp.cplx.x
+      flavorName: inteqp
+      name: inteqp
+    type: executionBuilder

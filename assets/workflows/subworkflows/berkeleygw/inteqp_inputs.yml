@@ -1,0 +1,15 @@
+# Links the Sigma outputs under the fixed names Inteqp reads (WFN_co, eqp_co.dat).
+application:
+  name: shell
+  version: 5.1.8
+method:
+  name: UnknownMethod
+model:
+  name: UnknownModel
+name: Inteqp inputs
+units:
+  - config:
+      execName: sh
+      flavorName: berkeleygw_link_inteqp_inputs
+      name: berkeleygw_link_inteqp_inputs
+    type: executionBuilder
