@@ -50,7 +50,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 82.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 94.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 74.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -99,7 +117,25 @@
           "occupation": 0.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 40.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 52.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 32.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -148,7 +184,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 66.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 74.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 58.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -232,7 +286,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 104.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 116.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 96.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -302,7 +374,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 76.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 64.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -351,7 +441,25 @@
           "occupation": 0.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 76.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 68.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -407,7 +515,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 44.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 56.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 36.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -449,7 +575,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 106.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 118.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 98.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -533,7 +677,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -596,7 +758,25 @@
           "occupation": 1.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 76.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 68.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -645,7 +825,25 @@
           "occupation": 0.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 82.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 90.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 74.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -701,7 +899,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 68.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 76.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 56.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -771,7 +987,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 120.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 132.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 108.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -820,7 +1054,25 @@
           "occupation": 1.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 58.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 66.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 50.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -890,7 +1142,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 104.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 112.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 96.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -960,7 +1230,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 120.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 132.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 112.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1016,7 +1304,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 50.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 58.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 38.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1086,7 +1392,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 104.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 120.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 96.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1135,7 +1459,25 @@
           "occupation": 1.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 72.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1205,7 +1547,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 118.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 130.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 110.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1289,7 +1649,25 @@
           "occupation": 0.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 114.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 122.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 106.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1408,7 +1786,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 72.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 64.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1443,7 +1839,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 90.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 98.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 78.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1527,7 +1941,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 132.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 144.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 124.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1597,7 +2029,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1660,7 +2110,25 @@
           "occupation": 1.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 76.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 68.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1744,7 +2212,25 @@
           "occupation": 0.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 82.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 98.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 74.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1814,7 +2300,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 68.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 80.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 60.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1870,7 +2374,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 74.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 86.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 66.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1919,7 +2441,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 52.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 68.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 44.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -1989,7 +2529,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 110.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 130.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 100.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2115,7 +2673,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 116.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 92.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2171,7 +2747,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2241,7 +2835,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 130.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 138.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 122.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2311,7 +2923,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 80.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 92.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 72.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2360,7 +2990,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 72.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2416,7 +3064,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2486,7 +3152,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 82.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 98.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 74.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2535,7 +3219,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2605,7 +3307,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 104.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 116.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 96.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2654,7 +3374,25 @@
           "occupation": 1.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 92.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 104.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 84.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2724,7 +3462,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 74.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 86.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 66.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2773,7 +3529,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 44.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 56.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 36.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2857,7 +3631,25 @@
           "occupation": 0.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 72.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -2920,7 +3712,25 @@
           "occupation": 4.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 82.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 94.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 74.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3004,7 +3814,25 @@
           "occupation": 1.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 80.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3074,7 +3902,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 72.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3130,7 +3976,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 46.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 58.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 38.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3200,7 +4064,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 72.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 60.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3270,7 +4152,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 80.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3333,7 +4233,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 72.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 64.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3403,7 +4321,25 @@
           "occupation": 1.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3452,7 +4388,25 @@
           "occupation": 1.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 52.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 64.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 40.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3606,7 +4560,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 78.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 90.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 70.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3690,7 +4662,25 @@
           "occupation": 1.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 104.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 112.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 96.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3739,7 +4729,25 @@
           "occupation": 0.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 36.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 48.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 28.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3823,7 +4831,25 @@
           "occupation": 0.667
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 102.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 114.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 90.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3879,7 +4905,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 64.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 72.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 56.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -3963,7 +5007,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 132.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 144.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 124.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4033,7 +5095,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4187,7 +5267,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 92.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4271,7 +5369,25 @@
           "occupation": 0.333
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 88.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 100.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4341,7 +5457,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4411,7 +5545,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 74.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 82.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 62.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4460,7 +5612,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 68.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 56.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4530,7 +5700,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 72.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 60.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4600,7 +5788,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 84.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 96.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 76.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
@@ -4670,7 +5876,25 @@
           "occupation": 2.0
         }
       ],
-      "cutoffs": {},
+      "cutoffs": {
+        "wavefunction": [
+          {
+            "accuracy_level": "standard",
+            "value": 66.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "high",
+            "value": 98.0,
+            "unit": "Ry"
+          },
+          {
+            "accuracy_level": "low",
+            "value": 58.0,
+            "unit": "Ry"
+          }
+        ]
+      },
       "apps": [
         "espresso",
         "q3"
