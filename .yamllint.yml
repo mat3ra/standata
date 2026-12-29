@@ -29,5 +29,7 @@ ignore: |
   assets/applications/applications/
   assets/applications/templates/
   assets/applications/assets/
+  # Jinja templates are not valid YAML until rendered
+  assets/**/*.j2.yml
   # This file has templates that exceed line length
   assets/methods/pw_methods.yml
