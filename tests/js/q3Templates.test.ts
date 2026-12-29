@@ -41,7 +41,7 @@ describe("Q3 Template Rendering", () => {
     );
 
     it("renders selected pseudopotential paths for every atomic species", () => {
-        const templateName = "scf.inp";
+        const templateName = "scf.j2.yml";
         const template = environment.getTemplate(templateName);
         const ironPseudopotentialPath =
             "/export/share/pseudo/fe/gga/pbe/gbrv/1.0/us/fe_pbe_gbrv_1.0.upf";
@@ -84,13 +84,13 @@ describe("Q3 Template Rendering", () => {
         // Job.render passes a made Material instance; dump serializes it through toJSON.
         const material = { toJSON: () => materialDocument };
 
-        const renderedInput = environment.getTemplate("material.inp").render({ material });
+        const renderedInput = environment.getTemplate("material.json.j2").render({ material });
 
         expect(JSON.parse(renderedInput)).to.deep.equal(materialDocument);
     });
 
     it("renders the full Monkhorst-Pack grid as the NSCF k-point list", () => {
-        const template = environment.getTemplate("nscf.inp");
+        const template = environment.getTemplate("nscf.j2.yml");
         const renderedInput = template.render({
             input: {
                 ATOMIC_SPECIES: [{ X: "Cu", Mass_X: 63.546, PseudoPot_X: "/pseudo/cu.upf" }],
@@ -124,7 +124,7 @@ describe("Q3 Template Rendering", () => {
         ];
         const renderBandStructureInput = () =>
             yaml.load(
-                environment.getTemplate("bands.inp").render({
+                environment.getTemplate("bands.j2.yml").render({
                     input: {
                         ATOMIC_SPECIES: [
                             { X: "Si", Mass_X: 28.0855, PseudoPot_X: "/pseudo/si.upf" },
@@ -164,7 +164,7 @@ describe("Q3 Template Rendering", () => {
     });
 
     it("renders the DOS Python script verbatim", () => {
-        const templateName = "extract_dos.inp";
+        const templateName = "extract_dos.py";
         const rawScript = fs.readFileSync(path.join(templateDirectory, templateName), "utf8");
         const renderedScript = environment.getTemplate(templateName).render({});
 
@@ -178,7 +178,7 @@ describe("Q3 Template Rendering", () => {
 
     it("adds the DOS to the results file of the NSCF run it reads", () => {
         const nonSelfConsistentInput = fs.readFileSync(
-            path.join(templateDirectory, "nscf.inp"),
+            path.join(templateDirectory, "nscf.j2.yml"),
             "utf8",
         );
         expect(nonSelfConsistentInput).to.include("prefix: q3\n");
