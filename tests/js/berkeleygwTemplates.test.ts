@@ -331,10 +331,10 @@ describe("BerkeleyGW Template Rendering", () => {
             expect(render(INTEQP_TEMPLATE)).to.match(/^number_val_bands_fine\s+\d+$/m);
         });
 
-        it("pins mat3ra-notebooks-utils to a full api-examples commit", () => {
+        it("requires a released mat3ra-notebooks-utils with the band structure utilities", () => {
             const requirements = render(PLOT_REQUIREMENTS_TEMPLATE);
             expect(requirements).to.match(
-                /^mat3ra-notebooks-utils\[auxilary\] @ git\+https:\/\/github\.com\/mat3ra\/api-examples\.git@[0-9a-f]{40}$/m,
+                /^mat3ra-notebooks-utils\[auxilary\]>=2026\.12\.29\.post0$/m,
             );
         });
     });
