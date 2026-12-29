@@ -27,7 +27,7 @@ class ApplicationStandata(Standata):
         Lists all applications with their versions and build information and prints in a human-readable format.
         Returns a dict grouped by application name.
         """
-        grouped = defaultdict(list)
+        grouped: Dict[str, List[dict]] = defaultdict(list)
         for app in cls.get_as_list():
             version_info = {
                 "version": app.get("version"),
@@ -35,7 +35,7 @@ class ApplicationStandata(Standata):
             }
             if app.get("isLicensed"):
                 version_info["isLicensed"] = True
-            grouped[app.get("name")].append(version_info)
+            grouped[app["name"]].append(version_info)
 
         lines = []
         for app_name in sorted(grouped.keys()):

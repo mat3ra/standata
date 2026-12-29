@@ -96,8 +96,7 @@
         "node": ">=20.0.0"
     },
     "lint-staged": {
-        "*.{js,ts,tsx,!dist/**/*,!*runtime_data*}": "eslint --cache --fix",
-        "*.{js,ts,tsx,css,!dist/**/*,!*runtime_data*}": "prettier --write",
+        "{src,tests}/js/**/*.{js,ts,tsx}": ["eslint --cache --fix", "prettier --write"],
         "dist/js/runtime_data/**/*.json": "npm run check:json-minified"
     }
 }

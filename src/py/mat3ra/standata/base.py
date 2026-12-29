@@ -1,11 +1,10 @@
 import re
 from enum import Enum
-from typing import Dict, List
+from typing import Dict, List, cast
 
 import pandas as pd
-from pydantic import BaseModel, Field
-
 from mat3ra.standata.filename_search import rank_filenames
+from pydantic import BaseModel, Field
 
 CATEGORY_SEPARATOR = "/"
 
@@ -268,17 +267,20 @@ class Standata:
     @classmethod
     def _create_enum_from_values(cls, values: List[str], enum_name: str) -> type[Enum]:
         enum_dict = {cls._normalize_enum_name(value): value for value in values}
-        return Enum(enum_name, enum_dict)
+        return cast(type[Enum], Enum(enum_name, enum_dict))
 
     @classmethod
-    def filter_by_name(cls, name: str) -> "Standata":
+    def _create_filtered_class(cls, filenames: List[str]) -> "type[Standata]":
+        filtered_data = cls._create_filtered_data(filenames)
+        return cast("type[Standata]", type(cls.__name__, (cls,), {"data": filtered_data}))
+
+    @classmethod
+    def filter_by_name(cls, name: str) -> "type[Standata]":
         matching_filenames = cls.data.standataConfig.get_filenames_by_name(name)
-        filtered_data = cls._create_filtered_data(matching_filenames)
-        return type(cls.__name__, (cls,), {"data": filtered_data})
+        return cls._create_filtered_class(matching_filenames)
 
     @classmethod
-    def filter_by_tags(cls, *tags: str) -> "Standata":
+    def filter_by_tags(cls, *tags: str) -> "type[Standata]":
         categories = cls.data.standataConfig.convert_tags_to_categories_list(*tags)
         matching_filenames = cls.data.standataConfig.get_filenames_by_categories(*categories)
-        filtered_data = cls._create_filtered_data(matching_filenames)
-        return type(cls.__name__, (cls,), {"data": filtered_data})
+        return cls._create_filtered_class(matching_filenames)
