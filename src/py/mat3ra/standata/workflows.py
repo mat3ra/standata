@@ -8,5 +8,3 @@ from .workflow.base import BaseWorkflowSubworkflowStandata
 class WorkflowStandata(BaseWorkflowSubworkflowStandata):
     data_dict: Dict = workflows_data
     data: StandataData = StandataData(data_dict)
-
-

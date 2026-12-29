@@ -109,7 +109,7 @@
                     "template": {
                         "applicationName": "python",
                         "applicationVersion": "*",
-                        "content": "# ------------------------------------------------------------------ #\n#                                                                    #\n#  Python package requirements for plot_wavefunction unit            #\n#                                                                    #\n# ------------------------------------------------------------------ #\n\nnumpy<2\nmatplotlib\n\n",
+                        "content": "# ------------------------------------------------------------------ #\n#                                                                    #\n#  Python package requirements for plot_wavefunction unit            #\n#                                                                    #\n# ------------------------------------------------------------------ #\n\nnumpy<2\nmatplotlib\n",
                         "contextProviders": [],
                         "executableName": "python",
                         "name": "requirements.txt",

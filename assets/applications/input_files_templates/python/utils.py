@@ -11,6 +11,7 @@
 # ---------------------------------------------------------------- #
 
 import json
+
 import matplotlib.pyplot as plt
 import numpy as np
 from ase.data import covalent_radii

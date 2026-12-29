@@ -1,5 +1,4 @@
 import pytest
-
 from mat3ra.standata.data.workflows import workflows_data
 
 WORKFLOW_FILENAME = "espresso/schottky_barrier.json"
