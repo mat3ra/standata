@@ -1,0 +1,22 @@
+# Plots bandstructure.dat (Inteqp) with mat3ra-notebooks-utils and saves band_structure.png.
+application:
+  name: python
+  version: 3.11.10
+method:
+  name: UnknownMethod
+model:
+  name: UnknownModel
+name: Plot band structure
+properties:
+  - file_content
+units:
+  - attributes:
+      results:
+        - name: file_content
+          basename: "band_structure.png"
+          filetype: "image"
+    config:
+      execName: python
+      flavorName: plot_berkeleygw_band_structure
+      name: plot_berkeleygw_band_structure
+    type: executionBuilder

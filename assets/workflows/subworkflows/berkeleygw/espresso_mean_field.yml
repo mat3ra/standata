@@ -45,3 +45,13 @@ units:
       flavorName: pw2bgw_wfnq
       name: pw2bgw_wfnq
     type: executionBuilder
+  - config:
+      execName: pw.x
+      flavorName: pw_bands_bgw_wfn_fi
+      name: pw_bands_bgw_wfn_fi
+    type: executionBuilder
+  - config:
+      execName: pw2bgw.x
+      flavorName: pw2bgw_wfn_fi
+      name: pw2bgw_wfn_fi
+    type: executionBuilder

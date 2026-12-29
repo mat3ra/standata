@@ -1,0 +1,97 @@
+{
+    "_id": "40bec3c3-2bca-54b0-831e-313a7dffdaa1",
+    "name": "Inteqp inputs",
+    "application": {
+        "name": "berkeleygw"
+    },
+    "properties": [],
+    "model": {
+        "type": "unknown",
+        "subtype": "unknown",
+        "method": {
+            "type": "unknown",
+            "subtype": "unknown",
+            "data": {}
+        }
+    },
+    "units": [
+        {
+            "type": "execution",
+            "name": "berkeleygw_link_inteqp_inputs",
+            "head": true,
+            "results": [],
+            "monitors": [
+                {
+                    "name": "standard_output"
+                }
+            ],
+            "flowchartId": "85e2c3ed-bf90-572e-90af-33f40fcc19da",
+            "preProcessors": [],
+            "postProcessors": [],
+            "status": "idle",
+            "statusTrack": [],
+            "tags": [],
+            "application": {
+                "build": "GNU",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "isDefaultVersion": true,
+                "isUsingMaterial": false,
+                "name": "shell",
+                "shortName": "sh",
+                "summary": "Shell Script",
+                "version": "5.1.8",
+                "schemaVersion": "2022.8.16"
+            },
+            "executable": {
+                "applicationName": "shell",
+                "applicationVersion": "*",
+                "hasAdvancedComputeOptions": false,
+                "isDefault": true,
+                "name": "sh",
+                "schemaVersion": "2022.8.16"
+            },
+            "flavor": {
+                "applicationName": "shell",
+                "applicationVersion": "*",
+                "executableName": "sh",
+                "input": [
+                    {
+                        "name": "berkeleygw_link_inteqp_inputs.sh"
+                    }
+                ],
+                "isDefault": false,
+                "monitors": [
+                    {
+                        "name": "standard_output"
+                    }
+                ],
+                "name": "berkeleygw_link_inteqp_inputs",
+                "postProcessors": [],
+                "preProcessors": [],
+                "results": [],
+                "schemaVersion": "2022.8.16"
+            },
+            "input": [
+                {
+                    "template": {
+                        "applicationName": "shell",
+                        "applicationVersion": "*",
+                        "content": "#!/bin/bash\n\n# ---------------------------------------------------------------- #\n#                                                                  #\n#  Links the coarse-grid inputs of BerkeleyGW Inteqp               #\n#                                                                  #\n#  inteqp.cplx.x reads fixed file names from the job working       #\n#  directory: WFN_co, the coarse-grid wavefunctions Sigma used     #\n#  (WFN_inner), and eqp_co.dat, the quasiparticle energies Sigma   #\n#  wrote (eqp1.dat). Runs after Sigma, so both targets exist.      #\n#                                                                  #\n# ---------------------------------------------------------------- #\n\nset -e\n\n# ln -s succeeds for a missing target, so check that Sigma produced its outputs\nfor required_file in WFN_inner eqp1.dat; do\n    if [ ! -f \"${required_file}\" ]; then\n        echo \"${required_file} not found in $(pwd): did Sigma run?\" >&2\n        exit 1\n    fi\ndone\n\nln -sf WFN_inner WFN_co\nln -sf eqp1.dat eqp_co.dat\n",
+                        "contextProviders": [],
+                        "executableName": "sh",
+                        "name": "berkeleygw_link_inteqp_inputs.sh",
+                        "schemaVersion": "2022.8.16"
+                    },
+                    "rendered": "",
+                    "isManuallyChanged": false
+                }
+            ],
+            "context": [],
+            "schemaVersion": "2022.8.16",
+            "isDefault": false
+        }
+    ],
+    "schemaVersion": "2022.8.16",
+    "isDraft": false
+}
