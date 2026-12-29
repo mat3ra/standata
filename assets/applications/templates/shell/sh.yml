@@ -16,7 +16,7 @@
   applicationName: shell
   executableName: sh
 
-- content: !readFile 'input_files_templates/q3/extract_dos.inp'
+- content: !readFile 'input_files_templates/q3/extract_dos.py'
   name: extract_dos.py
   contextProviders: []
   applicationName: shell

@@ -1,5 +1,5 @@
 from types import SimpleNamespace
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 from mat3ra.standata.applications import ApplicationStandata
 from mat3ra.standata.base import Standata
@@ -12,11 +12,11 @@ TAGS = SimpleNamespace(
 
 class BaseWorkflowSubworkflowStandata(Standata):
     @classmethod
-    def filter_by_application(cls, application: str) -> "Standata":
+    def filter_by_application(cls, application: str) -> "type[Standata]":
         return cls.filter_by_tags(application)
 
     @classmethod
-    def filter_by_application_config(cls, application_config: Dict) -> "Standata":
+    def filter_by_application_config(cls, application_config: Dict) -> "type[Standata]":
         application_name = application_config.get("name", "")
         return cls.filter_by_application(application_name)
 
@@ -25,7 +25,7 @@ class BaseWorkflowSubworkflowStandata(Standata):
         return cls.get_by_categories(app_name)
 
     @classmethod
-    def find_by_application_and_name(cls, app_name: str, display_name: str) -> Dict:
+    def find_by_application_and_name(cls, app_name: str, display_name: str) -> Optional[Dict]:
         entities = cls.find_by_application(app_name)
         return next((e for e in entities if e.get("name") == display_name), None)
 

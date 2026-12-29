@@ -14,12 +14,12 @@
 # ---------------------------------------------------------------- #
 
 import os
+
 import torch
 from mat3ra.made.tools.convert import to_ase
-from utils import get_material_from_context_variable, save_structure_png
-from mattersim.forcefield.potential import MatterSimCalculator
 from mattersim.applications.relax import Relaxer
-
+from mattersim.forcefield.potential import MatterSimCalculator
+from utils import get_material_from_context_variable, save_structure_png
 
 # calculation parameters
 MAX_STEPS = 500  # Maximum number of steps to relax for

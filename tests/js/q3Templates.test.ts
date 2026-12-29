@@ -20,6 +20,17 @@ type Q3NonSelfConsistentInput = {
     };
 };
 
+type Q3BandStructureInput = {
+    control: {
+        calculation: string;
+        prefix: string;
+        outdir: string;
+        band_path: { label: string; coordinates: [number, number, number] }[];
+        band_path_points_per_segment: number[];
+        kpoints_list: [number, number, number, number][];
+    };
+};
+
 describe("Q3 Template Rendering", () => {
     const templateDirectory = path.join(
         __dirname,
@@ -30,7 +41,7 @@ describe("Q3 Template Rendering", () => {
     );
 
     it("renders selected pseudopotential paths for every atomic species", () => {
-        const templateName = "scf.inp";
+        const templateName = "scf.j2.yml";
         const template = environment.getTemplate(templateName);
         const ironPseudopotentialPath =
             "/export/share/pseudo/fe/gga/pbe/gbrv/1.0/us/fe_pbe_gbrv_1.0.upf";
@@ -73,13 +84,13 @@ describe("Q3 Template Rendering", () => {
         // Job.render passes a made Material instance; dump serializes it through toJSON.
         const material = { toJSON: () => materialDocument };
 
-        const renderedInput = environment.getTemplate("material.inp").render({ material });
+        const renderedInput = environment.getTemplate("material.json.j2").render({ material });
 
         expect(JSON.parse(renderedInput)).to.deep.equal(materialDocument);
     });
 
     it("renders the full Monkhorst-Pack grid as the NSCF k-point list", () => {
-        const template = environment.getTemplate("nscf.inp");
+        const template = environment.getTemplate("nscf.j2.yml");
         const renderedInput = template.render({
             input: {
                 ATOMIC_SPECIES: [{ X: "Cu", Mass_X: 63.546, PseudoPot_X: "/pseudo/cu.upf" }],
@@ -104,8 +115,56 @@ describe("Q3 Template Rendering", () => {
         expect(unshiftedZ).to.equal(0);
     });
 
+    describe("band structure", () => {
+        // Γ-X-L with 4 points on Γ-X and 2 on X-L, as KPathFormDataManager renders it.
+        const kpath = [
+            { point: "Γ", steps: 4, coordinates: [0, 0, 0] },
+            { point: "X", steps: 2, coordinates: [0.5, 0, 0.5] },
+            { point: "L", steps: 10, coordinates: [0.5, 0.5, 0.5] },
+        ];
+        const renderBandStructureInput = () =>
+            yaml.load(
+                environment.getTemplate("bands.j2.yml").render({
+                    input: {
+                        ATOMIC_SPECIES: [
+                            { X: "Si", Mass_X: 28.0855, PseudoPot_X: "/pseudo/si.upf" },
+                        ],
+                    },
+                    cutoffs: { wavefunction: 40, density: 320 },
+                    kpath,
+                }),
+            ) as Q3BandStructureInput;
+
+        it("runs a non-self-consistent pass on the SCF run's prefix and outdir", () => {
+            const { control } = renderBandStructureInput();
+            expect(control.calculation).to.equal("nscf");
+            expect(control.prefix).to.equal("q3");
+            expect(control.outdir).to.equal("./outdir/");
+        });
+
+        it("states the path with one point count per segment", () => {
+            const { control } = renderBandStructureInput();
+            expect(control.band_path.map((vertex) => vertex.label)).to.deep.equal(["Γ", "X", "L"]);
+            expect(control.band_path[1].coordinates).to.deep.equal([0.5, 0, 0.5]);
+            // The last vertex's steps start no segment.
+            expect(control.band_path_points_per_segment).to.deep.equal([4, 2]);
+        });
+
+        it("lays the path out as the k-point list, each segment without its end vertex", () => {
+            const { kpoints_list: kpointsList } = renderBandStructureInput().control;
+            const coordinates = kpointsList.map((kpoint) => kpoint.slice(0, 3));
+            expect(kpointsList).to.have.lengthOf(4 + 2 + 1);
+            expect(coordinates[0]).to.deep.equal([0, 0, 0]);
+            expect(coordinates[1]).to.deep.equal([0.125, 0, 0.125]);
+            expect(coordinates[4]).to.deep.equal([0.5, 0, 0.5]);
+            expect(coordinates[5]).to.deep.equal([0.5, 0.25, 0.5]);
+            expect(coordinates[6]).to.deep.equal([0.5, 0.5, 0.5]);
+            expect(kpointsList.every((kpoint) => kpoint[3] === 1)).to.equal(true);
+        });
+    });
+
     it("renders the DOS Python script verbatim", () => {
-        const templateName = "extract_dos.inp";
+        const templateName = "extract_dos.py";
         const rawScript = fs.readFileSync(path.join(templateDirectory, templateName), "utf8");
         const renderedScript = environment.getTemplate(templateName).render({});
 
@@ -119,7 +178,7 @@ describe("Q3 Template Rendering", () => {
 
     it("adds the DOS to the results file of the NSCF run it reads", () => {
         const nonSelfConsistentInput = fs.readFileSync(
-            path.join(templateDirectory, "nscf.inp"),
+            path.join(templateDirectory, "nscf.j2.yml"),
             "utf8",
         );
         expect(nonSelfConsistentInput).to.include("prefix: q3\n");

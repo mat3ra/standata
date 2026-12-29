@@ -60,7 +60,7 @@ class ModelTreeStandata(Standata):
         if not model_tree:
             return {}
 
-        result = {"type": type}
+        result: Dict[str, Any] = {"type": type}
 
         resolved_subtype = subtype or cls.get_default_subtype(model_tree)
         subtype_tree = model_tree.get(resolved_subtype, {}) if resolved_subtype else {}

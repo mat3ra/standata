@@ -49,12 +49,12 @@ def read_manifest(manifest_path: str):
 def convert_to_esse(poscar: str, is_non_periodic: bool = False) -> Dict:
     material_dict = from_poscar_molecule(poscar) if is_non_periodic else from_poscar(poscar)
     material = Material.create(material_dict)
-    
+
     material_dict['lattice'] = material.lattice.to_dict()
-    
+
     # Add reduced formula (Made doesn't populate this by default)
     material_dict['formula'] = to_pymatgen(material).composition.reduced_formula
-    
+
     return material_dict
 
 

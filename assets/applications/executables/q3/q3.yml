@@ -25,3 +25,13 @@ flavors:
       - name: standard_output
     applicationName: q3
     executableName: q3
+  q3_bands:
+    input:
+      - name: q3_bands.yml
+      - name: material.json
+    results:
+      - name: band_structure
+    monitors:
+      - name: standard_output
+    applicationName: q3
+    executableName: q3

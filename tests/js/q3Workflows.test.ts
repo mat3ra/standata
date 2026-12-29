@@ -19,7 +19,7 @@ describe("Q3 Workflows", () => {
     it("resolves a default pseudopotential method for the current q3 version", () => {
         const methodConfig = new ApplicationMethodStandata().getDefaultMethodConfigForApplication({
             name: "q3",
-            version: "2026.11.26-0",
+            version: "2026.12.26-0",
             build: "GNU",
         } as never);
         expect(methodConfig.path).to.include("/psp/");
@@ -45,5 +45,18 @@ describe("Q3 Workflows", () => {
         );
         expect(q3Subworkflows).to.have.lengthOf(1);
         expect(q3Subworkflows[0].model.method.type).to.equal("pseudopotential");
+    });
+
+    it("runs the band structure as SCF then a band-path NSCF in one q3 subworkflow", () => {
+        const bandStructureWorkflow = new WorkflowStandata().findByApplicationAndName(
+            "q3",
+            "Band Structure - Q3",
+        ) as unknown as { subworkflows: SubworkflowWithMethod[] };
+        expect(bandStructureWorkflow.subworkflows).to.have.lengthOf(1);
+        const [subworkflow] = bandStructureWorkflow.subworkflows;
+        expect(subworkflow.name).to.equal("Band Structure");
+        expect(subworkflow.application.name).to.equal("q3");
+        expect(subworkflow.model.method.type).to.equal("pseudopotential");
+        expect(subworkflow.units.map((unit) => unit.name)).to.deep.equal(["q3_scf", "q3_bands"]);
     });
 });
