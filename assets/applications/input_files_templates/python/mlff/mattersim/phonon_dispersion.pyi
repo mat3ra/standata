@@ -16,13 +16,13 @@
 import os
 import shutil
 from pathlib import Path
+
 import numpy as np
 import torch
 from mat3ra.made.tools.convert import to_ase
-from utils import get_material_from_context_variable
-from mattersim.forcefield.potential import MatterSimCalculator
 from mattersim.applications.phonon import PhononWorkflow
-
+from mattersim.forcefield.potential import MatterSimCalculator
+from utils import get_material_from_context_variable
 
 if torch.cuda.is_available():
     device = "cuda"

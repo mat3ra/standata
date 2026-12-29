@@ -1,7 +1,6 @@
 from types import SimpleNamespace
 
 import pytest
-
 from mat3ra.standata.applications import ApplicationStandata
 from mat3ra.standata.data.subworkflows import subworkflows_data
 from mat3ra.standata.subworkflows import SubworkflowStandata

@@ -19,4 +19,3 @@ units:
       flavorName: plot_wavefunction
       name: plot WFN
     type: executionBuilder
-

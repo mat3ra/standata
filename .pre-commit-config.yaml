@@ -27,7 +27,7 @@ repos:
       - id: mypy
         exclude: ^assets/.*\.pyi$
       - id: check-yaml
-        exclude: ^assets/.*\.ya?ml$
+        exclude: ^(ui/)?assets/.*\.ya?ml$
       - id: end-of-file-fixer
         exclude: ^data/.*\.json$|^build/.*\.json$|^dist/|src/py/mat3ra/standata/data/
       - id: trailing-whitespace

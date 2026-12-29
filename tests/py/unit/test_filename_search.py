@@ -1,5 +1,4 @@
 import pytest
-
 from mat3ra.standata.filename_search import rank_filenames
 from mat3ra.standata.materials import Materials
 
