@@ -10,6 +10,8 @@
 #  are plotted. The high-symmetry points are the corners of the    #
 #  k-path, found the way QE bands.x does: the first and last       #
 #  k-points, and every k-point where the path changes direction.   #
+#  They are found from the crystal k-points in eqp.dat, which      #
+#  have more decimals than the ones in bandstructure.dat.          #
 #  They are named from HIGH_SYMMETRY_POINT_LABELS when the number  #
 #  of corners matches, else left unnamed.                          #
 #                                                                  #
@@ -20,6 +22,7 @@ from mat3ra.notebooks_utils.core.entity.property.band_structure_analysis import 
     get_band_gaps,
     get_high_symmetry_points,
     has_band_gap,
+    parse_eqp_crystal_kpoints,
     parse_inteqp_band_structure,
     read_number_of_valence_bands,
 )
@@ -27,6 +30,7 @@ from mat3ra.notebooks_utils.ipython.entity.property.band_structure_plot import p
 from mat3ra.notebooks_utils.ipython.plot._matplotlib import save_matplotlib_figure_as_png
 
 BAND_STRUCTURE_FILE = "bandstructure.dat"
+QUASIPARTICLE_ENERGIES_FILE = "eqp.dat"
 INTEQP_INPUT_FILE = "inteqp.inp"
 PLOT_FILE = "band_structure.png"
 PLOT_TITLE = "Band structure: mean field and GW"
@@ -43,6 +47,8 @@ with open(INTEQP_INPUT_FILE) as inteqp_input_file:
     number_of_valence_bands = read_number_of_valence_bands(inteqp_input_file.read())
 with open(BAND_STRUCTURE_FILE) as band_structure_file:
     band_structure = parse_inteqp_band_structure(band_structure_file.read())
+with open(QUASIPARTICLE_ENERGIES_FILE) as quasiparticle_energies_file:
+    crystal_kpoints = parse_eqp_crystal_kpoints(quasiparticle_energies_file.read())
 
 is_gapped = has_band_gap(band_structure, number_of_valence_bands)
 if is_gapped:
@@ -52,7 +58,7 @@ if is_gapped:
 else:
     print("No band gap along the k-path (metal): plotting absolute energies.")
 
-special_points = get_high_symmetry_points(band_structure, HIGH_SYMMETRY_POINT_LABELS)
+special_points = get_high_symmetry_points(band_structure, HIGH_SYMMETRY_POINT_LABELS, crystal_kpoints)
 if len(special_points) != len(HIGH_SYMMETRY_POINT_LABELS):
     print(f"Found {len(special_points)} k-path corners, but {len(HIGH_SYMMETRY_POINT_LABELS)} labels: "
           "marking the corners without names.")
