@@ -1,0 +1,13 @@
+# ------------------------------------------------------------------ #
+#                                                                    #
+#  Python package requirements for plot_berkeleygw_band_structure    #
+#                                                                    #
+#  mat3ra-notebooks-utils has the band structure utilities since     #
+#  2026.12.29.post0.                                                 #
+#  The auxilary extra installs matplotlib; ipython is needed by      #
+#  save_matplotlib_figure_as_png, whose module imports IPython.      #
+#                                                                    #
+# ------------------------------------------------------------------ #
+
+mat3ra-notebooks-utils[auxilary]>=2026.12.29.post0
+ipython

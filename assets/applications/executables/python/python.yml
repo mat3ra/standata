@@ -49,6 +49,21 @@ flavors:
     applicationName: python
     executableName: python
 
+  plot_berkeleygw_band_structure:
+    input:
+      - name: script.py
+        templateName: plot_berkeleygw_band_structure.py
+      - name: requirements.txt
+        templateName: requirements_plot_berkeleygw_band_structure.txt
+    results:
+      - name: file_content
+        filetype: image
+        basename: "band_structure.png"
+    monitors:
+      - name: standard_output
+    applicationName: python
+    executableName: python
+
   "generic:post_processing:plot:matplotlib":
     input:
       - name: plot.py

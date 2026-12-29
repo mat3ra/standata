@@ -59,6 +59,14 @@ flavors:
     applicationName: shell
     executableName: sh
 
+  berkeleygw_link_inteqp_inputs:
+    input:
+      - name: berkeleygw_link_inteqp_inputs.sh
+    monitors:
+      - name: standard_output
+    applicationName: shell
+    executableName: sh
+
   espresso_collect_dynmat:
     input:
       - name: espresso_collect_dynmat.sh
