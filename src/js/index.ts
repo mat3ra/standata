@@ -14,6 +14,7 @@ export type {
     PseudopotentialFilter,
 } from "./metaProperty";
 export { PropertyStandata } from "./property";
+export { RelaxationSubworkflowStandata } from "./relaxationSubworkflow";
 export {
     WorkflowStandata,
     SubworkflowStandata,

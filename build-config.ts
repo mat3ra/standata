@@ -100,6 +100,9 @@ export const BUILD_CONFIG = {
         build: {
             path: "build/standata/subworkflows",
         },
+        dist: {
+            relaxationSubworkflows: "relaxationSubworkflows.json",
+        },
     },
 
     materials: {
