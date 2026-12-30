@@ -21,7 +21,13 @@
                 "occupation": 2.0
             }
         ],
-        "cutoffs": {},
+        "cutoffs": {
+            "wavefunction": [
+                { "accuracy_level": "standard", "value": 20.0, "unit": "Ry" },
+                { "accuracy_level": "high", "value": 20.0, "unit": "Ry" },
+                { "accuracy_level": "low", "value": 20.0, "unit": "Ry" }
+            ]
+        },
         "apps": ["espresso", "q3"],
         "exchangeCorrelation": {
             "functional": "pbe",
