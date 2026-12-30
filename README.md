@@ -78,6 +78,29 @@ const siliconPaw = PseudopotentialStandata.filter({
 Each entry's `data.path` is relative to the shared pseudopotential root
 (e.g. `si/gga/pbe/dojo-jth/1.1/paw/si_pbe_dojo-jth_1.1.upf`); consumers prepend their own base path.
 
+#### 2.2.2. Workflows and subworkflows
+
+The full workflow and subworkflow data (~1.8 MB minified) is likewise **not** exported from the
+package root. Import it from its subpath, and only from server code:
+
+```typescript
+import { SubworkflowStandata, WorkflowStandata } from "@mat3ra/standata/dist/js/workflow";
+
+const workflows = new WorkflowStandata().getAll();
+const defaultWorkflow = new WorkflowStandata().getDefault();
+```
+
+Browser code that needs the relaxation subworkflow of an application can use the root export, which
+contains only the relaxation subworkflows:
+
+```typescript
+import { RelaxationSubworkflowStandata } from "@mat3ra/standata";
+
+const subworkflow = new RelaxationSubworkflowStandata().getRelaxationSubworkflowByApplication(
+    "espresso",
+);
+```
+
 ## 3. Repository Structure
 
 The repository is organized into the following top-level directories:

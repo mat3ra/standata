@@ -1,7 +1,7 @@
 import type { WorkflowSchema } from "@mat3ra/esse/dist/js/types";
 import { expect } from "chai";
 
-import { WorkflowStandata } from "../../src/js";
+import { WorkflowStandata } from "../../src/js/workflow";
 
 describe("Workflow Standata", () => {
     it("can search workflows by tags", () => {

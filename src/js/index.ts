@@ -5,20 +5,18 @@ import baseUiSchema from "./ui/schemas.json";
 
 export { Standata } from "./base";
 export { MaterialStandata } from "./material";
-// MetaPropertyStandata and PseudopotentialStandata are intentionally NOT re-exported: they statically
-// import large server-only seed data. Import them from "@mat3ra/standata/dist/js/metaProperty"
-// (server code only).
+// The following are intentionally NOT re-exported, since they statically import large data that must
+// stay out of browser bundles. Import them from their own modules, in server code only:
+// - MetaPropertyStandata, PseudopotentialStandata: "@mat3ra/standata/dist/js/metaProperty"
+// - WorkflowStandata, SubworkflowStandata, workflowSubworkflowMapByApplication:
+//   "@mat3ra/standata/dist/js/workflow" (use RelaxationSubworkflowStandata in the browser)
 export type {
     MetaPropertyMethodName,
     MetaPropertySeedEntry,
     PseudopotentialFilter,
 } from "./metaProperty";
 export { PropertyStandata } from "./property";
-export {
-    WorkflowStandata,
-    SubworkflowStandata,
-    workflowSubworkflowMapByApplication,
-} from "./workflow";
+export { RelaxationSubworkflowStandata } from "./relaxationSubworkflow";
 export { ApplicationModelStandata } from "./applicationModel";
 export { ApplicationMethodStandata } from "./applicationMethod";
 export { ModelStandata } from "./model";
